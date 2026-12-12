@@ -2,32 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Pre-Requisites](#pre-requisites)
-- [Enable Virtualization in BIOS](#enable-virtualization-in-bios)
-  - [Common BIOS Setting Names for Intel](#common-bios-setting-names-for-intel)
-  - [Common BIOS Setting Names for AMD](#common-bios-setting-names-for-amd)
-- [Install Podman Components](#install-podman-components)
-- [Install FreeRDP](#install-freerdp)
-- [Download and Install Winboat](#download-and-install-winboat)
-  - [Step 1: Download Winboat](#step-1-download-winboat)
-  - [Step 2: Install the Package](#step-2-install-the-package)
-- [First-Time Configuration](#first-time-configuration)
-  - [Launch Winboat](#launch-winboat)
-  - [Initial Setup Steps](#initial-setup-steps)
-- [System Performance Considerations](#system-performance-considerations)
-  - [Performance Impact](#performance-impact)
-- [Optimize Performance](#optimize-performance)
-  - [Disable Automatic Container Startup](#disable-automatic-container-startup)
-  - [When to Use On-Demand Mode](#when-to-use-on-demand-mode)
-- [Troubleshooting](#troubleshooting)
-  - [Container Won't Start?](#container-wont-start)
-  - [Connection Issues with FreeRDP?](#connection-issues-with-freerdp)
-- [Related Guides](#related-guides)
-
----
-
 Winboat enables you to run Windows applications in a containerized virtual environment using Podman and FreeRDP. This guide covers installation, configuration, and optimization.
 
 ---

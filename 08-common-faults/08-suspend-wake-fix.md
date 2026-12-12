@@ -2,18 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Problem](#problem)
-- [Root Cause](#root-cause)
-- [Solutions](#solutions)
-  - [Solution 1: Check Arch Linux Community Thread](#solution-1-check-arch-linux-community-thread)
-  - [Solution 2: Prevent Immediate Wake from PCI Devices](#solution-2-prevent-immediate-wake-from-pci-devices)
-  - [Solution 3: Common Fixes to Try](#solution-3-common-fixes-to-try)
-- [Related Guides](#related-guides)
-
----
-
 ## Problem {#problem}
 
 Your system may experience issues when suspending or waking up, including:

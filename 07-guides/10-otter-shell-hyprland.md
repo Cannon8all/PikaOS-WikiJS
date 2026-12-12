@@ -2,24 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Install Otter-Shell](#install-otter-shell)
-  - [Backup Configuration](#backup-configuration)
-  - [Deactivate Default Modules](#deactivate-default-modules)
-  - [Add the Otter-Shell Autostart Modules](#add-the-otter-shell-autostart-modules)
-- [Configure Keybinds](#configure-keybinds)
-  - [Launcher](#launcher)
-  - [Logout](#logout)
-  - [Screenshot](#screenshot)
-- [Notifications and OSD](#notifications-and-osd)
-  - [Capslock and Numlock](#capslock-and-numlock)
-  - [Audio](#audio)
-  - [Brightness](#brightness)
-- [Related Guides](#related-guides)
-
----
-
 ## Install Otter-Shell {#install-otter-shell}
 
 Install the core shell.

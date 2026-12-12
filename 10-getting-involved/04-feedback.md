@@ -2,32 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Where to Submit Feedback](#where-to-submit-feedback)
-- [Project Boards](#project-boards)
-- [Issue Types](#issue-types)
-- [Status Workflow](#status-workflow)
-- [How to Submit Effective Feedback](#how-to-submit-effective-feedback)
-  - [For Bug Reports](#for-bug-reports)
-  - [For Feature Requests](#for-feature-requests)
-- [Follow Project Progress](#follow-project-progress)
-  - [Roadmap View](#roadmap-view)
-  - [Changelog](#changelog)
-- [Search & Filter](#search--filter)
-- [Community Engagement](#community-engagement)
-  - [Voting on Features](#voting-on-features)
-  - [Discussion Threads](#discussion-threads)
-- [Response Time Expectations](#response-time-expectations)
-- [What Happens After Submission?](#what-happens-after-submission)
-  - [Review Process](#review-process)
-  - [If Your Request is Declined](#if-your-request-is-declined)
-- [Track Your Feedback](#track-your-feedback)
-- [Quick Links](#quick-links)
-- [Related Guides](#related-guides)
-
----
-
 Share your feedback, follow the project roadmap, and see what features have shipped! Your input helps shape PikaOS's development priorities.
 
 ---

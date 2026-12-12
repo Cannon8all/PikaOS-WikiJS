@@ -2,24 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Base Repository (Nest)](#base-repository-nest)
-  - [Included Repositories](#included-repositories)
-- [GFX/Compute Repository (Raven/Pigeon)](#gfxcompute-repository-ravenpigeon)
-  - [AMD GPU Stack](#amd-gpu-stack)
-  - [Intel GPU Stack](#intel-gpu-stack)
-  - [Compute Frameworks](#compute-frameworks)
-- [3rd-Party Sync Repository (Parrot)](#3rd-party-sync-repository-parrot)
-  - [Gaming & Communication](#gaming--communication)
-  - [Productivity & Privacy](#productivity--privacy)
-  - [Window Managers & Tools](#window-managers--tools)
-- [Custom Repository (Cockatiel)](#custom-repository-cockatiel)
-  - [Included Applications](#included-applications)
-- [Related Guides](#related-guides)
-
----
-
 > ℹ️ **Overview:** PikaOS uses a multi-layered repository system optimized for performance and compatibility. Each repository serves a specific purpose, from base packages to specialized graphics/compute stacks and third-party integrations.
 
 ---

@@ -2,14 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Problem](#problem)
-- [Cause](#cause)
-- [Solution](#solution)
-
----
-
 **The Sony DualSense controller's touchpad acts as a mouse on the desktop by default.** This guide shows how to override that behavior with a udev rule.
 
 ---

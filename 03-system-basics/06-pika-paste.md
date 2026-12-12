@@ -2,19 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Usage](#usage)
-- [Options](#options)
-- [Examples](#examples)
-  - [Paste Command Output (with hardware info)](#paste-command-output-with-hardware-info)
-  - [Paste a Config File (without hardware info)](#paste-a-config-file-without-hardware-info)
-  - [Paste a Screenshot](#paste-a-screenshot)
-  - [Password-Protected Paste with Custom Expiry](#password-protected-paste-with-custom-expiry)
-- [Related Guides](#related-guides)
-
----
-
 > ℹ️ **Overview:** `pika-paste` is a command-line pastebin utility that pipes text or images directly to [paste.pika-os.com](https://paste.pika-os.com). It provides a quick way to share logs, config files, command output, or screenshots—especially useful when asking for help in the PikaOS Discord or filing bug reports.
 
 **Key Feature:** By default, text pastes are prefixed with pikafetch output (basic hardware/system info), giving context for support requests without needing to paste system details separately.

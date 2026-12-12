@@ -2,18 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Problem](#problem)
-- [Root Cause](#root-cause)
-- [Solution](#solution)
-  - [Step 1: Remove Problematic USB Drive](#step-1-remove-problematic-usb-drive)
-  - [Step 2: Boot Normally](#step-2-boot-normally)
-  - [Step 3: Identify Problematic Drive (Optional)](#step-3-identify-problematic-drive-optional)
-- [Related Guides](#related-guides)
-
----
-
 ## Problem {#problem}
 
 **Booster initramfs crashes** when attempting to unlock a LUKS encrypted drive during boot.

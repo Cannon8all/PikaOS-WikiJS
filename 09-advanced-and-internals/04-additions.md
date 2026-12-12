@@ -2,21 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [System Tools & Utilities](#system-tools--utilities)
-  - [NVIDIA Optimus Support](#nvidia-optimus-support)
-  - [CPU Scheduler & Performance](#cpu-scheduler--performance)
-- [Gaming & Multimedia Packages](#gaming--multimedia-packages)
-  - [Meta-Packages Available](#meta-packages-available)
-- [Developer Tools & Repositories](#developer-tools--repositories)
-- [Laptop Hardware Management](#laptop-hardware-management)
-- [Legacy Compatibility Package](#legacy-compatibility-package)
-  - [AMDGPU Backlight Blacklist (Optional)](#amdgpu-backlight-blacklist-optional)
-- [Related Guides](#related-guides)
-
----
-
 > ℹ️ **Overview:** This guide documents additional tools, meta-packages, and system enhancements included in PikaOS beyond the core installation. These additions provide specialized functionality for gaming, content creation, laptop hardware management, and advanced GPU configurations.
 
 ---

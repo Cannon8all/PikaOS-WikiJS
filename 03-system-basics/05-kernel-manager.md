@@ -2,25 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Main Page](#main-page)
-  - [Version Information](#version-information)
-- [Kernel Version Page](#kernel-version-page)
-  - [Interface Elements](#interface-elements)
-  - [Kernel Package Entry Format](#kernel-package-entry-format)
-  - [Status Indicators](#status-indicators)
-  - [Kernel Types](#kernel-types)
-  - [Usage Recommendations](#usage-recommendations)
-- [SCX Scheduler Page](#scx-scheduler-page)
-  - [Current Scheduler Status](#current-scheduler-status)
-  - [Scheduler Selection Options](#scheduler-selection-options)
-  - [Scheduler Mode Selection](#scheduler-mode-selection)
-  - [Scheduler Flags](#scheduler-flags)
-- [Related Guides](#related-guides)
-
----
-
 > ℹ️ **Overview:** The PikaOS Kernel Manager is a system utility that provides comprehensive information about your current kernel version, scheduling system, and available updates. It also displays the latest stable kernel version and allows easy switching between kernels and schedulers for performance tuning or hardware compatibility.
 
 ---
@@ -122,8 +103,6 @@ When a scheduler is selected, the interface displays:
 ### Scheduler Flags {#scheduler-flags}
 
 Displays active tuning flags (e.g., `m performance`) for fine-grained control.
-
-
 
 > 💡 **Tip:** Gaming Mode is recommended for gaming workloads on systems with hybrid CPU architectures (Intel P-cores/E-cores or AMD Ryzen X3D).
 

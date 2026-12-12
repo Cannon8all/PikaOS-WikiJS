@@ -4,48 +4,6 @@ PikaOS ships with the latest graphics drivers out of the box. Your GPU is ready 
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Quick Start](#quick-start)
-- [Which Proton Version Should I Use?](#which-proton-version-should-i-use)
-  - [Official Proton Versions (Valve)](#official-proton-versions-valve)
-  - [Community Proton Builds](#community-proton-builds)
-    - [Proton-GE (GloriousEggroll)](#proton-ge-gloriouseggroll)
-    - [Proton-CachyOS](#proton-cachyos)
-    - [Proton-EM (Etaash-mathamsetty)](#proton-em-etaash-mathamsetty)
-  - [Which One Should I Pick?](#which-one-should-i-pick)
-- [Proton Launch Commands](#proton-launch-commands)
-  - [How to Use Launch Commands](#how-to-use-launch-commands)
-  - [What Is %command%?](#what-is-command)
-  - [Command Structure](#command-structure)
-  - [General Commands (Any GPU)](#general-commands-any-gpu)
-  - [NVIDIA Commands](#nvidia-commands)
-  - [DLSS and Frame Generation (NVIDIA)](#dlss-and-frame-generation-nvidia)
-    - [What Your GPU Supports](#what-your-gpu-supports)
-    - [Step 1: Add the Launch Command](#step-1-add-the-launch-command)
-    - [Step 2: Enable In-Game](#step-2-enable-in-game)
-    - [If the Game Won't Start](#if-the-game-wont-start)
-  - [NVIDIA Hybrid Laptops](#nvidia-hybrid-laptops)
-  - [AMD Commands](#amd-commands)
-  - [AMD Hybrid Laptops](#amd-hybrid-laptops)
-- [Gamescope](#gamescope)
-  - [Common Options](#common-options)
-  - [Examples](#examples)
-    - [Example: 1080p Upscaling](#example-1080p-upscaling)
-    - [Example: Integer Scaling with VRR](#example-integer-scaling-with-vrr)
-    - [Example: Borderless Window Mode](#example-borderless-window-mode)
-    - [Example: Framerate Capping](#example-framerate-capping)
-- [Steam Shader Pre-caching](#steam-shader-pre-caching)
-  - [Increasing the Shader Cache Size](#increasing-the-shader-cache-size)
-    - [Configure Shader Cache Size](#configure-shader-cache-size)
-- [falcond Performance Daemon](#falcond-performance-daemon)
-  - [Features](#features)
-- [Troubleshooting Proton](#troubleshooting-proton)
-  - [Capturing and Sharing Proton Logs](#capturing-and-sharing-proton-logs)
-- [Related Guides](#related-guides)
-
----
-
 ## Quick Start {#quick-start}
 
 Install all essential gaming tools:

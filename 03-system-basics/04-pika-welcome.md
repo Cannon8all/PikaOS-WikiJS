@@ -2,18 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Key Features](#key-features)
-  - [Setup Steps](#setup-steps)
-- [Recommended Additions](#recommended-additions)
-  - [Gaming Essentials](#gaming-essentials)
-  - [Hardware Support](#hardware-support)
-- [Other Stuff](#other-stuff)
-- [Related Guides](#related-guides)
-
----
-
 > 💡 **Overview:** The PikaOS Welcome App is a Rust-based GTK4 + Libadwaita application that streamlines the setup process for new users. It provides a curated, centralized experience to configure your desktop environment quickly—no terminal required (unless you prefer it).
 
 **Key Benefits:**

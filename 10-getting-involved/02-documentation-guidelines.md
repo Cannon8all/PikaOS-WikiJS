@@ -2,29 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Writing Standards](#writing-standards)
-  - [Heading Style](#heading-style)
-  - [Emoji Usage](#emoji-usage)
-- [Structural Guidelines](#structural-guidelines)
-  - [Horizontal Rules (`---`)](#horizontal-rules----)
-  - [Callout Boxes](#callout-boxes)
-- [Data Presentation](#data-presentation)
-  - [Tables for Dense Information](#tables-for-dense-information)
-  - [Code Examples with Expected Output](#code-examples-with-expected-output)
-- [Cross-Linking](#cross-linking)
-  - [Related Guides Section](#related-guides-section)
-  - [Body Text Links](#body-text-links)
-  - [Anchors and Table of Contents](#anchors-and-table-of-contents)
-- [Micro-Formatting Best Practices](#micro-formatting-best-practices)
-  - [Inline Code](#inline-code)
-  - [Bold Leading Phrases](#bold-leading-phrases)
-- [Checklist for New Guides](#checklist-for-new-guides)
-- [Maintaining Consistency](#maintaining-consistency)
-
----
-
 Welcome to the PikaOS Wiki documentation standards! This guide explains how to write clear, consistent, and professional wiki pages that help users understand PikaOS.
 
 ---

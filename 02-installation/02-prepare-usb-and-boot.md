@@ -2,41 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Why Verify the ISO?](#why-verify-the-iso)
-- [Pre-flight Checklist](#pre-flight-checklist)
-- [Verify ISO Integrity (Recommended)](#verify-iso-integrity-recommended)
-- [Writing the ISO to USB Drive](#writing-the-iso-to-usb-drive)
-- [Tool Comparison Table](#tool-comparison-table)
-- [After Writing: Verify Bootability](#after-writing-verify-bootability)
-- [Quick Reference: Recommended Workflow](#quick-reference-recommended-workflow)
-- [Quick Boot Procedure](#quick-boot-procedure)
-  - [Standard Installation Flow](#standard-installation-flow)
-- [Important Information for MSI Systems](#important-information-for-msi-systems)
-  - [MSI-Specific Boot Procedure](#msi-specific-boot-procedure)
-- [Boot Menu Access by Manufacturer](#boot-menu-access-by-manufacturer)
-- [Detailed Boot Process](#detailed-boot-process)
-  - [Step 1: Prepare Your System](#step-1-prepare-your-system)
-  - [Step 2: Access Boot Menu or BIOS](#step-2-access-boot-menu-or-bios)
-  - [Step 3: Select Boot Device](#step-3-select-boot-device)
-  - [Step 4: PikaOS Boot Menu](#step-4-pikaos-boot-menu)
-  - [Step 5: Installer Environment Loads](#step-5-installer-environment-loads)
-- [Troubleshooting Boot Issues](#troubleshooting-boot-issues)
-  - [Issue: No bootable device found or black screen on USB boot](#issue-no-bootable-device-found-or-black-screen-on-usb-boot)
-  - [Issue: System boots to existing OS instead of USB](#issue-system-boots-to-existing-os-instead-of-usb)
-- [Advanced Boot Parameters](#advanced-boot-parameters)
-  - [How to Use Custom Parameters](#how-to-use-custom-parameters)
-- [Quick Reference: Successful Boot Checklist](#quick-reference-successful-boot-checklist)
-- [Special Cases: Manufacturer-Specific Notes](#special-cases-manufacturer-specific-notes)
-  - [ASUS Systems](#asus-systems)
-  - [Dell Systems](#dell-systems)
-  - [HP Systems](#hp-systems)
-  - [Lenovo Systems](#lenovo-systems)
-- [Related Guides](#related-guides)
-
----
-
 **Create bootable USB drives for PikaOS installation using your preferred tool, and successfully boot from it.** This guide covers ISO verification, USB writing methods, boot procedures, BIOS/UEFI configuration, and troubleshooting for both media preparation and the boot process.
 
 ---
@@ -220,8 +185,6 @@ dd: writing to '/dev/sdb': Broken pipe
 > 💡 **Tip:** For first-time users, GNOME Disks or Balena Etcher provide the best balance of ease and reliability.
 
 ---
-
-
 
 ### After Writing: Verify Bootability {#after-writing-verify-bootability}
 

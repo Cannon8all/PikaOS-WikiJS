@@ -2,17 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Problem](#problem)
-  - [Error Messages](#error-messages)
-- [Root Cause](#root-cause)
-- [Temporary Workaround: Enable Software Cursor](#temporary-workaround-enable-software-cursor)
-  - [Step-by-Step Fix](#step-by-step-fix)
-- [Related Guides](#related-guides)
-
----
-
 ## Problem {#problem}
 
 A critical regression in **KWin (Wayland)** can cause Plasma to repeatedly crash or fail to initialize on systems using newer AMD graphics cards, such as the **Radeon RX 9070**.

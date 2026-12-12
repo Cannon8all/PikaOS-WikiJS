@@ -2,30 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Development Contributions](#development-contributions)
-- [Design Contributions](#design-contributions)
-  - [Visual Identity](#visual-identity)
-  - [Documentation Design](#documentation-design)
-- [Documentation Contributions](#documentation-contributions)
-  - [Wiki Writing](#wiki-writing)
-- [Localization Contributions](#localization-contributions)
-  - [Translation Work](#translation-work)
-- [Community Participation](#community-participation)
-  - [Discussion & Support](#discussion--support)
-- [Quick Start Guide](#quick-start-guide)
-  - [For Developers](#for-developers)
-  - [For Writers](#for-writers)
-  - [For Designers](#for-designers)
-- [Contribution Workflow](#contribution-workflow)
-- [Areas Needing Help](#areas-needing-help)
-- [Contact & Resources](#contact--resources)
-- [Recognition](#recognition)
-- [Related Guides](#related-guides)
-
----
-
 PikaOS thrives on community contributions! Whether you're a developer, designer, writer, or user, there are many ways to help shape the project. This guide outlines the main contribution paths and how to get started.
 
 ---

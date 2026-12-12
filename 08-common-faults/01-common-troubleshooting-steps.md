@@ -6,34 +6,6 @@ A collection of fixes for the most frequently reported PikaOS issues: failed upd
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Using `PikaOS Paste` for Logs](#using-pikaos-paste-for-logs)
-  - [How to Use PikaOS Paste](#how-to-use-pikaos-paste)
-- [Access Terminal via TTY](#access-terminal-via-tty)
-- [Troubleshooting Black Screen Boot](#troubleshooting-black-screen-boot)
-  - [Option A: Boot Older Kernel](#option-a-boot-older-kernel)
-  - [Option B: Boot to Runlevel 3 Terminal](#option-b-boot-to-runlevel-3-terminal)
-  - [Option C: Chroot from Live ISO](#option-c-chroot-from-live-iso)
-- [Legacy NVIDIA Cards (10 Series and Earlier)](#legacy-nvidia-cards-10-series-and-earlier)
-  - [If You Get a Bluescreen](#if-you-get-a-bluescreen)
-  - [If You're Stuck at the Greeter](#if-youre-stuck-at-the-greeter)
-- [Greeter (Login Manager) Issues](#greeter-login-manager-issues)
-- [Keyboard Layout Problems](#keyboard-layout-problems)
-- [Keyboard Input Failure at Login Screen](#keyboard-input-failure-at-login-screen)
-  - [Step 1: Switch to TTY](#step-1-switch-to-tty)
-  - [Step 2: Edit Otter-Greeter Configuration](#step-2-edit-otter-greeter-configuration)
-  - [Step 3: Add or Edit Keyboard Layout Line](#step-3-add-or-edit-keyboard-layout-line)
-  - [Step 4: Save and Reboot](#step-4-save-and-reboot)
-- [AMD GPU KWin Crashes (RX 7000/9000 Series)](#amd-gpu-kwin-crashes-rx-70009000-series)
-- [Bluescreen on Boot](#bluescreen-on-boot)
-- [Reinstall rEFInd After a BIOS Update](#reinstall-refind-after-a-bios-update)
-- [Restore supergfxctl to Default](#restore-supergfxctl-to-default)
-- [Additional Support](#additional-support)
-- [Related Documentation](#related-documentation)
-
----
-
 # Using PikaOS Paste for Logs {#using-pikaos-paste-for-logs}
 
 When asking for help in the Discord, avoid pasting lengthy logs, terminal output, or command results directly into chat. This clutters the channel and makes issues harder to read and track.

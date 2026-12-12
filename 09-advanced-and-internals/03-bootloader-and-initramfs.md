@@ -2,25 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Overview](#overview)
-- [Key Changes from Debian](#key-changes-from-debian)
-  - [1 Bootloader: rEFInd Instead of GRUB](#1-bootloader-refind-instead-of-grub)
-  - [2 Initramfs Generation: booster Instead of mkinitramfs](#2-initramfs-generation-booster-instead-of-mkinitramfs)
-  - [3 Secure Boot Integration via Shim](#3-secure-boot-integration-via-shim)
-- [Technical Details](#technical-details)
-  - [EFI System Partition Structure](#efi-system-partition-structure)
-  - [Booster Initramfs Contents](#booster-initramfs-contents)
-- [Related Documentation](#related-documentation)
-- [Troubleshooting](#troubleshooting)
-  - [rEFInd not appearing with Secure Boot](#refind-not-appearing-with-secure-boot)
-  - [Wrong kernel selected at boot](#wrong-kernel-selected-at-boot)
-  - [Initramfs mounting issues](#initramfs-mounting-issues)
-- [Related Guides](#related-guides)
-
----
-
 ## Overview {#overview}
 
 PikaOS uses a modern bootloader and initramfs setup that differs significantly from stock Debian. This document explains what changed, why it was done, and how it works internally.

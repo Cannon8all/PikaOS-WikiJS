@@ -2,17 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Problem](#problem)
-- [Root Cause](#root-cause)
-- [Solution](#solution)
-  - [Step 1: Open Extension Manager](#step-1-open-extension-manager)
-  - [Step 2: Disable Problematic Extension](#step-2-disable-problematic-extension)
-- [Related Guides](#related-guides)
-
----
-
 ## Problem {#problem}
 
 The **GTK3 Theme** you set keeps randomly changing or resetting.

@@ -2,19 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Available Desktop Environments](#available-desktop-environments)
-- [GNOME - Focused & Calm](#gnome---focused--calm)
-- [KDE Plasma - Familiar & Flexible](#kde-plasma---familiar--flexible)
-- [Hyprland - Polished Tiling](#hyprland---polished-tiling)
-- [Niri - Scrollable Tiling](#niri---scrollable-tiling)
-- [COSMIC - Modern Rust Desktop](#cosmic---modern-rust-desktop)
-- [Converting Between Editions](#converting-between-editions)
-- [Related Guides](#related-guides)
-
----
-
 **PikaOS offers multiple editions to suit different preferences and hardware configurations.** Every edition gets the same PikaOS base; you choose your desktop environment based on workflow preferences and GPU requirements.
 
 ---

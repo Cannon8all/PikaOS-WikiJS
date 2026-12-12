@@ -2,22 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Features](#features)
-- [Usage](#usage)
-- [Configuration](#configuration)
-  - [Configuration options](#configuration-options)
-  - [Core Selection Strategies](#core-selection-strategies)
-  - [AMD-Specific Features](#amd-specific-features)
-  - [Thread Count Defaults](#thread-count-defaults)
-- [Requirements](#requirements)
-- [How It Works](#how-it-works)
-- [Source](#source)
-- [Related Guides](#related-guides)
-
----
-
 Falcon is a lightweight command-line utility designed to optimize game performance on Linux systems.
 
 It works by managing CPU core affinity and system power profiles when launching applications.

@@ -2,15 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-  - [Select Different NVIDIA Driver Versions](#select-different-nvidia-driver-versions)
-- [Important Warnings](#important-warnings)
-  - [Driver Version Compatibility](#driver-version-compatibility)
-- [Related Guides](#related-guides)
-
----
-
 PikaOS provides comprehensive support for NVIDIA GPUs through multiple driver profiles, making it easy to choose the right configuration for your needs.
 
 ---

@@ -2,32 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Critical Warning Before You Begin](#critical-warning-before-you-begin)
-- [Installation Overview](#installation-overview)
-- [Selecting Automatic Partitioning](#selecting-automatic-partitioning)
-  - [Initial Installation Screen](#initial-installation-screen)
-- [Selecting the Installation Disk](#selecting-the-installation-disk)
-  - [Step-by-Step Disk Selection](#step-by-step-disk-selection)
-  - [Understanding Disk Options](#understanding-disk-options)
-- [Advanced Configuration Options](#advanced-configuration-options)
-  - [Filesystem Selection](#filesystem-selection)
-  - [Directory Separation Options](#directory-separation-options)
-  - [Swap Configuration Options](#swap-configuration-options)
-  - [Bootloader (rEFInd) Configuration](#bootloader-refind-configuration)
-- [Special Notes for MSI Motherboard Users](#special-notes-for-msi-motherboard-users)
-  - [MSI-Specific Boot Setting](#msi-specific-boot-setting)
-- [Confirming Changes Before Installation](#confirming-changes-before-installation)
-  - [Review Summary Screen](#review-summary-screen)
-  - [Starting Installation](#starting-installation)
-- [After Installation: First Boot Setup](#after-installation-first-boot-setup)
-- [Quick Reference: Recommended Settings](#quick-reference-recommended-settings)
-  - [For Most Users (Default Configuration)](#for-most-users-default-configuration)
-
-
----
-
 **Complete walkthrough of automatic partitioning with advanced configuration options.** This guide covers filesystem selection, home directory separation, swap configuration, and bootloader settings for your PikaOS installation.
 
 ---
@@ -322,9 +296,7 @@ Once you've confirmed all details:
 
 - [ ] **Install multimedia codecs** — add full codec support for video and audio playback with the multimedia meta package.
 
-
 - [ ] **Install the PikaOS Gaming meta package** — install Steam, Lutris, Wine Staging, and the rest of the gaming suite in one step.
-
 
 *Expected result:* A fully updated system with working graphics drivers, multimedia codecs, and the complete gaming stack, ready for daily use.
 
@@ -339,6 +311,4 @@ Once you've confirmed all details:
 - **Home Separation:** Yes, via Subvolume
 - **Swap:** None/Zram (default)
 - **Bootloader:** Show Selection
-
-
 

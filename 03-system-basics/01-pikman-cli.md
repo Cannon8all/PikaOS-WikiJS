@@ -2,28 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Usage](#usage)
-  - [Basic Commands](#basic-commands)
-- [Global Options](#global-options)
-- [Available Commands](#available-commands)
-  - [pikman install](#pikman-install--install-packages)
-  - [pikman remove](#pikman-remove--remove-packages)
-  - [pikman search](#pikman-search--find-packages)
-  - [pikman show](#pikman-show--package-details)
-  - [pikman upgrade](#pikman-upgrade--upgrade-system)
-- [System Updates](#system-updates)
-- [Native Application Management](#native-application-management)
-- [Container Management](#container-management)
-  - [Creating Your First Container Package](#creating-your-first-container-package)
-  - [Installing Your First Container Package](#installing-your-first-container-package)
-  - [Exporting to Application Launcher](#exporting-to-application-launcher)
-  - [Removing from Application Launcher](#removing-from-application-launcher)
-- [Related Guides](#related-guides)
-
----
-
 > 💡 **Overview:** Pikman is the unified command-line interface for managing packages, containers, and system updates in PikaOS. It provides a simple, consistent way to install software from multiple sources including native repositories, AUR, Fedora packages, and more.
 
 **Quick Start:**
@@ -125,8 +103,6 @@ Display detailed information about a package:
 ```bash
 pikman show firefox
 ```
-
-
 
 ### pikman upgrade — Upgrade System {#pikman-upgrade--upgrade-system}
 

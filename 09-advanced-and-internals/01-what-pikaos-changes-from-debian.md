@@ -2,13 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Modifications](#modifications)
-- [Related Guides](#related-guides)
-
----
-
 ## Modifications {#modifications}
 
 - Debian console-data replaced with KBD (allows systemd-locale1 to be enabled)

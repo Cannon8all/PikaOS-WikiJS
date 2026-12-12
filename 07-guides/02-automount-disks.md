@@ -2,30 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Problem](#problem)
-  - [Root Cause](#root-cause)
-- [Solution: Configure Persistent Mounts](#solution-configure-persistent-mounts)
-  - [Step 1: Install GNOME Disk Utility](#step-1-install-gnome-disk-utility)
-  - [Step 2: Launch Disk Utility](#step-2-launch-disk-utility)
-- [Configure Mount Options](#configure-mount-options)
-  - [1. Select Target Drive](#1-select-target-drive)
-  - [2. Access Mount Options](#2-access-mount-options)
-  - [3. Configure Persistent Mounting](#3-configure-persistent-mounting)
-  - [4. Set Display Name](#4-set-display-name)
-- [Complete Configuration](#complete-configuration)
-  - [Verification Steps](#verification-steps)
-- [Important Notes](#important-notes)
-  - [Steam Integration](#steam-integration)
-  - [File System Compatibility](#file-system-compatibility)
-- [Troubleshooting](#troubleshooting)
-  - [Disk Still Not Mounting After Reboot?](#disk-still-not-mounting-after-reboot)
-  - [GUI Options Grayed Out?](#gui-options-grayed-out)
-- [Related Guides](#related-guides)
-
----
-
 **Additional disks not staying mounted after clicking them in a file manager is a common issue.** This guide shows how to configure persistent disk mounting using the GUI-based `GNOME Disk Utility`.
 
 ---

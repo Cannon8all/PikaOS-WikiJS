@@ -2,28 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Install Otter-Shell](#install-otter-shell)
-  - [Disable Hypridle Service](#disable-hypridle-service)
-  - [Backup Configuration](#backup-configuration)
-  - [Deactivate Default Modules](#deactivate-default-modules)
-- [Add the Otter-Shell Autostart Modules](#add-the-otter-shell-autostart-modules)
-- [Configure Keybinds](#configure-keybinds)
-  - [Launcher](#launcher)
-  - [Otter-Logout](#otter-logout)
-  - [Otter-Lock](#otter-lock)
-- [Otter-OSD](#otter-osd)
-  - [CapsLock](#capslock)
-  - [NumLock](#numlock)
-  - [Audio](#audio)
-  - [Brightness](#brightness)
-  - [Mediakeys](#mediakeys)
-- [Wallpaper and Background Blur](#wallpaper-and-background-blur)
-- [Related Guides](#related-guides)
-
----
-
 ## Install Otter-Shell {#install-otter-shell}
 
 - First, install the core shell.

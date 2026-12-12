@@ -2,16 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Requirements](#requirements)
-- [How It Works](#how-it-works)
-- [Verification](#verification)
-  - [3x and 4x Multi Frame Generation](#3x-and-4x-multi-frame-generation)
-- [Related Guides](#related-guides)
-
----
-
 PikaOS includes a helper wrapper script that simplifies NGX and DSR override settings for Proton's NVAPI. The code can be found [here](https://git.pika-os.com/gfx-packages/nvidia-dlss-switcher).
 
 ---

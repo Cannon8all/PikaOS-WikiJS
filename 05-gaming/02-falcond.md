@@ -2,26 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Features](#features)
-- [Installation](#installation)
-- [Configuration](#configuration)
-  - [Configuration Options](#configuration-options)
-- [Profile Modes](#profile-modes)
-- [Game Profiles](#game-profiles)
-  - [Example Profile](#example-profile)
-  - [Available Options](#available-options)
-  - [User Profiles](#user-profiles)
-- [Service Management](#service-management)
-- [Monitoring](#monitoring)
-- [Source Code](#source-code)
-- [Important Notes](#important-notes)
-  - [Why falcond?](#why-falcond)
-- [Related Guides](#related-guides)
-
----
-
 falcond is a powerful system daemon designed to automatically optimize your Linux gaming experience. It intelligently manages system resources and performance settings on a per-game basis, eliminating the need for manual configuration for each game.
 
 ---

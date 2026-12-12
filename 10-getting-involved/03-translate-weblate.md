@@ -2,32 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Why Contribute Translations?](#why-contribute-translations)
-- [Quick Start Guide](#quick-start-guide)
-  - [Step 2: Select Component Type](#step-2-select-component-type)
-  - [Step 3: Choose Sub-component](#step-3-choose-sub-component)
-  - [Step 4: Select Your Language](#step-4-select-your-language)
-  - [Step 5: Find Untranslated Strings](#step-5-find-untranslated-strings)
-  - [Step 6: Translate & Save](#step-6-translate--save)
-- [Translation Guidelines](#translation-guidelines)
-  - [Preserving Formatting](#preserving-formatting)
-  - [Common Pitfalls to Avoid](#common-pitfalls-to-avoid)
-- [Translation Best Practices](#translation-best-practices)
-  - [Context Matters](#context-matters)
-  - [Quality Checks](#quality-checks)
-- [Translation Review Process](#translation-review-process)
-- [Pro Tips for Translators](#pro-tips-for-translators)
-- [Track Your Impact](#track-your-impact)
-- [Collaboration Features](#collaboration-features)
-  - [Discussion Threads](#discussion-threads)
-  - [Translation Memory](#translation-memory)
-- [Troubleshooting](#troubleshooting)
-- [Related Guides](#related-guides)
-
----
-
 PikaOS on Weblate to make the distribution accessible to speakers worldwide! Your translations directly impact user experience and grow our global community.
 
 ---

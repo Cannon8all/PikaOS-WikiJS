@@ -2,21 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Purpose](#purpose)
-  - [How It Works in PikaOS](#how-it-works-in-pikaos)
-  - [Available Layouts](#available-layouts)
-- [Why PikaOS Includes It by Default](#why-pikaos-includes-it-by-default)
-  - [Immediate Familiarity (Familiar Feel)](#immediate-familiarity-familiar-feel)
-  - [Reduced Setup Time (Quick Start)](#reduced-setup-time-quick-start)
-  - [Consistency and Reliability (Stable System)](#consistency-and-reliability-stable-system)
-  - [Customization Without Complexity (Safe Experimentation)](#customization-without-complexity-safe-experimentation)
-- [Limitations and Important Notes](#limitations-and-important-notes)
-- [Related Guides](#related-guides)
-
----
-
 GNOME Layouts is included by default in PikaOS as part of the system's desktop customization tools. It allows users to instantly switch between complete GNOME Shell interface styles without manually configuring extensions or modifying system settings. This integration supports the PikaOS goal of providing a flexible and user-friendly desktop experience from the moment the system is installed.
 
 ---

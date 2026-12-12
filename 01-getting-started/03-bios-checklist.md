@@ -2,19 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Why Check BIOS Settings?](#why-check-bios-settings)
-- [Pre-Installation Checklist](#pre-installation-checklist)
-- [Step-by-Step Verification Guide](#step-by-step-verification-guide)
-- [Advanced Settings (Optional)](#advanced-settings-optional)
-- [Common Issues & Solutions](#common-issues--solutions)
-- [Manufacturer-Specific Quick Reference](#manufacturer-specific-quick-reference)
-- [After Installation: Re-enabling Secure Boot](#after-installation-re-enabling-secure-boot)
-- [Related Guides](#related-guides)
-
----
-
 **Before installing PikaOS, verify your UEFI/BIOS settings to ensure a smooth installation experience.** This comprehensive checklist covers the essential firmware configurations required for proper booting and hardware compatibility.
 
 ---

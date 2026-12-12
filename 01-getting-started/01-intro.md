@@ -2,19 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Fast, Up-to-Date, and Rolling Release](#fast-up-to-date-and-rolling-release)
-- [One Versatile System](#one-versatile-system)
-- [Play Without the Setup Weekend](#play-without-the-setup-weekend)
-- [Your GPU Has a Day Job Too](#your-gpu-has-a-day-job-too)
-- [Control When You Want It GUIs When You Don't](#control-when-you-want-it-guis-when-you-dont)
-- [System Specifications Overview](#system-specifications-overview)
-- [Related Guides](#related-guides)
-- [Quick Start Checklist](#quick-start-checklist)
-
----
-
 **PikaOS is a modern Linux distribution built on Debian Sid, optimized for gaming, content creation, and daily use.** Get the latest drivers, kernel updates, and tools right out of the box.
 
 ---

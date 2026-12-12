@@ -2,22 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Problem](#problem)
-  - [Root Cause](#root-cause)
-- [Solution: Install CUPS Components](#solution-install-cups-components)
-  - [Option A: Graphical Interface (Recommended)](#option-a-graphical-interface-recommended)
-  - [Option B: Command Line Installation](#option-b-command-line-installation)
-- [Post-Installation Steps](#post-installation-steps)
-  - [Verify Installation](#verify-installation)
-- [Troubleshooting](#troubleshooting)
-  - [Printer Still Not Detected?](#printer-still-not-detected)
-  - [Print Jobs Stuck in Queue?](#print-jobs-stuck-in-queue)
-- [Related Guides](#related-guides)
-
----
-
 **Printers aren't working in PikaOS by default due to security considerations.** This guide explains how to install and configure the CUPS (Common Unix Printing System) printing stack.
 
 ---

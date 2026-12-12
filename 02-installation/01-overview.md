@@ -2,16 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Phase 1: Before You Install](#phase-1-before-you-install)
-- [Phase 2: Install](#phase-2-install)
-- [Phase 3: First Boot](#phase-3-first-boot)
-- [Stuck During Installation?](#stuck-during-installation)
-- [Related Guides](#related-guides)
-
----
-
 This page is the map for the whole install. Follow the phases in order — the actual instructions live on the linked pages, so nothing here repeats them.
 
 ---

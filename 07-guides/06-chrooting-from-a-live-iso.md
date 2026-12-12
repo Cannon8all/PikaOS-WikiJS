@@ -2,27 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Pre-Requisites](#pre-requisites)
-- [Identify Your Installation Type](#identify-your-installation-type)
-- [Standard (Non-Encrypted) Installation Recovery](#standard-non-encrypted-installation-recovery)
-  - [Step 1: Identify Your Partitions](#step-1-identify-your-partitions)
-  - [Step 2: Mount Your Installed System](#step-2-mount-your-installed-system)
-    - [Option A: For Btrfs Filesystems (Default on PikaOS)](#option-a-for-btrfs-filesystems-default-on-pikaos)
-    - [Option B: For Non-Btrfs Filesystems (EXT4, XFS)](#option-b-for-non-btrfs-filesystems-ext4-xfs)
-  - [Step 3: Mount Virtual Filesystems](#step-3-mount-virtual-filesystems)
-  - [Step 4: Configure Network Access](#step-4-configure-network-access)
-  - [Step 5: Enter Chroot Environment](#step-5-enter-chroot-environment)
-    - [Common Recovery Tasks Inside Chroot](#common-recovery-tasks-inside-chroot)
-  - [Step 6: Safe Exit and Cleanup](#step-6-safe-exit-and-cleanup)
-- [LUKS-Encrypted Installation Recovery](#luks-encrypted-installation-recovery)
-  - [Pre-Requisites for Encrypted Systems](#pre-requisites-for-encrypted-systems)
-  - [Additional Steps Before Standard Recovery](#additional-steps-before-standard-recovery)
-- [Related Guides](#related-guides)
-
----
-
 **Recover a broken PikaOS installation using a live ISO environment and chroot commands.** This comprehensive guide covers both standard (non-encrypted) and LUKS-encrypted installations.
 
 ---

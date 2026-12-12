@@ -2,21 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Problem](#problem)
-- [Root Cause](#root-cause)
-- [Solution](#solution)
-  - [Option A: Upgrade Your NVIDIA Driver (Recommended)](#option-a-upgrade-your-nvidia-driver-recommended)
-  - [Option B: Switch Back to OpenGL GSK Renderer](#option-b-switch-back-to-opengl-gsk-renderer)
-    - [Step 1: Create Configuration Directory](#step-1-create-configuration-directory)
-    - [Step 2: Create Environment Config File](#step-2-create-environment-config-file)
-    - [Step 3: Add OpenGL Renderer Setting](#step-3-add-opengl-renderer-setting)
-    - [Step 4: Log Out and Back In](#step-4-log-out-and-back-in)
-- [Related Guides](#related-guides)
-
----
-
 ## Problem {#problem}
 
 **GTK applications fail to open** or crash immediately when using the proprietary NVIDIA driver.

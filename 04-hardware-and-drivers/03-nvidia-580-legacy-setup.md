@@ -2,22 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Supported Hardware](#supported-hardware)
-  - [Pascal Architecture](#pascal-architecture)
-  - [Maxwell Architecture](#maxwell-architecture)
-  - [Volta Architecture](#volta-architecture)
-- [Required Packages](#required-packages)
-- [Installation Procedure](#installation-procedure)
-  - [First Stage: Install the Distro](#first-stage-install-the-distro)
-  - [Second Stage: User Setup and Configuration](#second-stage-user-setup-and-configuration)
-- [Verification](#verification)
-  - [Check NVIDIA Driver Status](#check-nvidia-driver-status)
-- [Related Guides](#related-guides)
-
----
-
 > ℹ️ **Overview:** To maintain full hardware acceleration and system stability on older graphics cards, PikaOS provides a specialized NVIDIA 580 legacy package. Installing this driver automatically pulls in the legacy kernel to ensure future kernel compatibility.
 
 ---

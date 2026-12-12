@@ -2,19 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Problem](#problem)
-- [Root Cause](#root-cause)
-- [Solution: Configure GPU Performance Profile](#solution-configure-gpu-performance-profile)
-  - [Step 1: Install LACT](#step-1-install-lact)
-  - [Step 2: Launch LACT](#step-2-launch-lact)
-  - [Step 3: Configure Performance Settings](#step-3-configure-performance-settings)
-  - [Step 4: Reboot (Recommended)](#step-4-reboot-recommended)
-- [Related Guides](#related-guides)
-
----
-
 ## Problem {#problem}
 
 Experiencing **stuttering** or **performance drops** in games on hybrid laptops with dedicated GPUs.

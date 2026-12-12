@@ -2,13 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Configuration Changes](#configuration-changes)
-- [Related Guides](#related-guides)
-
----
-
 ## Configuration Changes {#configuration-changes}
 
 - fish configured to source /etc/profile

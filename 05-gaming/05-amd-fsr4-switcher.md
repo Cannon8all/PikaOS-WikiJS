@@ -4,14 +4,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Setup Steps](#setup-steps)
-- [Compatibility](#compatibility)
-- [Related Guides](#related-guides)
-
----
-
 ---
 
 ## Setup Steps {#setup-steps}

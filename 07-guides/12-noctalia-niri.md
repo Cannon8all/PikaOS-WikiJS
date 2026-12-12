@@ -2,31 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Prerequisites](#prerequisites)
-- [Installation](#installation)
-- [Deactivate Otter-Shell and Add Noctalia](#deactivate-otter-shell-and-add-noctalia)
-  - [Step 1: Remove Otter-Shell Components](#step-1-remove-otter-shell-components)
-  - [Step 2: Add Noctalia to Startup](#step-2-add-noctalia-to-startup)
-- [Configure Keybinds](#configure-keybinds)
-  - [Remove Otter-Shell Keybinds](#remove-otter-shell-keybinds)
-- [Core Noctalia Keybinds](#core-noctalia-keybinds)
-  - [Launcher](#launcher)
-  - [Control Center](#control-center)
-  - [Settings](#settings)
-  - [Window Switcher](#window-switcher)
-- [Audio Keybinds](#audio-keybinds)
-  - [Replace Otter-Shell Audio Bindings](#replace-otter-shell-audio-bindings)
-- [Brightness Keybinds](#brightness-keybinds)
-  - [Replace Otter-Shell Brightness Bindings](#replace-otter-shell-brightness-bindings)
-- [Wallpaper and Overview Configuration](#wallpaper-and-overview-configuration)
-- [Compositor Settings](#compositor-settings)
-- [Apply Changes](#apply-changes)
-- [Related Guides](#related-guides)
-
----
-
 Complete installation and configuration guide for Noctalia-Shell on Niri desktop.
 
 ---

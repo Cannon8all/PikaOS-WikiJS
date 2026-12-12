@@ -2,26 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Important Requirements](#important-requirements)
-- [Installation & Setup](#installation--setup)
-  - [Step 1: Update System](#step-1-update-system)
-  - [Step 2: Install Required Packages](#step-2-install-required-packages)
-  - [Step 3: Configure Btrfs Snapshots](#step-3-configure-btrfs-snapshots)
-  - [Step 4: Set Up rEFInd Integration](#step-4-set-up-refind-integration)
-- [What's Next](#whats-next)
-  - [Using Snapshots](#using-snapshots)
-- [Troubleshooting](#troubleshooting)
-  - [Snapshots Not Appearing?](#snapshots-not-appearing)
-  - [Secure Boot Conflicts](#secure-boot-conflicts)
-- [Advanced Configuration](#advanced-configuration)
-  - [Custom Snapshot Configurations](#custom-snapshot-configurations)
-  - [Manual Snapshot Creation](#manual-snapshot-creation)
-- [Related Guides](#related-guides)
-
----
-
 PikaOS supports automatic Btrfs snapshots on package operations with bootable entries in rEFInd. This guide covers the complete setup process.
 
 ---

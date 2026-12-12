@@ -2,26 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [First Boot Experience](#first-boot-experience)
-  - [Immediate Actions After Installation](#immediate-actions-after-installation)
-- [Desktop Loading & Welcome Wizard](#desktop-loading--welcome-wizard)
-  - [First Boot Sequence](#first-boot-sequence)
-- [Welcome App Overview](#welcome-app-overview)
-  - [What the Welcome App Helps Configure](#what-the-welcome-app-helps-configure)
-- [Essential First Steps Checklist](#essential-first-steps-checklist)
-  - [Priority 1: System Updates (Critical)](#priority-1-system-updates-critical)
-  - [Priority 2: Install Recommended Applications](#priority-2-install-recommended-applications)
-- [Final Reboot After Setup](#final-reboot-after-setup)
-  - [When to Reboot](#when-to-reboot)
-- [What's Next: Exploring PikaOS](#whats-next-exploring-pikaos)
-  - [Recommended Learning Path](#recommended-learning-path)
-- [Related Guides](#related-guides)
-- [Congratulations!](#congratulations)
-
----
-
 **Essential first steps after installing PikaOS.** This guide covers the initial boot experience, Welcome app configuration, system updates, and recommended setup procedures for a smooth start with your new system.
 
 ---
@@ -146,7 +126,6 @@ After completing initial setup, explore these topics in order:
 
 ---
 
-
 ## Related Guides {#related-guides}
 
 * [**BIOS Checklist**](/01-getting-started/03-bios-checklist) — Configure BIOS settings before installation
@@ -161,8 +140,6 @@ After completing initial setup, explore these topics in order:
 * [**Common Troubleshooting Steps**](/08-common-faults/01-common-troubleshooting-steps) — Comprehensive troubleshooting guide
 
 ---
-
-
 
 ## Congratulations! {#congratulations}
 

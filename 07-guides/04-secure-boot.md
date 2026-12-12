@@ -2,31 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [How It Works](#how-it-works)
-- [Prerequisites](#prerequisites)
-  - [Step 1: Update Your System](#step-1-update-your-system)
-  - [Step 2: Install and Enable](#step-2-install-and-enable)
-  - [Step 3: Enroll the MOK](#step-3-enroll-the-mok)
-    - [Enroll MOK (Machine Owner Key)](#enroll-mok-machine-owner-key)
-  - [Step 4: Enable Secure Boot in Firmware](#step-4-enable-secure-boot-in-firmware)
-  - [Step 5: Verify Configuration](#step-5-verify-configuration)
-- [Additional Information](#additional-information)
-  - [Updates](#updates)
-  - [NVIDIA DKMS Modules](#nvidia-dkms-modules)
-  - [Dual-Boot with Windows](#dual-boot-with-windows)
-  - [Custom Kernels and Modules](#custom-kernels-and-modules)
-  - [Disable Secure Boot Again](#disable-secure-boot-again)
-- [Troubleshooting](#troubleshooting)
-  - [Missed the MOK Enrollment Screen](#missed-the-mok-enrollment-screen)
-  - [Security Violations](#security-violations)
-  - [rEFInd Not Found](#refind-not-found)
-  - [Still Booting Legacy rEFInd](#still-booting-legacy-refind)
-- [Related Guides](#related-guides)
-
----
-
 PikaOS now supports Secure Boot! No more manual signing with sbctl.
 
 ---

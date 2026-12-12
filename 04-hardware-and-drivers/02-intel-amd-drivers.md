@@ -2,15 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Usage of Basic Profiles](#usage-of-basic-profiles)
-  - [For AMD/Intel GPUs](#for-amdintel-gpus)
-  - [AMD-Specific Options](#amd-specific-options)
-- [Related Guides](#related-guides)
-
----
-
 > ℹ️ **Overview:** PikaOS uses open-source Mesa drivers as the default for Intel and AMD GPUs, providing excellent performance and compatibility out of the box. The Driver Manager provides easy access to different driver profiles including stable releases and development versions.
 
 ---

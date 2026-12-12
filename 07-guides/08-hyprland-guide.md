@@ -2,19 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Default Keybindings](#default-keybindings)
-  - [Configuration Tips](#configuration-tips)
-- [Modifying Pikabar Safely](#modifying-pikabar-safely)
-  - [Safe Customization Method](#safe-customization-method)
-- [Troubleshooting](#troubleshooting)
-  - [Hyprland Won't Start?](#hyprland-wont-start)
-  - [Pikabar Not Showing?](#pikabar-not-showing)
-- [Related Guides](#related-guides)
-
----
-
 Hyprland is a dynamic tiling Wayland compositor included in PikaOS. This guide covers essential keybindings, configuration tips, and customization options.
 
 ---

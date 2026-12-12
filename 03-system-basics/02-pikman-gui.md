@@ -2,30 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Main Updates Page](#main-updates-page)
-- [Native Updates (APT)](#native-updates-apt)
-  - [Overview](#overview)
-  - [Description Tab](#description-tab)
-  - [Additional Info Tab](#additional-info-tab)
-  - [Download URIs Tab](#download-uris-tab)
-  - [Transaction Window](#transaction-window)
-- [Flatpak Updates](#flatpak-updates)
-  - [Overview](#overview)
-- [Repository Management](#repository-management)
-  - [Add Remote by URL](#add-remote-by-url)
-  - [Add Remote by File](#add-remote-by-file)
-  - [Installation Target Options](#installation-target-options)
-- [Best Practices](#best-practices)
-- [Troubleshooting](#troubleshooting)
-  - [No updates available](#no-updates-available)
-  - [Update commit fails](#update-commit-fails)
-- [Related Guides](#related-guides)
-- [Next Steps](#next-steps)
-
----
-
 > 💡 **Overview:** The Pikman GUI provides a visual interface for managing packages from multiple sources including native APT repositories, Flatpak remotes, and cross-distribution containers. It shows available updates, manages third-party repositories, and simplifies package operations through an intuitive graphical interface.
 
 ---

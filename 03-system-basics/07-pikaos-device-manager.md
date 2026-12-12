@@ -2,17 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [One-Click Installs](#one-click-installs)
-- [Control Device Drivers Easily](#control-device-drivers-easily)
-  - [Driver Management Features](#driver-management-features)
-- [Other Devices](#other-devices)
-  - [Supported Device Categories](#supported-device-categories)
-- [Related Guides](#related-guides)
-
----
-
 > ℹ️ **Overview:** The PikaOS Device Manager is a modern, feature-rich upgrade to the original Driver Manager. It retains all familiar functionality while adding powerful new tools for comprehensive system hardware management and driver configuration.
 
 ---

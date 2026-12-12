@@ -2,19 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Problem](#problem)
-- [Root Cause](#root-cause)
-- [Solutions](#solutions)
-  - [Option A: Wait for Official Fix](#option-a-wait-for-official-fix)
-  - [Option B: Launch in X11 Mode (Terminal)](#option-b-launch-in-x11-mode-terminal)
-  - [Option C: Use Menu Editor (Recommended)](#option-c-use-menu-editor-recommended)
-  - [Option D: Manual Desktop File Edit](#option-d-manual-desktop-file-edit)
-- [Related Guides](#related-guides)
-
----
-
 ## Problem {#problem}
 
 Blender has an issue on GNOME that won't display the title bar on the main window or popup windows.

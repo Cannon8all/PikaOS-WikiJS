@@ -2,21 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Prepare Windows](#prepare-windows)
-- [Start the PikaOS Installer](#start-the-pikaos-installer)
-  - [Required BIOS Settings](#required-bios-settings)
-- [Partition the Disk](#partition-the-disk)
-  - [EFI System Partition](#efi-system-partition)
-  - [Boot partition](#boot-partition)
-  - [Root partition](#root-partition)
-  - [Home partition (optional)](#home-partition-optional)
-- [Install PikaOS](#install-pikaos)
-  - [Boot Order](#boot-order)
-
----
-
 > ⚠️ **Before you start:** Partitioning your disk carries a risk of data loss. **Back up your important files before proceeding.**
 
 ---

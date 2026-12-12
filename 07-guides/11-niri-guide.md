@@ -2,30 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Default Keybindings](#default-keybindings)
-- [Configuration Guide](#configuration-guide)
-  - [Input Keymap Settings](#input-keymap-settings)
-  - [Monitor Configuration](#monitor-configuration)
-  - [Pikabar Settings](#pikabar-settings)
-- [Modifying Pikabar Safely](#modifying-pikabar-safely)
-  - [Safe Customization Method](#safe-customization-method)
-- [Converting Existing Installation to Niri](#converting-existing-installation-to-niri)
-  - [Conversion Steps](#conversion-steps)
-    - [Step 1: Create Niri Configuration Directory](#step-1-create-niri-configuration-directory)
-    - [Step 2: Remove Conflicting Settings (If Using Hyprland)](#step-2-remove-conflicting-settings-if-using-hyprland)
-    - [Step 3: Install Niri Desktop Environment](#step-3-install-niri-desktop-environment)
-      - [Non-NVIDIA Users](#non-nvidia-users)
-      - [NVIDIA Users](#nvidia-users)
-    - [Step 4: Select Niri at Login](#step-4-select-niri-at-login)
-- [Troubleshooting](#troubleshooting)
-  - [Niri Doesn't Start After Installation?](#niri-doesnt-start-after-installation)
-  - [Display Issues on NVIDIA GPU?](#display-issues-on-nvidia-gpu)
-- [Related Guides](#related-guides)
-
----
-
 Niri is a dynamic tiling Wayland compositor designed for simplicity and elegance. This comprehensive guide covers keybindings, configuration, installation, and customization options.
 
 ---

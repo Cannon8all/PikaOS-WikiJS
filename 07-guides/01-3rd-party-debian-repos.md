@@ -2,20 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Problem Description](#problem-description)
-  - [Root Cause](#root-cause)
-- [Solution: Specify Valid Codename Manually](#solution-specify-valid-codename-manually)
-  - [Modified Command Format](#modified-command-format)
-  - [General Pattern for Other Repositories](#general-pattern-for-other-repositories)
-- [Important Considerations](#important-considerations)
-  - [Security & Compatibility](#security--compatibility)
-  - [When NOT to Use This Method](#when-not-to-use-this-method)
-- [Related Guides](#related-guides)
-
----
-
 PikaOS is based on Debian, but some 3rd-party repositories may fail to install correctly due to codename mismatches. This guide explains how to manually specify valid Debian codenames.
 
 ---

@@ -2,27 +2,6 @@
 
 ---
 
-## Table of Contents {#table-of-contents}
-
-- [Prerequisites](#prerequisites)
-- [Installation](#installation)
-- [Deactivate Otter-Shell](#deactivate-otter-shell)
-- [Add Noctalia-Shell](#add-noctalia-shell)
-- [Configure Keybinds](#configure-keybinds)
-  - [Core Noctalia Keybinds](#core-noctalia-shell-keybinds)
-    - [Step 1: Remove Otter-Shell Keybinds](#step-1-remove-otter-shell-keybinds)
-    - [Step 2: Add Noctalia Variables](#step-2-add-noctalia-shell-variables)
-    - [Step 3: Add Noctalia Keybinds](#step-3-add-noctalia-shell-keybinds)
-  - [Audio Keybinds](#audio-keybinds)
-  - [Brightness Keybinds](#brightness-keybinds)
-- [Window Rules](#window-rules)
-  - [Enable Blur for Noctalia Components](#enable-blur-for-noctalia-components)
-  - [Noctalia Settings Window Rule](#noctalia-shell-settings-window-rule)
-- [Apply Changes](#apply-changes)
-- [Related Guides](#related-guides)
-
----
-
 Complete installation and configuration guide for Noctalia-Shell on Hyprland desktop.
 
 ---

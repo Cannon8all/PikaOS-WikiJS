@@ -128,7 +128,7 @@ pikman upgrade
 
 # Keyboard Input Failure at Login Screen {#keyboard-input-failure-at-login-screen}
 
-**If your keyboard input isn't recognized specifically in `otter-greeter` (but works elsewhere):
+**If your keyboard input isn't recognized specifically in `otter-greeter` (but works elsewhere):**
 
 ### Step 1: Switch to TTY {#step-1-switch-to-tty}
 

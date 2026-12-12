@@ -1,0 +1,175 @@
+# PikaOS Post-Installation Setup Guide {#pikaos-post-installation-setup-guide}
+
+---
+
+## Table of Contents {#table-of-contents}
+
+- [First Boot Experience](#first-boot-experience)
+  - [Immediate Actions After Installation](#immediate-actions-after-installation)
+- [Desktop Loading & Welcome Wizard](#desktop-loading--welcome-wizard)
+  - [First Boot Sequence](#first-boot-sequence)
+- [Welcome App Overview](#welcome-app-overview)
+  - [What the Welcome App Helps Configure](#what-the-welcome-app-helps-configure)
+- [Essential First Steps Checklist](#essential-first-steps-checklist)
+  - [Priority 1: System Updates (Critical)](#priority-1-system-updates-critical)
+  - [Priority 2: Install Recommended Applications](#priority-2-install-recommended-applications)
+- [Final Reboot After Setup](#final-reboot-after-setup)
+  - [When to Reboot](#when-to-reboot)
+- [What's Next: Exploring PikaOS](#whats-next-exploring-pikaos)
+  - [Recommended Learning Path](#recommended-learning-path)
+- [Related Guides](#related-guides)
+- [Congratulations!](#congratulations)
+
+---
+
+**Essential first steps after installing PikaOS.** This guide covers the initial boot experience, Welcome app configuration, system updates, and recommended setup procedures for a smooth start with your new system.
+
+---
+
+## First Boot Experience {#first-boot-experience}
+
+### Immediate Actions After Installation {#immediate-actions-after-installation}
+
+When installation completes and system prompts reboot:
+
+1. **Remove USB drive** when prompted (or before reboot)
+2. System begins automatic restart sequence
+3. Wait for PikaOS bird logo to appear on screen
+4. **Press Enter** at the bird logo to start your new system
+
+> 💡 **Tip:** If you don't press Enter, system may attempt to boot from existing OS (if dual-booting) or show the rEFInd bootloader menu instead of starting PikaOS directly.
+
+---
+
+## Desktop Loading & Welcome Wizard {#desktop-loading--welcome-wizard}
+
+### First Boot Sequence {#first-boot-sequence}
+
+**Expected flow after pressing Enter:**
+1. System loads PikaOS desktop environment
+2. **First boot wizard appears automatically** — titled "Welcome to PikaOS"
+3. Click **"Let's Start"** button to begin setup steps
+4. Follow guided configuration process
+5. System may prompt for final reboot when complete
+
+> 💡 **Tip:** Take your time through the wizard — it guides you through essential configuration steps tailored to your system and preferences.
+
+---
+
+## Welcome App Overview {#welcome-app-overview}
+
+The Welcome app (Pika Hub) is PikaOS's central configuration interface, designed to help new users get started quickly while providing advanced options for experienced users.
+
+### What the Welcome App Helps Configure {#what-the-welcome-app-helps-configure}
+
+| Feature | Description | Priority |
+| :--- | :--- | :---: |
+| **System Updates** | Check and install latest updates | Critical |
+| **Repository Selection** | Choose software sources | Recommended |
+| **Recommended Apps** | Install popular applications | Optional |
+| **Desktop Customization** | Personalize appearance and behavior | Optional |
+| **System Tools** | Access to PikaOS utilities | Optional |
+
+> 💡 **Tip:** The Welcome app opens automatically after installation. If it doesn't appear, you can launch it from the application menu or by running `pika-welcome` in terminal.
+
+---
+
+## Essential First Steps Checklist {#essential-first-steps-checklist}
+
+### Priority 1: System Updates (Critical) {#priority-1-system-updates-critical}
+
+**Run system updates immediately after first boot:**
+
+```bash
+# Update package lists and upgrade installed packages
+pikman upgrade
+```
+
+**What this does:**
+- Installs latest security patches
+- Updates all installed applications
+- Ensures kernel is current version
+- Fixes any installation-time issues
+
+> ⚠️ **Warning:** Always update immediately after installation to ensure system stability and security. Outdated packages may have known vulnerabilities.
+
+---
+
+### Priority 2: Install Recommended Applications {#priority-2-install-recommended-applications}
+
+**Use the Welcome app to install common applications:**
+
+| Category | Suggested Apps | Purpose |
+| :--- | :---: | :--- |
+| **Productivity** | LibreOffice, GIMP, Inkscape | Office suite and graphics editing |
+| **Media** | VLC, MPV, Audacity | Video/audio playback and editing |
+| **Development** | VS Code, Git, Terminal tools | Software development environment |
+| **Utilities** | Timeshift, Disk Usage Analyzer | System backup and monitoring |
+
+> 💡 **Tip:** The Welcome app provides curated recommendations based on your desktop environment. Review suggestions before installing to avoid unnecessary bloat.
+
+---
+
+## Final Reboot After Setup {#final-reboot-after-setup}
+
+### When to Reboot {#when-to-reboot}
+
+The Welcome wizard may instruct you to reboot in these scenarios:
+
+| Scenario | Reason for Reboot |
+| :--- | :--- |
+| **Kernel updated** | New kernel requires restart to load |
+| **Graphics drivers changed** | Proprietary NVIDIA/AMD drivers need reload |
+| **System configuration modified** | Core settings changes take effect |
+| **Welcome wizard complete** | Final setup steps require fresh session |
+
+---
+
+## What's Next: Exploring PikaOS {#whats-next-exploring-pikaos}
+
+### Recommended Learning Path {#recommended-learning-path}
+
+After completing initial setup, explore these topics in order:
+
+1. **System Basics** (Understanding Core Tools)
+   * [**Pikman CLI Guide**](/03-system-basics/01-pikman-cli) — Command-line package management
+   * [**Pikman GUI**](/03-system-basics/02-pikman-gui) — Graphical software manager
+   * [**Repository Management**](/03-system-basics/03-repositories) — Configure software sources
+
+2. **Hardware & Drivers** (Optimizing Your System)
+   * [**NVIDIA Drivers Setup**](/04-hardware-and-drivers/01-nvidia-drivers) — Complete NVIDIA GPU configuration
+   * [**Intel AMD Drivers**](/04-hardware-and-drivers/02-intel-amd-drivers) — Older hardware compatibility
+
+3. **Gaming Setup** (If Applicable)
+   * [**Gaming on PikaOS**](/05-gaming/01-gaming-on-pikaos) — Complete gaming configuration guide
+   * [**Falcond**](/05-gaming/02-falcond) — Choose the right Proton version for games
+
+---
+
+
+## Related Guides {#related-guides}
+
+* [**BIOS Checklist**](/01-getting-started/03-bios-checklist) — Configure BIOS settings before installation
+* [**Preparing USB and Booting**](/02-installation/02-prepare-usb-and-boot) — Write ISO to USB, verify checksum, boot the installer
+* [**Guided Installation**](/02-installation/03-guided-install) — Automated partitioning with advanced filesystem options
+* [**Dual Boot Windows**](/02-installation/05-dual-boot-windows) — Safe Windows coexistence configuration and setup
+* [**Pikman CLI Guide**](/03-system-basics/01-pikman-cli) — Command-line package management
+* [**Kernel Manager**](/03-system-basics/05-kernel-manager) — Update and manage kernel versions
+* [**Automount Disks**](/07-guides/02-automount-disks) — Mount extra drives automatically
+* [**CUPS Printer Stack**](/07-guides/03-cups-printers) — Install and configure printers
+* [**Secure Boot Setup**](/07-guides/04-secure-boot) — Enable Secure Boot for enhanced security (optional)
+* [**Common Troubleshooting Steps**](/08-common-faults/01-common-troubleshooting-steps) — Comprehensive troubleshooting guide
+
+---
+
+
+
+## Congratulations! {#congratulations}
+
+You've successfully completed the initial PikaOS setup. Your system is now ready for regular use with:
+- ✅ Latest updates and security patches installed
+- ✅ Properly configured desktop environment
+- ✅ Essential applications available
+- ✅ Foundation for advanced customization laid
+
+**Next steps:** Explore the [Gaming Guide](/05-gaming/01-gaming-on-pikaos) if you want to start playing games, or dive into [System Basics](/03-system-basics/01-pikman-cli) to master PikaOS tools and commands.

@@ -1,0 +1,98 @@
+# Dual Boot with Windows {#dual-boot-with-windows}
+
+---
+
+## Table of Contents {#table-of-contents}
+
+- [Prepare Windows](#prepare-windows)
+- [Start the PikaOS Installer](#start-the-pikaos-installer)
+  - [Required BIOS Settings](#required-bios-settings)
+- [Partition the Disk](#partition-the-disk)
+  - [EFI System Partition](#efi-system-partition)
+  - [Boot partition](#boot-partition)
+  - [Root partition](#root-partition)
+  - [Home partition (optional)](#home-partition-optional)
+- [Install PikaOS](#install-pikaos)
+  - [Boot Order](#boot-order)
+
+---
+
+> ⚠️ **Before you start:** Partitioning your disk carries a risk of data loss. **Back up your important files before proceeding.**
+
+---
+
+## Prepare Windows {#prepare-windows}
+
+1. Open the **Windows Disk Partition Manager** (search for "Create and format hard disk partitions" in the Start menu).
+2. **Right-click and shrink your C: volume**
+
+   Free up space for PikaOS. Decide how much space you want to dedicate to PikaOS and shrink the volume by that amount.
+3. Close the partition manager and **shut down Windows**.
+4. Boot into your **PikaOS live USB/medium**.
+
+---
+
+## Start the PikaOS Installer {#start-the-pikaos-installer}
+
+### Required BIOS Settings {#required-bios-settings}
+
+Before installing, make sure your BIOS/UEFI is configured correctly
+
+Once set, boot into your PikaOS live medium.
+
+1. From the live desktop, select **Install Distro to System**.
+2. Choose your **language**, **keyboard layout**, and **timezone**.
+3. When asked how to partition the drive, select **Manually Partition the Drive**.
+4. Click **Open Disk Partitioning Utility** in the bottom-left corner.
+
+---
+
+## Partition the Disk {#partition-the-disk}
+
+In the Disk Partitioner, right-click your **free space** (the space you freed up from Windows) and select **New** to create each of the following partitions, in order:
+
+### EFI System Partition {#efi-system-partition}
+
+- Size: `512 MiB`
+- Filesystem: `EFI System Partition`
+
+### Boot partition {#boot-partition}
+
+- Size: `1024 MiB` (1 GB)
+- Filesystem: ext4
+
+### Root partition {#root-partition}
+
+- Size: remaining free space (or leave some free space aside if you plan to add a separate Home partition)
+- Filesystem: ext4
+
+### Home partition (optional) {#home-partition-optional}
+
+- Size: e.g., `50 GB` or less (if you want a separate home partition)
+- Filesystem: ext4
+
+---
+
+## Install PikaOS {#install-pikaos}
+
+Click **Apply**. The installer will write files and install the bootloader.
+
+When complete, reboot into your new system!
+
+---
+
+### Boot Order {#boot-order}
+
+Make sure PikaOS appears in your boot menu (rEFInd handles this by default). You should see entries for:
+
+- Windows Boot Manager
+- PikaOS (your main bootloader)
+- PikaOS `Secure Boot` (if you enabled it)
+
+---
+
+## Related Guides {#related-guides}
+
+* [**Preparing USB and Booting**](/02-installation/02-prepare-usb-and-boot) — Write the ISO to USB and boot the installer
+* [**Secure Boot Setup Guide**](/07-guides/04-secure-boot) — Enable Secure Boot for enhanced security
+* [**Common Troubleshooting Steps**](/08-common-faults/01-common-troubleshooting-steps) — Fix issues after installing

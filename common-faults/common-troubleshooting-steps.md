@@ -98,7 +98,7 @@ After logging back in, you can remove the faulty or unsupported kernel using the
 
 ---
 
-## Greeter (Login Manager) Issues {#greeter-login-manager-issues}
+# Greeter (Login Manager) Issues {#greeter-login-manager-issues}
 
 **If your greeter fails to start or behaves incorrectly:**
 
@@ -112,7 +112,7 @@ Replace `otter-greeter` with the package name of whichever greeter/display manag
 
 ---
 
-## Keyboard Layout Problems {#keyboard-layout-problems}
+# Keyboard Layout Problems {#keyboard-layout-problems}
 
 **To reconfigure your keyboard layout system-wide:**
 

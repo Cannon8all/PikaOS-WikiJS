@@ -6,7 +6,7 @@ A collection of fixes for the most frequently reported PikaOS issues: failed upd
 
 ---
 
-# Using PikaOS Paste for Logs {#using-pikaos-paste-for-logs}
+## Using PikaOS Paste for Logs {#using-pikaos-paste-for-logs}
 
 When asking for help in the Discord, avoid pasting lengthy logs, terminal output, or command results directly into chat. This clutters the channel and makes issues harder to read and track.
 
@@ -32,7 +32,7 @@ When asking for help in the Discord, avoid pasting lengthy logs, terminal output
 
 ---
 
-# Access Terminal via TTY {#access-terminal-via-tty}
+## Access Terminal via TTY {#access-terminal-via-tty}
 
 **Linux provides virtual terminals (TTYs) separate from your graphical login screen.**
 
@@ -46,7 +46,7 @@ You can now troubleshoot from the terminal.
 
 ---
 
-# Troubleshooting Black Screen Boot {#troubleshooting-black-screen-boot}
+## Troubleshooting Black Screen Boot {#troubleshooting-black-screen-boot}
 
 **Use this method when you can't get a graphical session and can't drop into a TTY.**
 
@@ -75,7 +75,7 @@ If neither option works, you can still reach your installed system by chrooting 
 
 ---
 
-# Legacy NVIDIA Cards (10 Series and Earlier) {#legacy-nvidia-cards-10-series-and-earlier}
+## Legacy NVIDIA Cards (10 Series and Earlier) {#legacy-nvidia-cards-10-series-and-earlier}
 
 **If you have bluescreen or greeter issues with older NVIDIA cards:**
 
@@ -98,7 +98,7 @@ After logging back in, you can remove the faulty or unsupported kernel using the
 
 ---
 
-# Greeter (Login Manager) Issues {#greeter-login-manager-issues}
+## Greeter (Login Manager) Issues {#greeter-login-manager-issues}
 
 **If your greeter fails to start or behaves incorrectly:**
 
@@ -112,7 +112,7 @@ Replace `otter-greeter` with the package name of whichever greeter/display manag
 
 ---
 
-# Keyboard Layout Problems {#keyboard-layout-problems}
+## Keyboard Layout Problems {#keyboard-layout-problems}
 
 **To reconfigure your keyboard layout system-wide:**
 
@@ -126,7 +126,7 @@ pikman upgrade
 
 ---
 
-# Keyboard Input Failure at Login Screen {#keyboard-input-failure-at-login-screen}
+## Keyboard Input Failure at Login Screen {#keyboard-input-failure-at-login-screen}
 
 **If your keyboard input isn't recognized specifically in `otter-greeter` (but works elsewhere):
 
@@ -158,7 +158,7 @@ Replace gb with your required keyboard layout code (e.g., us, de, fr).
 
 ---
 
-# AMD GPU KWin Crashes (RX 7000/9000 Series) {#amd-gpu-kwin-crashes-rx-70009000-series}
+## AMD GPU KWin Crashes (RX 7000/9000 Series) {#amd-gpu-kwin-crashes-rx-70009000-series}
 
 On some newer AMD graphics cards (such as Radeon RX 9070), KWin (Wayland) can repeatedly crash or fail to initialize, often accompanied by `Unsupported screen format RA24` errors in logs.
 
@@ -168,7 +168,7 @@ A temporary workaround (forcing a software cursor) is available until an upstrea
 
 ---
 
-# Bluescreen on Boot {#bluescreen-on-boot}
+## Bluescreen on Boot {#bluescreen-on-boot}
 
 **If you get stuck at a bluescreen:**
 
@@ -179,7 +179,7 @@ If that fails, follow [Troubleshooting Black Screen Boot](#troubleshooting-black
 
 ---
 
-# Reinstall rEFInd After a BIOS Update {#reinstall-refind-after-a-bios-update}
+## Reinstall rEFInd After a BIOS Update {#reinstall-refind-after-a-bios-update}
 
 BIOS updates can sometimes clear the NVRAM entries, which removes rEFInd from the boot menu. To reinstall it, run:
 
@@ -191,7 +191,7 @@ sudo refind-install
 
 ---
 
-# Restore supergfxctl to Default {#restore-supergfxctl-to-default}
+## Restore supergfxctl to Default {#restore-supergfxctl-to-default}
 
 If `supergfxctl` was set to a mode your GPU does not support, the graphics stack may fail to start correctly. Restore it to the default hybrid mode:
 

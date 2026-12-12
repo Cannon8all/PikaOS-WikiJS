@@ -2,8 +2,8 @@
 
 Browse the pages in this section.
 
-- [Getting Involved](/10-getting-involved/01-overview)
-- [Documentation Guidelines](/10-getting-involved/02-documentation-guidelines)
-- [Translate with Weblate](/10-getting-involved/03-translate-weblate)
-- [Feedback & Suggestions](/10-getting-involved/04-feedback)
+- [Getting Involved](/getting-involved/overview)
+- [Documentation Guidelines](/getting-involved/documentation-guidelines)
+- [Translate with Weblate](/getting-involved/translate-weblate)
+- [Feedback & Suggestions](/getting-involved/feedback)
 

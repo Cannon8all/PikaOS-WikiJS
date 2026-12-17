@@ -5,7 +5,7 @@ Browse the pages in this section.
 - [3rd-Party Debian Repositories Setup Guide](/guides/3rd-party-debian-repos)
 - [Auto-Mount Disks with GNOME Disk Utility](/guides/automount-disks)
 - [CUPS Printer Stack Installation Guide](/guides/cups-printers)
-- [Secure Boot Setup Guide](/guides/secure-boot)
+- [Secure Boot](/guides/secure-boot)
 - [Snapper Btrfs with Automatic Boot Entries](/guides/snapper-btrfs)
 - [Chroot from Live ISO - System Recovery Guide](/guides/chrooting-from-a-live-iso)
 - [Winboat Installation Guide](/guides/winboat)

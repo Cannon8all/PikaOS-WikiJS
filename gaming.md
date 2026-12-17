@@ -7,4 +7,5 @@ Browse the pages in this section.
 - [Falcon - Performance Optimization Utility](/gaming/falcon-gamemode)
 - [NVIDIA DLSS Switcher](/gaming/nvidia-dlss-switcher)
 - [AMD FSR4 Switcher - Upscaling for AMD GPUs](/gaming/amd-fsr4-switcher)
+- [Anti-cheat (EAC v2): Fortnite and other EAC games](/gaming/anti-cheat)
 

@@ -69,6 +69,7 @@ Read in order: overview → prepare USB → install → post-install.
 | Document | Description |
 |----------|-------------|
 | [Gaming on PikaOS](/gaming/gaming-on-pikaos) | Complete gaming overview: Proton versions, launch commands, Gamescope |
+| [Anti-Cheat (EAC v2): Fortnite and Other EAC Games](/gaming/anti-cheat) | Play Fortnite and other EAC games |
 | [falcond](/gaming/falcond) | Automatic game optimization daemon with per-game profiles |
 | [Falcon Gamemode](/gaming/falcon-gamemode) | Manual performance optimization utility |
 | [NVIDIA DLSS Switcher](/gaming/nvidia-dlss-switcher) | Update and toggle DLSS versions per game |

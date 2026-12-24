@@ -1,7 +1,3 @@
-# What PikaOS Changes from Debian {#what-pikaos-changes-from-debian}
-
----
-
 ## Modifications {#modifications}
 
 - Debian console-data replaced with KBD (allows systemd-locale1 to be enabled)

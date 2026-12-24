@@ -1,5 +1,3 @@
-# Gaming on PikaOS {#gaming-on-pikaos}
-
 PikaOS ships with the latest graphics drivers out of the box. Your GPU is ready for gaming from the first boot.
 
 ---

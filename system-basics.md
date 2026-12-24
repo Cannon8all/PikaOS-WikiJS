@@ -1,5 +1,3 @@
-# System Basics
-
 Browse the pages in this section.
 
 - [Pikman CLI - PikaOS Package Manager](/system-basics/pikman-cli)

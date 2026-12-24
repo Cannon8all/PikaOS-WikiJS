@@ -1,5 +1,3 @@
-# Getting Started
-
 Browse the pages in this section.
 
 - [Welcome to PikaOS - Introduction Guide](/getting-started/intro)

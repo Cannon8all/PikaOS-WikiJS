@@ -1,7 +1,3 @@
-# Common Troubleshooting Steps {#common-troubleshooting-steps}
-
----
-
 A collection of fixes for the most frequently reported PikaOS issues: failed updates, broken display managers, keyboard problems, and being locked out of a graphical session.
 
 ---

@@ -1,5 +1,3 @@
-# Hardware & Drivers
-
 Browse the pages in this section.
 
 - [NVIDIA Drivers in PikaOS](/hardware-and-drivers/nvidia-drivers)

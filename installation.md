@@ -1,5 +1,3 @@
-# Installation
-
 Browse the pages in this section.
 
 - [PikaOS Installation Overview](/installation/overview)

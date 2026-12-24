@@ -1,7 +1,3 @@
-# Documentation Guidelines {#documentation-guidelines}
-
----
-
 Welcome to the PikaOS Wiki documentation standards! This guide explains how to write clear, consistent, and professional wiki pages that help users understand PikaOS.
 
 ---

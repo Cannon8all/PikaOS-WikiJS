@@ -1,7 +1,3 @@
-# Secure Boot {#secure-boot}
-
----
-
 PikaOS works with Secure Boot turned on. No signing things yourself with sbctl.
 
 Here's how it works. Your PC trusts Microsoft's keys, so PikaOS uses shim (a tiny bootloader Microsoft has signed) to start rEFInd. rEFInd, the kernel and the kernel modules are signed with the PikaOS key. You tell your PC to trust that key once, and after that updates take care of themselves.

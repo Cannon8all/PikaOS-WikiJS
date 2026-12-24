@@ -1,5 +1,3 @@
-# Advanced & Internals
-
 Browse the pages in this section.
 
 - [What PikaOS Changes from Debian](/advanced-and-internals/what-pikaos-changes-from-debian)

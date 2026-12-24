@@ -1,5 +1,3 @@
-# Guides
-
 Browse the pages in this section.
 
 - [3rd-Party Debian Repositories Setup Guide](/guides/3rd-party-debian-repos)

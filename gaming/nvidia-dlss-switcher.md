@@ -1,7 +1,3 @@
-# NVIDIA DLSS Switcher {#nvidia-dlss-switcher}
-
----
-
 PikaOS includes a helper wrapper script that simplifies NGX and DSR override settings for Proton's NVAPI. The code can be found [here](https://git.pika-os.com/gfx-packages/nvidia-dlss-switcher).
 
 ---

@@ -1,5 +1,3 @@
-# Getting Involved
-
 Browse the pages in this section.
 
 - [Getting Involved](/getting-involved/overview)

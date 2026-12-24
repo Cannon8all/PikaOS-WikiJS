@@ -1,5 +1,3 @@
-# Common Faults
-
 Browse the pages in this section.
 
 - [Common Troubleshooting Steps](/common-faults/common-troubleshooting-steps)

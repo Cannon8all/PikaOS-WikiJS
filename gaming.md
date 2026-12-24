@@ -1,5 +1,3 @@
-# Gaming
-
 Browse the pages in this section.
 
 - [Gaming on PikaOS](/gaming/gaming-on-pikaos)

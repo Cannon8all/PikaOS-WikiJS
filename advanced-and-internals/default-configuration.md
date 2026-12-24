@@ -1,7 +1,3 @@
-# Default Configuration {#default-configuration}
-
----
-
 ## Configuration Changes {#configuration-changes}
 
 - fish configured to source /etc/profile

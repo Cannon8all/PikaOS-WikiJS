@@ -11,7 +11,8 @@ This page is the map for the whole install. Follow the phases in order — the a
 Decide what you're installing and get the machine ready.
 
 - **[Introduction](/getting-started/intro)** — what PikaOS is, plus the pre-install checklist
-- **[Editions Guide](/getting-started/editions)** — GNOME, KDE, Hyprland, Niri or COSMIC, and whether you need the NVIDIA ISO
+- **[Which ISO to Download](/getting-started/which-iso)** — full vs minimal ISO, and which desktops the installer offers
+- **[Editions Guide](/getting-started/editions)** — GNOME, KDE, Hyprland, Niri or COSMIC in detail
 - **[BIOS Checklist](/getting-started/bios-checklist)** — Secure Boot, CSM, UEFI mode and SATA settings
 
 > ⚠️ **Don't skip this phase.** Rushing past the firmware and ISO checks is the most common reason installs fail.

@@ -2,7 +2,7 @@
 
 ---
 
-**PikaOS offers multiple editions to suit different preferences and hardware configurations.** Every edition gets the same PikaOS base; you choose your desktop environment based on workflow preferences and GPU requirements.
+**PikaOS offers multiple editions to suit different preferences and hardware configurations.** Every edition gets the same PikaOS base; you choose your desktop environment based on your workflow. The installer detects your GPU and picks the driver automatically — there is no separate NVIDIA ISO. Two desktops come on the ISO and the rest are added after installing. See [Which ISO to Download](/getting-started/which-iso).
 
 ---
 
@@ -21,12 +21,7 @@ The desktop environment determines your graphical interface and workflow style. 
 - **Customization:** Minimal by default, extensible via extensions
 - **Experience:** Calm, distraction-free interface
 
-**Downloads:**
-
-| Version              | Description                               | Link                                                                   |
-|:-------------------- |:----------------------------------------- |:---------------------------------------------------------------------- |
-| **Standard Edition** | Open-source drivers for AMD/Intel         | [Download GNOME ISO](https://pika-os.com/#editions)               |
-| **NVIDIA Edition**   | Pre-configured proprietary NVIDIA drivers | [Download GNOME NVIDIA ISO](https://pika-os.com/#editions) |
+**Availability:** not offered by the installer — add it after installing via **Welcome** → **Setup** → **Switch desktop** (see [Which ISO to Download](/getting-started/which-iso#pick-a-desktop-environment)).
 
 > 💡 **Tip:** GNOME is perfect if you want the computer to stay out of your way and focus on your work.
 
@@ -41,12 +36,7 @@ The desktop environment determines your graphical interface and workflow style. 
 - **Customization:** Extensive configuration options out of the box
 - **Experience:** Familiar interface with powerful capabilities
 
-**Downloads:**
-
-| Version              | Description                               | Link                                                               |
-|:-------------------- |:----------------------------------------- |:------------------------------------------------------------------ |
-| **Standard Edition** | Open-source drivers for AMD/Intel         | [Download KDE ISO](https://pika-os.com/#editions)               |
-| **NVIDIA Edition**   | Pre-configured proprietary NVIDIA drivers | [Download KDE NVIDIA ISO](https://pika-os.com/#editions) |
+**Availability:** included on both the Full and Minimal ISOs.
 
 > 💡 **Tip:** KDE Plasma is ideal if you want a familiar Windows-like experience with endless customization options.
 
@@ -61,12 +51,7 @@ The desktop environment determines your graphical interface and workflow style. 
 - **Customization:** Pre-configured but fully customizable via Lua scripts
 - **Experience:** Modern, animated tiling window manager
 
-**Downloads:**
-
-| Version              | Description                               | Link                                                                         |
-|:-------------------- |:----------------------------------------- |:---------------------------------------------------------------------------- |
-| **Standard Edition** | Open-source drivers for AMD/Intel         | [Download Hyprland ISO](https://pika-os.com/#editions)               |
-| **NVIDIA Edition**   | Pre-configured proprietary NVIDIA drivers | [Download Hyprland NVIDIA ISO](https://pika-os.com/#editions) |
+**Availability:** not offered by the installer — add it after installing via **Welcome** → **Setup** → **Switch desktop** (see [Which ISO to Download](/getting-started/which-iso#pick-a-desktop-environment)).
 
 > 💡 **Tip:** Hyprland is perfect if you want a modern tiling workflow with beautiful animations already dialed in.
 
@@ -81,12 +66,7 @@ The desktop environment determines your graphical interface and workflow style. 
 - **Customization:** Configurable via KDL (`Kdl DSL`) configuration language
 - **Experience:** Learn by using it, unconventional but powerful
 
-**Downloads:**
-
-| Version              | Description                               | Link                                                                 |
-|:-------------------- |:----------------------------------------- |:-------------------------------------------------------------------- |
-| **Standard Edition** | Open-source drivers for AMD/Intel         | [Download Niri ISO](https://pika-os.com/#editions)               |
-| **NVIDIA Edition**   | Pre-configured proprietary NVIDIA drivers | [Download Niri NVIDIA ISO](https://pika-os.com/#editions) |
+**Availability:** not offered by the installer — add it after installing via **Welcome** → **Setup** → **Switch desktop** (see [Which ISO to Download](/getting-started/which-iso#pick-a-desktop-environment)).
 
 > 💡 **Tip:** Niri is ideal if you want to experiment with a unique tiling approach and learn by using it.
 
@@ -101,12 +81,7 @@ The desktop environment determines your graphical interface and workflow style. 
 - **Customization:** Growing ecosystem with focus on usability
 - **Experience:** Innovative desktop environment with forward-thinking design
 
-**Downloads:**
-
-| Version              | Description                               | Link                                                                     |
-|:-------------------- |:----------------------------------------- |:------------------------------------------------------------------------ |
-| **Standard Edition** | Open-source drivers for AMD/Intel         | [Download COSMIC ISO](https://pika-os.com/#editions)               |
-| **NVIDIA Edition**   | Pre-configured proprietary NVIDIA drivers | [Download COSMIC NVIDIA ISO](https://pika-os.com/#editions) |
+**Availability:** not offered by the installer — add it after installing via **Welcome** → **Setup** → **Switch desktop** (see [Which ISO to Download](/getting-started/which-iso#pick-a-desktop-environment)).
 
 > ⚠️ **Note:** COSMIC is in early development by System76. The PikaOS COSMIC edition may be experimental and subject to change.
 
@@ -114,14 +89,15 @@ The desktop environment determines your graphical interface and workflow style. 
 
 ## Converting Between Editions {#converting-between-editions}
 
-Side-by-side installs are not officially supported. If you try an edition and it isn't for you, the supported way to change is a clean reinstall with the ISO for the edition you want.
+Side-by-side installs are not officially supported. To change desktops, install Zoolander with Otter Shell or KDE Plasma first, then open **Welcome** → **Setup** → **Switch desktop**: you see what will be installed before you agree, and the previous desktop stays available after a restart. See [Which ISO to Download](/getting-started/which-iso#pick-a-desktop-environment).
 
-> ⚠️ **Warning:** Swapping desktop packages by hand is technically possible, but it's unsupported and tends to leave conflicting configuration behind. Back up your data and reinstall instead.
+> ⚠️ **Warning:** Swapping desktop packages by hand is technically possible, but it's unsupported and tends to leave conflicting configuration behind. Use the Switch desktop flow instead, and back up your data first.
 
 ---
 
 ## Related Guides {#related-guides}
 
 * [**BIOS Checklist**](/getting-started/bios-checklist) — Prepare your system before installation
+* [Which ISO to Download](/getting-started/which-iso) — Full vs minimal ISO and which desktops ship on it
 * [**Installation Overview**](/installation/overview) — Complete installation methods and options
 * [**NVIDIA Drivers Guide**](/hardware-and-drivers/nvidia-drivers) — GPU driver troubleshooting steps

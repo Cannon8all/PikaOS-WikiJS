@@ -37,7 +37,7 @@
 
 ### Verify ISO Integrity (Recommended) {#verify-iso-integrity-recommended}
 
-#### Step 1: Get the Published MD5 Checksum {#step-1-get-the-published-md5-checksum}
+#### Step 1: Get the Published MD5 or SHA-256 Checksum {#step-1-get-the-published-md5-checksum}
 
 **Procedure:**
 
@@ -45,25 +45,27 @@
 2. Right-click your chosen download button
 3. Select **Copy link address**
 4. Open a new browser tab and paste URL
-5. Change `.iso` extension to `.md5`
+5. Change `.iso` extension to `.md5` — or open the SHA-256 link listed on the download page for the SHA-256 checksum
 6. Press **Enter** — you'll see the checksum text
 
-*Expected result:* A single line with 32-character hash string like `a1b2c3d4e5f6789012345678901234`
+*Expected result:* A single line with the hash string — 32 characters for MD5 (like `a1b2c3d4e5f6789012345678901234`), 64 characters for SHA-256
 
 ---
 
-#### Step 2: Generate Local MD5 Hash {#step-2-generate-local-md5-hash}
+#### Step 2: Generate the Local Hash {#step-2-generate-local-md5-hash}
 
 **Open terminal and run:**
 
 ```bash
 cd ~/Downloads
 md5sum filename.iso
+# or, for the SHA-256 checksum:
+sha256sum filename.iso
 ```
 
-*Expected output:*
+*Expected output:* one line with the hash and the filename, for example:
 
-```
+```text
 a1b2c3d4e5f6789012345678901234  filename.iso
 ```
 

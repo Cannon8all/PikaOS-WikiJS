@@ -33,9 +33,9 @@ To prevent the PikaOS Welcome app from launching automatically:
 
 > 💡 **Tip:** Use a text editor like nano or vim to edit configuration files in the terminal.
 
-### NVIDIA Users (Non-NVIDIA ISO) {#nvidia-users-non-nvidia-iso}
+### NVIDIA users {#nvidia-users-non-nvidia-iso}
 
-If you're using an NVIDIA GPU with the standard ISO, you may need to adjust environment variables:
+If you're using an NVIDIA GPU, you may need to adjust environment variables:
 
 1. Open `~/.config/hypr/env.conf`
 2. Remove or comment out the **NVIDIA-specific section** at the bottom once booted into your installed system

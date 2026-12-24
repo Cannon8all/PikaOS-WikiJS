@@ -8,7 +8,7 @@ New to PikaOS? Start with the [Introduction](/getting-started/intro), then follo
 
 ## Get PikaOS {#get-pikaos}
 
-Download the edition and GPU variant that matches your hardware. Each edition comes in a **Standard** (open-source AMD/Intel drivers) and **NVIDIA** (proprietary drivers pre-configured) ISO. See the [Editions Guide](/getting-started/editions) to choose.
+Download the ISO that fits your situation. There is no separate Standard or NVIDIA ISO: the installer detects your GPU and picks the driver, and older NVIDIA cards get the 580 driver with the LTS kernel. See [Which ISO to Download](/getting-started/which-iso) and the [Editions Guide](/getting-started/editions) to choose.
 
 | Edition | Download Link | 
 |---------|--------------|
@@ -30,6 +30,7 @@ Older NVIDIA GPU (GTX 10 / 900 / 750 Ti)? See the [NVIDIA 580 Legacy Driver Setu
 |----------|-------------|
 | [Introduction](/getting-started/intro) | What PikaOS is, core specifications, and quick-start checklist |
 | [Editions Guide](/getting-started/editions) | Choose GNOME, KDE, Hyprland, Niri, or COSMIC |
+| [Which ISO to Download](/getting-started/which-iso) | Full vs minimal ISO, and which desktops the installer offers |
 | [BIOS Checklist](/getting-started/bios-checklist) | Prepare firmware before install: Secure Boot, CSM, SATA mode |
 
 ### Installation {#installation}

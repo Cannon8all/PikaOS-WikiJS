@@ -37,29 +37,33 @@
 
 ### Verify ISO Integrity (Recommended) {#verify-iso-integrity-recommended}
 
-#### Step 1: Get the Published MD5 or SHA-256 Checksum {#step-1-get-the-published-md5-checksum}
-
-**Procedure:**
+#### Step 1: Get the MD5 or SHA-256 hash {#step-1-get-the-published-md5-checksum}
 
 1. Go to the [official PikaOS download page](https://pika-os.com/#editions)
-2. Right-click your chosen download button
-3. Select **Copy link address**
-4. Open a new browser tab and paste URL
-5. Change `.iso` extension to `.md5` — or open the SHA-256 link listed on the download page for the SHA-256 checksum
-6. Press **Enter** — you'll see the checksum text
+2. Click the **MD5** or **SHA-256** link
+3. A new tab opens with the full checksum
 
-*Expected result:* A single line with the hash string — 32 characters for MD5 (like `a1b2c3d4e5f6789012345678901234`), 64 characters for SHA-256
+*Expected result:* A single line with the hash string — 32 characters for MD5, 64 characters for SHA-256
 
 ---
 
-#### Step 2: Generate the Local Hash {#step-2-generate-local-md5-hash}
+#### Step 2: Generate the MD5 or SHA-256 from your ISO {#step-2-generate-local-md5-hash}
 
-**Open terminal and run:**
+Open your terminal application and navigate to your download folder, or the folder that has the downloaded PikaOS ISO:
 
 ```bash
 cd ~/Downloads
+```
+
+Run the MD5 command followed by your exact ISO filename:
+
+```bash
 md5sum filename.iso
-# or, for the SHA-256 checksum:
+```
+
+Or, for SHA-256:
+
+```bash
 sha256sum filename.iso
 ```
 
@@ -71,14 +75,16 @@ a1b2c3d4e5f6789012345678901234  filename.iso
 
 ---
 
-#### Step 3: Compare Checksums {#step-3-compare-checksums}
+#### Step 3: Compare the checksums {#step-3-compare-checksums}
+
+Compare the string of characters from your terminal with the text obtained in Step 1.
 
 | Result         | Action Required                                                |
 |:--------------:|:-------------------------------------------------------------- |
-| **✅ Match**    | Download is authentic and complete — proceed to USB creation |
-| **❌ Mismatch** | Delete file, re-download ISO from official source            |
+| **Match**      | Download is successful and uncorrupted — proceed to USB creation |
+| **Mismatch**   | Delete the file and download the ISO again from the official source |
 
-> ⚠️ **Warning:** Never install from an ISO with mismatched checksums. This indicates corruption or potential tampering. Do not proceed until you have a verified download.
+> **Warning:** Never install an ISO where the checksums do not match. This indicates a corrupted download or a compromised file. Do not proceed until you have a verified download.
 
 ---
 

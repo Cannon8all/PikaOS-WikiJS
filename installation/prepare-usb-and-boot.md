@@ -43,6 +43,8 @@
 2. Click the **MD5** or **SHA-256** link
 3. A new tab opens with the full checksum
 
+![The MD5 and SHA-256 links on the download page](/changeisotomd5edit.png)
+
 *Expected result:* A single line with the hash string — 32 characters for MD5, 64 characters for SHA-256
 
 ---
@@ -67,6 +69,8 @@ Or, for SHA-256:
 sha256sum filename.iso
 ```
 
+![Running md5sum in the terminal](/checkmd5.png)
+
 *Expected output:* one line with the hash and the filename, for example:
 
 ```text
@@ -78,6 +82,8 @@ a1b2c3d4e5f6789012345678901234  filename.iso
 #### Step 3: Compare the checksums {#step-3-compare-checksums}
 
 Compare the string of characters from your terminal with the text obtained in Step 1.
+
+![Comparing the checksums side by side](/comparemd5.png)
 
 | Result         | Action Required                                                |
 |:--------------:|:-------------------------------------------------------------- |

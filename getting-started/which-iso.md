@@ -1,6 +1,6 @@
 Every ISO ships the same PikaOS: a Debian Sid base, a custom performance kernel, the latest Mesa and NVIDIA drivers, and the gaming stack. What changes is how much is on the disc and which desktops the installer offers.
 
-## Full or Minimal {#full-or-minimal}
+# Full or Minimal
 
 Both ISOs install the same PikaOS. Pick the size that fits your situation.
 
@@ -16,14 +16,14 @@ Both ISOs install the same PikaOS. Pick the size that fits your situation.
 
 > **Note:** Both ISOs work with NVIDIA cards. The installer detects the card and picks the driver: newer cards get the current open driver, older cards that need the 580 driver get it together with the LTS kernel. The live desktop on the Full ISO does the same. There is no separate Standard or NVIDIA ISO to choose.
 
-## Before you install {#before-you-install}
+# Before you install
 
 Both installers show a review screen before they format a drive or install anything.
 
 - **Install alongside:** Put PikaOS next to Windows or another Linux. The installer finds free space, or shrinks an NTFS, ext4 or Btrfs partition to make some, and tells you why when it can't. The other system's boot loader stays as it is. You need a UEFI PC and a GPT drive.
 - **First Setup:** After a graphical install, First Setup opens on the first start. It creates your account, then offers drivers and extra apps. Welcome takes over from there.
 
-## Pick a desktop environment {#pick-a-desktop-environment}
+# Pick a desktop environment
 
 Two desktops come with the installer, and you can add others later. They all run on the same PikaOS base.
 
@@ -43,4 +43,4 @@ Install Zoolander or KDE Plasma first, then open **Welcome → Setup → Switch 
 
 > **Note:** New to Linux? Start with a desktop that comes on the ISO: Zoolander with Otter Shell or KDE Plasma. The tiling options offer the most customization but have a steeper learning curve.
 
-Once you've downloaded an ISO from the [main page](https://wiki.pika-os.com/en/home), head to the [Basic Setup Guide](https://wiki.pika-os.com/en/installation-wiki/installation-basics).
+Once you've downloaded an ISO from the [main page](/en/home), head to the [Basic Setup Guide](/en/installation-wiki/installation-basics).

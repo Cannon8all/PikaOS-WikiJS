@@ -15,7 +15,7 @@ PikaOS ships just two ISO versions: the **Full ISO** and the **Minimal ISO**. Th
 | **Full ISO** | Browsers, office suite, gaming apps, and NVIDIA drivers included | [Download](https://pika-os.com/#editions) |
 | **Minimal ISO** | Bare base system; desktops and apps are downloaded during install | [Download](https://pika-os.com/#editions) |
 
-Older NVIDIA GPU (GTX 10 / 900 / 750 Ti)? See the [NVIDIA 580 Legacy Driver Setup](/hardware-and-drivers/nvidia-580-legacy-setup) for the special driver package.
+The iso detects your GPU and picks the driver, and older NVIDIA cards get the 580 driver with the LTS kernel. See [Which ISO to Download](/getting-started/which-iso) and the [Editions Guide](/getting-started/editions) to choose.
 
 ---
 

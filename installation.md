@@ -7,3 +7,4 @@ Browse the pages in this section.
 - [PikaOS Post-Installation Setup Guide](/installation/post-install)
 - [Dual Boot with Windows](/installation/dual-boot-windows)
 
+

@@ -411,3 +411,4 @@ Before installation, ensure these conditions are met:
 * [**Post-Install Setup**](/installation/post-install) — Initial configuration after installation
 * [**BIOS Checklist**](/getting-started/bios-checklist) — Configure BIOS settings before installation
 * [**Common Troubleshooting Steps**](/common-faults/common-troubleshooting-steps) — Comprehensive troubleshooting guide
+

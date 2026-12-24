@@ -140,3 +140,4 @@ Start with the common steps page — it covers terminal access, boot failures an
 - **Discord community:** [discord.gg/Ky4tUXkMZE](https://discord.gg/Ky4tUXkMZE)
 - **Source code & packages:** [git.pika-os.com](https://git.pika-os.com)
 - **Report a wiki problem:** [Feedback & Support](/getting-involved/feedback)
+

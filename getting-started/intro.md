@@ -102,3 +102,4 @@ Before you begin, make sure you have:
 5. ✅ **Backed up your data:** The installer erases the target drive
 
 > 💡 **Tip:** A few minutes in the BIOS checklist now saves a failed install later.
+

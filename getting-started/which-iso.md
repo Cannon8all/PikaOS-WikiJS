@@ -1,5 +1,3 @@
-# Which PikaOS Edition Should I Download? {#which-pikaos-edition-should-i-download}
-
 Every ISO ships the same PikaOS: a Debian Sid base, a custom performance kernel, the latest Mesa and NVIDIA drivers, and the gaming stack. What changes is how much is on the disc and which desktops the installer offers.
 
 ## Full or Minimal {#full-or-minimal}

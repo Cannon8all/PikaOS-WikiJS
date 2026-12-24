@@ -43,4 +43,4 @@ Install Zoolander or KDE Plasma first, then open **Welcome → Setup → Switch 
 
 > **Note:** New to Linux? Start with a desktop that comes on the ISO: Zoolander with Otter Shell or KDE Plasma. The tiling options offer the most customization but have a steeper learning curve.
 
-Once you've downloaded an ISO from the [main page](/en/home), head to the [Basic Setup Guide](/en/installation-wiki/installation-basics).
+Once you have downloaded an ISO from the [download page](https://pika-os.com/#editions), head to the [Installation Overview](/installation/overview).

@@ -96,7 +96,7 @@ Update **APT** and **Flatpak** with Pikman, switch kernels and schedulers, manag
 Before you begin, make sure you have:
 
 1. ✅ **Downloaded the ISO:** Grab the latest PikaOS image from [pika-os.com](https://pika-os.com/#editions)
-2. ✅ **Verified the checksum:** Confirm the download isn't corrupted — see [Verify ISO Integrity](/installation/prepare-usb-and-boot#verify-iso-integrity-recommended)
+2. ✅ **Verified the checksum:** Confirm the download isn't corrupted — see [Verify the PikaOS ISO](/installation/verify-iso)
 3. ✅ **Created installation media:** USB drive, 8 GB minimum
 4. ✅ **Checked your firmware:** Secure Boot, CSM and SATA settings — see the [BIOS Checklist](/getting-started/bios-checklist)
 5. ✅ **Backed up your data:** The installer erases the target drive

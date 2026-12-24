@@ -1,4 +1,4 @@
-# Which PikaOS ISO should I download? {#which-pikaos-iso-should-i-download}
+# Which PikaOS Edition Should I Download? {#which-pikaos-edition-should-i-download}
 
 Every ISO ships the same PikaOS: a Debian Sid base, a custom performance kernel, the latest Mesa and NVIDIA drivers, and the gaming stack. What changes is how much is on the disc and which desktops the installer offers.
 
@@ -16,9 +16,7 @@ Both ISOs install the same PikaOS. Pick the size that fits your situation.
 | Desktops offered | Zoolander with Otter Shell, KDE Plasma | Zoolander with Otter Shell, KDE Plasma, or a base system only |
 | Best for | Trying PikaOS first or installing offline | A small download with only the parts you choose |
 
-:::info
-Both ISOs work with NVIDIA cards. The installer detects the card and picks the driver: newer cards get the current open driver, older cards that need the 580 driver get it together with the LTS kernel. The live desktop on the Full ISO does the same. There is no separate Standard or NVIDIA ISO to choose.
-:::
+> **Note:** Both ISOs work with NVIDIA cards. The installer detects the card and picks the driver: newer cards get the current open driver, older cards that need the 580 driver get it together with the LTS kernel. The live desktop on the Full ISO does the same. There is no separate Standard or NVIDIA ISO to choose.
 
 ## Before you install {#before-you-install}
 
@@ -45,8 +43,6 @@ The desktops marked "add after installing" are packaged and configured for PikaO
 
 Install Zoolander or KDE Plasma first, then open **Welcome → Setup → Switch desktop**. You see what will be installed before you agree. The new desktop starts after a restart, and the old one stays installed in case you want it back.
 
-:::info
-New to Linux? Start with a desktop that comes on the ISO: Zoolander with Otter Shell or KDE Plasma. The tiling options offer the most customization but have a steeper learning curve.
-:::
+> **Note:** New to Linux? Start with a desktop that comes on the ISO: Zoolander with Otter Shell or KDE Plasma. The tiling options offer the most customization but have a steeper learning curve.
 
 Once you've downloaded an ISO from the [main page](https://wiki.pika-os.com/en/home), head to the [Basic Setup Guide](https://wiki.pika-os.com/en/installation-wiki/installation-basics).

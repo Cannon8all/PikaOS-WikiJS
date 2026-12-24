@@ -26,6 +26,8 @@ fsr4_on %command%
 
 > 💡 **Note:** Some supported games will display the FSR version (e.g., in Monster Hunter Wilds), while others won't show this information.
 
+![FSR version displayed in Monster Hunter Wilds](/fsr4.png)
+
 ---
 
 ## Compatibility {#compatibility}

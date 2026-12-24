@@ -46,6 +46,8 @@ falcon mangohud %command%
 
 If you want to use it in Heroic launcher, check the configuration below.
 
+![Falcon setup in the Heroic launcher](/heroic.png)
+
 ---
 
 ## Configuration {#configuration}

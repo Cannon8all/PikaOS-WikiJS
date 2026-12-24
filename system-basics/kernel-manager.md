@@ -8,6 +8,8 @@
 
 ## Main Page {#main-page}
 
+![The PikaOS Kernel Manager main page](/kernel-manager-main-page.png)
+
 ### Version Information {#version-information}
 
 | Display Element           | Description                                                         | Status Indicator                      |
@@ -22,6 +24,8 @@
 ## Kernel Version Page {#kernel-version-page}
 
 This screen displays all available kernel packages that can be installed on PikaOS, including version details and installation status.
+
+![The Kernel Version page with available kernel packages](/kernel-manager-kernel-version-page.png)
 
 ### Interface Elements {#interface-elements}
 
@@ -76,6 +80,8 @@ Status Indicator (✔)
 ## SCX Scheduler Page {#scx-scheduler-page}
 
 This screen allows configuration of the Sched-Ext (SCX) scheduler, which replaces the default Linux kernel scheduler for optimized performance.
+
+![The SCX Scheduler configuration page](/kernel-manager-scx-page.png)
 
 ### Current Scheduler Status {#current-scheduler-status}
 

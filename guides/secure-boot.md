@@ -41,10 +41,20 @@ pikman upgrade
 The live ISO boots with Secure Boot on, but the very first time your PC hasn't learned the PikaOS key yet, so it asks you to add it. It only takes a minute. Or turn Secure Boot off for the install and skip this bit.
 
 1. Boot the USB stick. You'll see **Verification failed: (0x1A) Security Violation**. That's expected. Press **Enter** on **OK**.
+
+   ![Verification failed: (0x1A) Security Violation at boot](/secure-boot/live-1-verification-failed.png)
 2. When it says **Press any key to perform MOK management**, press a key. It only waits about 10 seconds.
+
+   ![Press any key to perform MOK management](/secure-boot/live-2-press-key.png)
 3. Pick **Enroll key from disk**, then the USB stick.
+
+   ![Enroll key from disk](/secure-boot/live-3-enroll-from-disk.png)
 4. Pick `enroll-pikaos-key.der`.
+
+   ![Selecting enroll-pikaos-key.der](/secure-boot/live-4-pick-key.png)
 5. Optionally pick **View key 0** to check it's the real thing. It should say **CN=PikaOS Secure Boot CA** with the fingerprint below. Then pick **Continue**, then **Yes**, then **Reboot**. No password needed for this one.
+
+   ![View key 0 — CN=PikaOS Secure Boot CA](/secure-boot/live-5-key-details.png)
 
 Fingerprint: `0C D2 54 F3 57 0C AA 31 8E 64 6C B5 6D C1 EB FB 81 03 2A 41`
 
@@ -54,6 +64,8 @@ The live ISO now boots normally, and so will the installed system later.
 
 On the **Destination** page, tick **Set up Secure Boot** and type a password twice. It's a one-time password for the blue MOK Manager screen, so something simple is fine. It must only use characters from a US keyboard layout, since that's what the MOK Manager screen understands.
 
+![Set up Secure Boot on the installer Destination page](/secure-boot/installer-secure-boot.png)
+
 After the install, restart and enroll the key if the blue screen shows up (it won't if you already enrolled the key from the live ISO), then turn Secure Boot on if it isn't already.
 
 ---
@@ -62,9 +74,15 @@ After the install, restart and enroll the key if the blue screen shows up (it wo
 
 Open Welcome from your app menu (or run `otter-welcome`), go to **Setup** and pick the **Secure Boot** tile.
 
+![The Secure Boot tile in Welcome's Setup section](/secure-boot/welcome-secure-boot.png)
+
 1. Choose **Set up Secure Boot**. If the `pika-secureboot` package isn't installed, Welcome installs it for you first.
 2. Type a one-time password twice and choose **Continue**. You'll type it once more on the blue MOK Manager screen.
+
+   ![Setting the one-time password in Welcome](/secure-boot/welcome-password.png)
 3. Welcome tells you what's next. Restart and enroll the key, then turn Secure Boot on.
+
+   ![Welcome's next-steps screen, including the anti-cheat mode option](/secure-boot/welcome-enroll-anti-cheat.png)
 
 The tile always shows where you are (key waiting to be enrolled, Secure Boot still off, all set).
 
@@ -102,10 +120,20 @@ All the commands:
 After setting things up with the installer, Welcome or the terminal, restart. You'll get a blue screen. It only waits about 10 seconds, so don't wander off! If you miss it, just restart again.
 
 1. Pick **Enroll MOK**.
+
+   ![Pick Enroll MOK](/secure-boot/mok-1-enroll-mok.png)
 2. Pick **Continue**.
+
+   ![Pick Continue](/secure-boot/mok-2-continue.png)
 3. Pick **Yes**.
+
+   ![Pick Yes](/secure-boot/mok-3-yes.png)
 4. Type the password you chose and press **Enter**. Nothing shows up as you type, that's normal.
+
+   ![Typing the password on the MOK Manager screen](/secure-boot/mok-4-password.png)
 5. Pick **Reboot**.
+
+   ![Pick Reboot](/secure-boot/mok-5-reboot.png)
 
 ---
 

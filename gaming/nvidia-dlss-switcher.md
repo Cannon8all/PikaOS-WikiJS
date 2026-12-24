@@ -40,6 +40,8 @@ nv_dlss_full nv_hud_on %command%
 
 It will then look something like this (check the bottom corner):
 
+![The NVIDIA overlay showing override and preset K in the bottom corner](/dlssexample.jpg)
+
 ### 3x and 4x Multi Frame Generation: {#3x-and-4x-multi-frame-generation}
 
 In Steam launch options to override and update DLSS to DLSS 4 transformer model, latest ray reconstruction and the latest frame gen models alongside 4x MFG prefix your game with nv_dlss_full_4x.

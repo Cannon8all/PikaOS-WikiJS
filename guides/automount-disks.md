@@ -52,11 +52,15 @@ The application will display as **"Disks - Disk Image Writer"** or simply **"Dis
 2. The main panel shows information about the selected volume
 3. Verify it's the correct drive by checking size and mount point
 
+![GNOME Disks with the target drive selected](/gnomedisks1.webp)
+
 ### 2. Access Mount Options {#2-access-mount-options}
 
 1. Look for the **second box from the left** under the partition diagram
 2. This section is labeled **"Additional Partition Options"** or similar
 3. Click to expand the options panel
+
+![Opening the Additional Partition Options menu](/gnomedisks2.webp)
 
 ### 3. Configure Persistent Mounting {#3-configure-persistent-mounting}
 
@@ -64,6 +68,8 @@ The application will display as **"Disks - Disk Image Writer"** or simply **"Dis
 
 - **Uncheck** the option labeled `User Session Defaults`
 - This allows you to customize mount behavior beyond user session settings
+
+![Mount options with User Session Defaults deselected](/gnomedisks3.webp)
 
 #### Enable System Startup Mount {#enable-system-startup-mount}
 

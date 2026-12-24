@@ -23,6 +23,8 @@ Open our Weblate instance: [hosted.weblate.org/projects/pikaos](https://hosted.w
 
 *Expected result:* You'll see a dashboard showing all available translation components.
 
+![The PikaOS project components on Weblate](/weblate-components.png)
+
 ---
 
 ### Step 2: Select Component Type {#step-2-select-component-type}
@@ -35,6 +37,8 @@ Choose what you want to translate:
 | **Documentation** | Wiki pages and guides | This documentation, user manuals |
 | **System Messages** | Error messages and notifications | Package manager output, system alerts |
 
+![Selecting a component type, e.g. GUI Applications](/weblate-subcomponents.png)
+
 ---
 
 ### Step 3: Choose Sub-component {#step-3-choose-sub-component}
@@ -46,6 +50,8 @@ Select the specific application or documentation set. For example:
 
 *Expected result:* You'll see a translation dashboard with progress bars and string counts.
 
+![Selecting a sub-component, e.g. Pika Device Manager](/weblate-subcomponents.png)
+
 ---
 
 ### Step 4: Select Your Language {#step-4-select-your-language}
@@ -55,10 +61,16 @@ Select the specific application or documentation set. For example:
 2. Choose your language from the dropdown
 3. Review project guidelines for that component
 
+![Starting a new translation](/weblate-start-new0.png)
+
+![Choosing the language](/weblate-start-new1.png)
+
 **For Existing Languages:**
 1. Browse the available languages list
 2. Click on a language with progress below 100%
 3. See untranslated strings ready for review
+
+![Contributing to an existing language](/weblate-contribute-to-existing.png)
 
 ---
 
@@ -70,6 +82,8 @@ Navigate to the **Untranslated** tab to see strings needing translation:
 - **Yellow highlight**: Needs review or has suggestions
 - **Red highlight**: Conflicting translations or errors
 
+![The Untranslated strings view](/weblate-untranslated.png)
+
 *Tip*: Start with strings marked as "high priority" or frequently used.
 
 ---
@@ -78,7 +92,9 @@ Navigate to the **Untranslated** tab to see strings needing translation:
 
 **Translation Process:**
 1. Click on an untranslated string to open the editor
-2. Review context and source English text
+2. Review context and source English text — the **Other languages** tab shows how English (source) and other translators rendered the string
+
+   ![Looking up how other languages translated the string](/weblate-lookup-other-lang.png)
 3. Write your translation in the provided field
 4. Check for proper formatting (see Guidelines below)
 
@@ -86,6 +102,8 @@ Navigate to the **Untranslated** tab to see strings needing translation:
 - **Save**: Submit without moving to next string
 - **Save and continue**: Submit and jump to next untranslated string
 - **Skip**: Move past this string for later
+
+![Writing the translation and saving it](/weblate-save.png)
 
 ---
 

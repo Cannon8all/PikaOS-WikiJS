@@ -246,6 +246,12 @@ dd: writing to '/dev/sdb': Broken pipe
 6. **Follow guided steps** until installation completes
 7. **Reboot your system** when prompted
 
+![PikaOS bird logo boot menu — press Enter to load the installer](/pikaboot.jpg)
+
+![The PikaOS installer after loading](/installer.jpg)
+
+![Installation complete — reboot the system when prompted](/installed.jpg)
+
 ---
 
 ### Important Information for MSI Systems {#important-information-for-msi-systems}
@@ -259,6 +265,8 @@ dd: writing to '/dev/sdb': Broken pipe
 3. Enable **BOOTX64 Mode (MSI Compatibility Mode)**
 4. Save changes and reboot with USB inserted
 5. Select USB from boot menu when prompted
+
+![BOOTX64 Mode (MSI Compatibility Mode) in Advanced Boot Options](/partitioning-images/partitioning7.png)
 
 > 💡 **Tip:** This setting is specifically required for MSI hardware to properly recognize UEFI boot loaders. Without it, you may see "No bootable device" errors even with correct BIOS configuration.
 

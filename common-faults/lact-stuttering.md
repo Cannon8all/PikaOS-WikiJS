@@ -60,6 +60,12 @@ lact
 5. **Apply and Save**  
    Click the **Apply** or **Save** button to commit changes.
 
+![The LACT main window with the dedicated GPU selected and the Default settings profile](/screenshots/lact_pika_settings_1.png)
+
+![Performance Level set to Manual in the OC tab](/screenshots/lact_pika_settings_2.png)
+
+![Power Profile Mode set to 3D_FULL_SCREEN, then press Apply](/screenshots/lact_pika_settings_3.png)
+
 ### Step 4: Reboot (Recommended) {#step-4-reboot-recommended}
 
 As a precaution, reboot your system after making these changes:

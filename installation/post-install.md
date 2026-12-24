@@ -32,6 +32,10 @@ When installation completes and system prompts reboot:
 4. Follow guided configuration process
 5. System may prompt for final reboot when complete
 
+![The first boot wizard appearing automatically](/firstboot.jpg)
+
+![Completing the first boot setup steps](/firstbootcomplete.jpg)
+
 > 💡 **Tip:** Take your time through the wizard — it guides you through essential configuration steps tailored to your system and preferences.
 
 ---
@@ -39,6 +43,8 @@ When installation completes and system prompts reboot:
 ## Welcome App Overview {#welcome-app-overview}
 
 The Welcome app (Pika Hub) is PikaOS's central configuration interface, designed to help new users get started quickly while providing advanced options for experienced users.
+
+![The PikaOS Welcome (Pika Hub) app after the final reboot](/welcome.jpg)
 
 ### What the Welcome App Helps Configure {#what-the-welcome-app-helps-configure}
 

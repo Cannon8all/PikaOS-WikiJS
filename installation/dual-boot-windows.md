@@ -12,6 +12,8 @@
 2. **Right-click and shrink your C: volume**
 
    Free up space for PikaOS. Decide how much space you want to dedicate to PikaOS and shrink the volume by that amount.
+
+   ![Shrinking the C: volume in Windows Disk Management](/windowspartmgr__edit_.png)
 3. Close the partition manager and **shut down Windows**.
 4. Boot into your **PikaOS live USB/medium**.
 
@@ -41,26 +43,42 @@ In the Disk Partitioner, right-click your **free space** (the space you freed up
 - Size: `512 MiB`
 - Filesystem: `EFI System Partition`
 
+![Creating the EFI System Partition in the partitioner](/create_efi__edit_.png)
+
 ### Boot partition {#boot-partition}
 
 - Size: `1024 MiB` (1 GB)
 - Filesystem: ext4
+
+![Creating the Boot partition](/create_boot__edit_.png)
 
 ### Root partition {#root-partition}
 
 - Size: remaining free space (or leave some free space aside if you plan to add a separate Home partition)
 - Filesystem: ext4
 
+![Creating the Root partition](/addxfs__edit_.png)
+
 ### Home partition (optional) {#home-partition-optional}
 
 - Size: e.g., `50 GB` or less (if you want a separate home partition)
 - Filesystem: ext4
+
+![The final partition layout before applying](/final_part_layout__edit_.png)
 
 ---
 
 ## Install PikaOS {#install-pikaos}
 
 Click **Apply**. The installer will write files and install the bootloader.
+
+In the post-install prompt, choose **Add Custom Entry** so rEFInd detects both systems:
+
+![Choosing "Add Custom Entry" in the post-install prompt](/addcustomentry__edit_.png)
+
+If you separated your Home partition, add the custom entry for it as well:
+
+![Adding the custom entry for a separate Home partition](/addcustomentryhome__edit_.png)
 
 When complete, reboot into your new system!
 
@@ -73,6 +91,8 @@ Make sure PikaOS appears in your boot menu (rEFInd handles this by default). You
 - Windows Boot Manager
 - PikaOS (your main bootloader)
 - PikaOS `Secure Boot` (if you enabled it)
+
+![The rEFInd boot menu showing both Windows and PikaOS entries](/refind_dualboot__edit_.png)
 
 ---
 

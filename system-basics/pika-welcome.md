@@ -11,6 +11,8 @@
 
 > ⚙️ **Default Behavior:** The Welcome App opens automatically at each startup for new users. Disable this by unchecking the `Show on startup` box in the top-left corner of the window.
 
+![The PikaOS Welcome app](/welcome.png)
+
 ---
 
 ## Key Features {#key-features}

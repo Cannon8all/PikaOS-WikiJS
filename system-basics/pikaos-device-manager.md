@@ -4,6 +4,8 @@
 
 > ℹ️ **Overview:** The PikaOS Device Manager is a modern, feature-rich upgrade to the original Driver Manager. It retains all familiar functionality while adding powerful new tools for comprehensive system hardware management and driver configuration.
 
+![The PikaOS Device Manager main window](/pikaos-device-manager1.png)
+
 ---
 
 ## One-Click Installs {#one-click-installs}
@@ -16,6 +18,8 @@ The Device Manager simplifies installing and switching between major graphics dr
 | **NVIDIA** | Proprietary NVIDIA drivers | RTX/GTX series, gaming, compute |
 
 > 💡 **Tip:** Switching between driver families is effortless through the graphical interface—no manual configuration required.
+
+![Advanced Device Profiles — selecting a specific NVIDIA driver version](/pikaos-device-manager.png)
 
 ---
 

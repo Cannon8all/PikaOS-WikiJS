@@ -146,6 +146,8 @@ place-within-backdrop true
 
 To enable the blur you must adjust the settings in the `Otter-Settings` application.
 
+![The Wallpaper tab in Otter-Settings with blur enabled](/otter-settings-wallpaper-tab.png)
+
 ---
 
 ## Related Guides {#related-guides}

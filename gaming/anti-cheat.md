@@ -45,6 +45,8 @@ It's rebuilt from your standard options whenever `pika-secureboot` runs, which i
 
 In rEFInd, select **PikaOS** and press **F2** (or **Insert** or **Tab**), then pick **Boot with anti-cheat lockdown**. The standard options are always one press away there too.
 
+![rEFInd boot options with Boot with anti-cheat lockdown selected](/secure-boot/refind-boot-options.png)
+
 ### Making It the Default {#making-it-the-default}
 
 - Welcome: tick **Start in anti-cheat mode by default** on the Secure Boot tile.

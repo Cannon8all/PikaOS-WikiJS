@@ -118,6 +118,8 @@ Open the newly installed **Winboat** application from your application menu or l
 1. **Toggle Docker to Podman:**
    - Open Winboat's settings
    - Toggle the docker checkmark to enable podman mode
+
+   ![Toggling the docker checkmark to podman in Winboat's pre-requisites](/winboatprereq.png)
    
 2. **Basic Configuration:**
    - Go to the **Configuration** menu (left sidebar)
@@ -147,6 +149,8 @@ If you experience performance degradation on lower-end systems, configure Winboa
 2. Navigate to **Configuration** menu (left sidebar)
 3. Turn off the **Auto Start Container** toggle
 4. Press **Save** to apply changes
+
+![Turning off the Auto Start Container toggle](/winboatauto.png)
 
 **Benefits:**
 - Faster boot times

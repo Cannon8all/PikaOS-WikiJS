@@ -10,6 +10,8 @@
 
 Your printer is not detected, or print jobs fail silently when attempting to print from applications.
 
+![Printer settings showing the missing CUPS service](/no-cups-service.png)
+
 ### Root Cause {#root-cause}
 
 The **`CUPS Printer Stack`** is intentionally excluded from default PikaOS installations due to security concerns and minimal usage patterns in containerized environments. However, it's easily installable for users who need printing functionality.
@@ -25,6 +27,8 @@ Use your system settings application to add printers through the graphical inter
 1. Open **Settings** → **Printers**
 2. Click **Add Printer**
 3. Follow the wizard to detect and configure your printer
+
+![Installing the CUPS printing stack from the graphical interface](/pika-welcome-install-cups.png)
 
 > 💡 **Tip:** Most modern printers will be automatically detected and configured with appropriate drivers.
 

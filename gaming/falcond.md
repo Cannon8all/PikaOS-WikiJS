@@ -140,6 +140,8 @@ To check the status:
 sudo systemctl status falcond
 ```
 
+![Checking the falcond service status](/falcond.png)
+
 ---
 
 ## Monitoring {#monitoring}

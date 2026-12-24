@@ -28,6 +28,8 @@ Find and disable the following extension:
 
 - **"Legacy (GTK3) Theme Scheme Auto Switcher"**
 
+![Disabling the Legacy (GTK3) Theme Scheme Auto Switcher in Extension Manager](/extension-manager-disable-gtk3-switcher.png)
+
 Once disabled, your GTK3 theme will remain consistent and won't reset automatically.
 
 > 💡 **Tip:** You can re-enable this extension later if you need automatic dark/light mode switching for compatible themes.

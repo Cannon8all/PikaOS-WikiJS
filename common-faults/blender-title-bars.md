@@ -59,6 +59,8 @@ pikman install menulibre
 env WAYLAND_DISPLAY= blender %f
 ```
 
+![Editing the Blender entry in Menu Editor](/screenshots/gnome_fix_blender_tittlebar_menu_editor.png)
+
 4. Save changes
 
 ---

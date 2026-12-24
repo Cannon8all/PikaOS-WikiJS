@@ -33,6 +33,8 @@ During installation, you'll see two primary options:
 
 > 💡 **Tip:** For this guide, select **"Automatically Partition The Drive"** — the top option. This provides the best balance of automation and customization for typical installations.
 
+![Selecting "Automatically Partition The Drive" (top option)](/partitioning-images/partitioning1.png)
+
 ---
 
 ## Selecting the Installation Disk {#selecting-the-installation-disk}
@@ -47,7 +49,11 @@ During installation, you'll see two primary options:
 
 *Expected result:* Yellow box updates to show selected disk name and capacity.
 
+![The Automatic Partitioning Installer disk selection screen](/partitioning-images/partitioning2.png)
+
 > ⚠️ **Warning:** Double-check you've selected the correct drive! Installing to the wrong disk will erase all data on that device permanently.
+
+![Disk selection erases all data on the chosen drive — back up first](/partitioning-images/partitioning3.png)
 
 ### Understanding Disk Options {#understanding-disk-options}
 
@@ -251,6 +257,8 @@ PikaOS uses rEFInd as the default bootloader, providing a modern boot menu inter
 3. Select **"BOOTX64 Mode (MSI Compatibility Mode)"**
 4. Continue with installation as normal
 
+![BOOTX64 Mode (MSI Compatibility Mode) in the Boot tab of Advanced Options](/partitioning-images/partitioning7.png)
+
 > 💡 **Why this matters:** This setting ensures compatibility with MSI's UEFI implementation and prevents boot issues after installation. Without it, you may encounter "No bootable device" errors despite correct BIOS configuration.
 
 ---
@@ -260,6 +268,8 @@ PikaOS uses rEFInd as the default bootloader, providing a modern boot menu inter
 ### Review Summary Screen {#review-summary-screen}
 
 After configuring all options, the installer presents a summary of planned changes:
+
+![The installer summary screen with all configured options](/partitioning-images/partitioning8.png)
 
 **What to verify:**
 - [ ] Correct disk selected (double-check capacity and name)

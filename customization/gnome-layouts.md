@@ -4,6 +4,8 @@
 
 GNOME Layouts is included by default in PikaOS as part of the system's desktop customization tools. It allows users to instantly switch between complete GNOME Shell interface styles without manually configuring extensions or modifying system settings. This integration supports the PikaOS goal of providing a flexible and user-friendly desktop experience from the moment the system is installed.
 
+![GNOME Layouts in the PikaOS desktop settings](/screenshots/gnome_layout_pika.png)
+
 ---
 
 ## Purpose {#purpose}

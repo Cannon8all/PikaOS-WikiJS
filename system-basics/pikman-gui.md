@@ -14,6 +14,8 @@ The main page displays:
 - **Sum total** of all available updates
 - **Commit button** in the bottom-right corner to install all selected updates at once
 
+![The main updates page of the Pikman Update Manager](/pikman-update-manager-main-updates-page.png)
+
 ---
 
 ## Native Updates (APT) {#native-updates-apt}
@@ -30,12 +32,16 @@ This section shows a list of packages with upgrades available. Each row provides
 
 At the end of each row is a checkbox that marks the package for upgrade. Packages are selected by default.
 
+![The native updates list](/pikman-native-update-page.png)
+
 ### Description Tab {#description-tab}
 
 Click on any row to expand it and reveal:
 
 - Full package description
 - Detailed functionality information
+
+![The expanded package description](/pikman-native-update-page-description.png)
 
 ### Additional Info Tab {#additional-info-tab}
 
@@ -47,9 +53,13 @@ View additional metadata:
 | **Download Size** | Network bandwidth required |
 | **Installed Size** | Disk space used after installation |
 
+![The additional info tab](/pikman-native-update-page-commit.png)
+
 ### Download URIs Tab {#download-uris-tab}
 
 Shows the exact repository sources where packages are hosted.
+
+![The download URIs tab](/pikman-native-update-page-info.png)
 
 ### Transaction Window {#transaction-window}
 
@@ -58,6 +68,8 @@ The **Commit** page displays:
 - All selected packages for upgrade
 - Detailed transaction information
 - Final confirmation before applying changes
+
+![The transaction window before committing](/pikman-native-update-page-url.png)
 
 ---
 
@@ -74,9 +86,25 @@ Similar to the native APT section, but includes additional fields:
 | **Version** | Current and available versions |
 | **Branch** | Installation branch (e.g., stable, unstable) |
 
+![The Flatpak updates page](/pikman-flatpak-update-page.png)
+
 ---
 
 ## Repository Management {#repository-management}
+
+### APT Settings {#apt-settings}
+
+The **APT Settings** page lets you set a mirror URL for the PikaOS repositories, manage 3rd-party APT sources (add, edit, delete), and toggle automatic update checking:
+
+![The APT settings page](/pikman-apt-settings.png)
+
+The **Edit Selected Repository** page lets you change the same values as the Add page:
+
+![The edit repository page](/pikman-apt-settings-edit.png)
+
+### Flatpak Remotes {#flatpak-remotes}
+
+![The Flatpak settings page listing installed remotes](/pikman-flatpak-settings.png)
 
 ### Add Remote by URL {#add-remote-by-url}
 
@@ -86,12 +114,16 @@ Add a new Flatpak remote repository:
 2. Choose installation target: User or System
 3. Click **Add** to confirm
 
+![Adding a remote by URL](/pikman-flatpak-settings-add-url0.png)
+
 ### Add Remote by File {#add-remote-by-file}
 
 Provide a path to an existing Flatpak configuration file:
 
 - Type the path manually, or press **Browse** to select a file
 - Supports `.flatpakref` and `.flatpakrepo` files
+
+![Adding a remote by flatpakref file](/pikman-flatpak-settings-add-flatref.png)
 
 ### Installation Target Options {#installation-target-options}
 

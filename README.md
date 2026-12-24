@@ -8,7 +8,7 @@ New to PikaOS? Start with the [Introduction](/getting-started/intro), then follo
 
 ## Get PikaOS {#get-pikaos}
 
-PikaOS ships just two ISO versions: the **Full ISO** and the **Minimal ISO**. There is no separate Standard or NVIDIA ISO, and the desktop environment is chosen by the installer, not by a separate download: it detects your GPU and picks the driver, and older NVIDIA cards get the 580 driver with the LTS kernel. See [Which ISO to Download](/getting-started/which-iso) and the [Editions Guide](/getting-started/editions) to choose.
+PikaOS ships just two ISO versions: the **Full ISO** and the **Minimal ISO**. There is no separate Standard or NVIDIA ISO, and the desktop environment is chosen by the installer.
 
 | Version | What's on the disc | Download Link |
 |---------|--------------------|---------------|

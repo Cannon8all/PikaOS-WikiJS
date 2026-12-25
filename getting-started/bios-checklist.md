@@ -150,7 +150,7 @@ Proper BIOS configuration is critical for successful Linux installation:
 
 ### Issue: USB Drive Not Detected? {#issue-usb-drive-not-detected}
 
-**Solution:** Ensure ISO was written correctly using Rufus, BalenaEtcher, or similar tool. Try different USB port (preferably USB 2.0). Some systems require UEFI-mode written media only.
+**Solution:** Ensure the ISO was written correctly using a supported tool — see [Prepare USB](/installation/prepare-usb). For boot-time problems such as "No bootable device" errors or black screens, see [Boot settings — Troubleshooting](/installation/boot-settings#troubleshooting-boot-issues).
 
 ### Issue: Installation Hangs After Boot Menu Selection? {#issue-installation-hangs-after-boot-menu-selection}
 
@@ -162,12 +162,39 @@ Proper BIOS configuration is critical for successful Linux installation:
 
 | Brand | Boot Menu Key | BIOS Entry Key | Notes |
 | :--- | :---: | :---: | :--- |
-| **ASUS** | F8/F11 | Del or F2 | May require holding Shift during boot |
-| **MSI** | F11 | Del | Advanced mode may need enabling first |
+| **ASUS** | F8, F11 | Del, F2 | May require holding Shift during boot |
+| **MSI** | F11 | Del, F2 | Enable BOOTX64 Mode for PikaOS — see [Boot settings](/installation/boot-settings#important-information-for-msi-systems) |
 | **Gigabyte** | F12 | Del | Easy BIOS option available on newer models |
-| **Dell** | F12 | F2 or F12 | Press F12 multiple times during startup |
-| **HP** | F9 | Esc, then F10 | May require Fn key combination |
-| **Lenovo** | F12 | F2 or Enter | Novo button available on some models |
+| **Dell** | F12 | F2, F12 | Press F12 multiple times during startup |
+| **HP** | F9, Esc | Esc, then F10 | May require Fn key combination |
+| **Lenovo** | F12, Fn+F12 | F2, Enter | Novo button on some models |
+| **Acer** | F12 | Del, F2 | May need to enable Boot Menu first |
+
+### Notes by Manufacturer {#notes-by-manufacturer}
+
+#### ASUS Systems {#asus-systems}
+
+- May require disabling "Fast Boot" in BIOS
+- Some models need "Secure Boot Control" explicitly set to "Other OS"
+- Use F8 or F11 for boot menu access
+
+#### Dell Systems {#dell-systems}
+
+- Press F12 multiple times immediately after power-on
+- Some business models have additional security settings that may block USB boot
+- Check "Boot Sequence" in BIOS for UEFI/Legacy options
+
+#### HP Systems {#hp-systems}
+
+- May require Esc key first, then F10 for BIOS
+- Some models have "Secure Boot" under Security tab
+- Try both F9 and F12 for boot menu access
+
+#### Lenovo Systems {#lenovo-systems}
+
+- Novo button (physical button on side) provides direct boot menu
+- F2 or Enter to enter BIOS settings
+- May need to enable "Boot from USB" in Startup tab
 
 ---
 

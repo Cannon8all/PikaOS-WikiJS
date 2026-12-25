@@ -66,5 +66,5 @@ Compare the string of characters from your terminal with the text obtained in St
 ## Related Guides {#related-guides}
 
 * [**Prepare USB**](/installation/prepare-usb) — Write the verified ISO to USB
-* [**Boot settings**](/installation/boot-settings) — Configure BIOS/UEFI and boot the installer
+* [**Boot settings**](/installation/boot-settings) — Boot from the USB into the installer
 * [**Guided Installation**](/installation/guided-install) — Install PikaOS once your USB boots

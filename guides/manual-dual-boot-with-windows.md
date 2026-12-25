@@ -99,6 +99,6 @@ Make sure PikaOS appears in your boot menu (rEFInd handles this by default). You
 ## Related Guides {#related-guides}
 
 * [**Prepare USB**](/installation/prepare-usb) — Write the ISO to USB
-* [**Boot settings**](/installation/boot-settings) — Configure BIOS/UEFI and boot the installer
+* [**Boot settings**](/installation/boot-settings) — Boot from the USB into the installer
 * [**Secure Boot Setup Guide**](/guides/secure-boot) — Enable Secure Boot for enhanced security
 * [**Common Troubleshooting Steps**](/common-faults/common-troubleshooting-steps) — Fix issues after installing

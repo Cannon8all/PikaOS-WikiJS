@@ -2,21 +2,70 @@
 
 ---
 
-**Configure BIOS/UEFI settings and boot from your PikaOS USB drive.** This guide covers boot procedures, boot menu keys by manufacturer, BIOS configuration, and boot troubleshooting. If you haven't created your install media yet, start with [Prepare USB](/installation/prepare-usb).
+**Boot from your PikaOS USB drive and load the installer.** This guide covers accessing the boot menu, the PikaOS boot menu, MSI-specific requirements, and troubleshooting boot issues. If you haven't created your install media yet, start with [Prepare USB](/installation/prepare-usb).
 
 ---
 
-## Quick Boot Procedure {#quick-boot-procedure}
+## Before You Boot {#before-you-boot}
 
-### Standard Installation Flow {#standard-installation-flow}
+**Your firmware must be configured before the system can boot the installer.** If you haven't done this yet, work through the [BIOS Checklist](/getting-started/bios-checklist) first:
 
-1. **Insert bootable USB drive** into your system
-2. **Reboot the computer** (do not start from within OS)
-3. **Wait for PikaOS bird logo** to appear on screen
-4. **Press Enter** to load the installer environment
-5. **Select "Install Distro to System"** when menu appears
-6. **Follow guided steps** until installation completes
-7. **Reboot your system** when prompted
+- **Secure Boot** disabled
+- **CSM/Legacy mode** disabled (UEFI only)
+- **SATA operation** set to AHCI
+- **Windows Fast Startup** disabled (dual-boot systems only)
+
+> 💡 **Tip:** Boot menu and BIOS entry keys differ by manufacturer — see the key table in the [BIOS Checklist](/getting-started/bios-checklist#manufacturer-specific-quick-reference).
+
+---
+
+## Booting from Your USB Drive {#booting-from-your-usb-drive}
+
+### Step 1: Access Boot Menu or BIOS {#step-1-access-boot-menu-or-bios}
+
+**During system startup (immediately after powering on):**
+
+1. **Watch for manufacturer logo** — this is when to start pressing keys
+2. **Press boot menu key repeatedly** — don't wait, start early
+3. **If no response**, restart and try BIOS entry key instead
+4. **Navigate BIOS settings** if you need to modify boot configuration
+
+*Expected result:* Either boot menu appears with USB option, or BIOS/UEFI interface loads.
+
+---
+
+### Step 2: Select Boot Device {#step-2-select-boot-device}
+
+**From boot menu:**
+
+- Use arrow keys to navigate options
+- Look for entry containing "USB", your drive brand name, or "UEFI: [Drive Name]"
+- Press **Enter** to select
+
+*Expected result:* PikaOS bird logo appears on screen.
+
+> 💡 **Tip:** If you see Windows Boot Manager instead of USB options, Secure Boot may still be enabled or boot order needs adjustment in BIOS settings.
+
+---
+
+### Step 3: PikaOS Boot Menu {#step-3-pikaos-boot-menu}
+
+**After successful USB boot detection:**
+
+You'll see the PikaOS boot menu with bird logo featuring:
+
+- **Install Distro to System** (default) — Full graphical installer
+- **Try PikaOS without installing** — Live session for testing
+- **Boot from hard drive** — Return to existing OS
+- **Advanced options** — Kernel parameters, recovery modes
+
+**Select "Install Distro to System"** and press Enter.
+
+---
+
+### Step 4: Installer Loads {#step-4-installer-loads}
+
+The live environment takes a few minutes to load (5-15 minutes on slower hardware — don't interrupt the process). When the welcome screen appears, continue with the [Guided Installation](/installation/guided-install) guide.
 
 ---
 
@@ -35,99 +84,6 @@
 ![BOOTX64 Mode (MSI Compatibility Mode) in Advanced Boot Options](/partitioning-images/partitioning7.png)
 
 > 💡 **Tip:** This setting is specifically required for MSI hardware to properly recognize UEFI boot loaders. Without it, you may see "No bootable device" errors even with correct BIOS configuration.
-
----
-
-## Boot Menu Access by Manufacturer {#boot-menu-access-by-manufacturer}
-
-**Different systems use different keys to access boot menu or BIOS settings:**
-
-| Manufacturer | Boot Menu Key | BIOS Entry Key | Special Notes                          |
-|:------------ |:-------------:|:--------------:|:-------------------------------------- |
-| **ASUS**     | F8, F11       | Del, F2        | May require Shift+Click Shutdown first |
-| **MSI**    | F11           | Del, F2        | Enable BOOTX64 Mode for PikaOS       |
-| **Gigabyte** | F12           | Del            | Easy BIOS available on newer models    |
-| **Dell**     | F12           | F2, F12        | Press multiple times during startup    |
-| **HP**       | F9, Esc       | Esc, then F10  | May require Fn key combination         |
-| **Lenovo**   | F12, Fn+F12   | F2, Enter      | Novo button on some models             |
-| **Acer**     | F12           | Del, F2        | May need to enable Boot Menu first     |
-| **Aspire**   | F2            | Del, F2        | Check for Easy Boot option             |
-
-> 💡 **Tip:** Watch for on-screen prompts during startup. Most systems display a brief message like "Press F12 for Boot Menu" when powering on.
-
----
-
-## Detailed Boot Process {#detailed-boot-process}
-
-### Step 1: Prepare Your System {#step-1-prepare-your-system}
-
-**Before attempting to boot from USB:**
-
-| Task                          | Status | Notes                               |
-|:----------------------------- |:------:|:----------------------------------- |
-| **USB drive prepared**      | ☐      | Written with PikaOS ISO, verified |
-| **BIOS Secure Boot disabled** | ☐      | Required for initial installation   |
-| **CSM/Legacy mode off**       | ☐      | UEFI-only boot required           |
-| **SATA set to AHCI**          | ☐      | Proper drive detection needed       |
-
-> ⚠️ **Warning:** If you're dual-booting with Windows, disable Fast Startup in Windows first. Otherwise the system may not fully shut down and BIOS changes won't take effect.
-
----
-
-### Step 2: Access Boot Menu or BIOS {#step-2-access-boot-menu-or-bios}
-
-**During system startup (immediately after powering on):**
-
-1. **Watch for manufacturer logo** — this is when to start pressing keys
-2. **Press boot menu key repeatedly** — don't wait, start early
-3. **If no response**, restart and try BIOS entry key instead
-4. **Navigate BIOS settings** if you need to modify boot configuration
-
-*Expected result:* Either boot menu appears with USB option, or BIOS/UEFI interface loads.
-
----
-
-### Step 3: Select Boot Device {#step-3-select-boot-device}
-
-**From boot menu:**
-
-- Use arrow keys to navigate options
-- Look for entry containing "USB", your drive brand name, or "UEFI: [Drive Name]"
-- Press **Enter** to select
-
-*Expected result:* PikaOS bird logo appears on screen.
-
-> 💡 **Tip:** If you see Windows Boot Manager instead of USB options, Secure Boot may still be enabled or boot order needs adjustment in BIOS settings.
-
----
-
-### Step 4: PikaOS Boot Menu {#step-4-pikaos-boot-menu}
-
-**After successful USB boot detection:**
-
-You'll see the PikaOS boot menu with bird logo featuring:
-
-- **Install Distro to System** (default) — Full graphical installer
-- **Try PikaOS without installing** — Live session for testing
-- **Boot from hard drive** — Return to existing OS
-- **Advanced options** — Kernel parameters, recovery modes
-
-**Select "Install Distro to System"** and press Enter.
-
----
-
-### Step 5: Installer Environment Loads {#step-5-installer-environment-loads}
-
-**After selecting installation option:**
-
-1. Wait for loading animation (bird logo with progress indicator)
-2. System loads into live desktop environment
-3. Welcome screen appears with installation options
-4. Click **"Install Distro to System"** button
-
-*Expected result:* Graphical installer window opens, ready for partitioning choices.
-
-> 💡 **Tip:** Loading time varies by hardware (5-15 minutes typical). Be patient — don't interrupt the process.
 
 ---
 
@@ -181,50 +137,6 @@ You'll see the PikaOS boot menu with bird logo featuring:
 4. Press F10 or Ctrl+X to boot with modified parameters
 
 > 💡 **Tip:** Boot parameters are temporary and only affect the current boot session. They don't modify installed system configuration.
-
----
-
-## Quick Reference: Successful Boot Checklist {#quick-reference-successful-boot-checklist}
-
-Before installation, ensure these conditions are met:
-
-- [ ] USB drive properly written with verified ISO
-- [ ] BIOS Secure Boot disabled
-- [ ] CSM/Legacy mode disabled (UEFI only)
-- [ ] SATA operation set to AHCI
-- [ ] Boot menu accessible from system
-- [ ] MSI BOOTX64 Mode enabled (if applicable)
-- [ ] Windows Fast Startup disabled (if dual-booting)
-
-> 💡 **Tip:** If you've verified all settings above and still can't boot, try a different USB port or write tool. Hardware compatibility varies across systems.
-
----
-
-## Special Cases: Manufacturer-Specific Notes {#special-cases-manufacturer-specific-notes}
-
-### ASUS Systems {#asus-systems}
-
-- May require disabling "Fast Boot" in BIOS
-- Some models need "Secure Boot Control" explicitly set to "Other OS"
-- Use F8 or F11 for boot menu access
-
-### Dell Systems {#dell-systems}
-
-- Press F12 multiple times immediately after power-on
-- Some business models have additional security settings that may block USB boot
-- Check "Boot Sequence" in BIOS for UEFI/Legacy options
-
-### HP Systems {#hp-systems}
-
-- May require Esc key first, then F10 for BIOS
-- Some models have "Secure Boot" under Security tab
-- Try both F9 and F12 for boot menu access
-
-### Lenovo Systems {#lenovo-systems}
-
-- Novo button (physical button on side) provides direct boot menu
-- F2 or Enter to enter BIOS settings
-- May need to enable "Boot from USB" in Startup tab
 
 ---
 

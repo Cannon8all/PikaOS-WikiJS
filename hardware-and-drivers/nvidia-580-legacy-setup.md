@@ -53,29 +53,7 @@ The setup is bundled into a single installation step:
 
 ---
 
-## Installation Procedure {#installation-procedure}
-
-> ⚠️ **Important:** Install the NVIDIA legacy drivers during PikaOS installation for best compatibility.
-
-### First Stage: Install the Distro {#first-stage-install-the-distro}
-
-1. Proceed through the PikaOS installer as normal to install the distribution
-2. After a successful install, the system will reboot automatically
-
-### Second Stage: User Setup and Configuration {#second-stage-user-setup-and-configuration}
-
-After booting into your new PikaOS installation:
-
-**Connect to the internet and open a terminal**, then run the following commands:
-
-```bash
-pikman upgrade
-pikman i pika-nvidia-driver kernel-pika-legacy
-```
-
-> 🔑 **Password:** `pikaos` (default for initial setup)
-
-**Proceed with system setup followed by a reboot** to activate the legacy drivers.
+> ⚠️ **Important:** The NVIDIA legacy drivers are autodetected during the PikaOS installation process
 
 ---
 

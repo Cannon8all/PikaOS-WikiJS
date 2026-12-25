@@ -26,13 +26,15 @@ The change takes effect straight away — no logout or shell restart is required
 
 The exact selection may vary by release, but the picker currently includes:
 
-- **Otter** (default) - A single bar across the top for workspaces, the clock and status
-- **Classic** - A taskbar along the bottom, with the Start menu and open windows on the left
-- **Eleven** - A taskbar along the bottom, with the Start menu and open windows in the middle
-- **GNOME 2** - A bar across the top and a taskbar along the bottom for your open windows
-- **PineApple** - A bar across the top and a dock along the bottom
-- **Unity** - A bar across the top and a dock down the left side
-- **Vertical** - A single bar down the left side, giving windows the full height of the screen
+| Layout | Description |
+|--------|-------------|
+| **Otter** (default) | A single bar across the top for workspaces, the clock and status. |
+| **Classic** | A taskbar along the bottom, with the Start menu and open windows on the left. |
+| **Eleven** | A taskbar along the bottom, with the Start menu and open windows in the middle. |
+| **GNOME 2** | A bar across the top and a taskbar along the bottom for your open windows. |
+| **PineApple** | A bar across the top and a dock along the bottom. |
+| **Unity** | A bar across the top and a dock down the left side. |
+| **Vertical** | A single bar down the left side, giving windows the full height of the screen. |
 
 Each layout is preconfigured to provide a complete and polished experience.
 
@@ -65,8 +67,6 @@ Before switching layouts, be aware of these notes:
 - **Selection may vary by release** - The exact set of layouts can change between PikaOS releases
 - **No reloads required** - Unlike GNOME Shell layouts, changes apply straight away; no logout or shell restart is needed
 - **Looking for GNOME Shell layouts?** - GNOME editions use a separate tool; see [GNOME Layouts](/customization/gnome-layouts)
-
-> 💡 **Tip:** Layout changes apply straight away — if a layout doesn't suit you, pick another one at any time; no logout or shell restart is needed.
 
 ---
 

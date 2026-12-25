@@ -66,9 +66,3 @@ nvidia-smi
 ```
 
 > ℹ️ **Expected Output:** The output should display driver version `580.xx`. If you see a different version or an error message, the installation may not have completed successfully.
-
----
-
-## Related Guides {#related-guides}
-
-* [**Post-Install Setup**](/installation/post-install) — Initial system configuration guide

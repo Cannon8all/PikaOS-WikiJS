@@ -38,9 +38,3 @@ If your game doesn't natively support FSR 3.1, you can use [OptiScaler](https://
 
 1. Install OptiScaler into your game directory from: [OptiScaler](https://github.com/optiscaler/OptiScaler)
 2. Use the same fsr4_on launch command as described above
-
----
-
-## Related Guides {#related-guides}
-
-* [**Gaming on PikaOS**](/gaming/gaming-on-pikaos) — Gaming performance optimization overview

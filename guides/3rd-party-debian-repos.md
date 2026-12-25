@@ -67,9 +67,3 @@ For any 3rd-party Debian repository setup script:
 - If the application provides a native PikaOS package (use that instead)
 - If the repository already supports Debian testing/unstable directly
 - For critical production systems where stability is paramount
-
----
-
-## Related Guides {#related-guides}
-
-* [**Documentation Guidelines**](/getting-involved/documentation-guidelines) — Markdown standards reference

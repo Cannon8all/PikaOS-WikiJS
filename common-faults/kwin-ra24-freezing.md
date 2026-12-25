@@ -54,9 +54,3 @@ KWIN_FORCE_SW_CURSOR=1
 ```bash
 sudo reboot
 ```
-
----
-
-## Related Guides {#related-guides}
-
-* [**Troubleshooting Hub**](/README#troubleshooting) — All common troubleshooting guides

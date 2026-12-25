@@ -148,11 +148,3 @@ pikman install pika-niri-desktop-minimal pika-niri-settings-nvidia
 ```
 
 Then reboot and select Niri at login.
-
----
-
-## Related Guides {#related-guides}
-
-* [**Noctalia Shell for Niri**](/guides/noctalia-niri) — Noctalia shell setup on Niri
-* [**Niri Otter Shell**](/guides/otter-shell-niri) — Otter shell setup on Niri (deprecated)
-* [**Wiki Home**](/README) — Complete PikaOS documentation hub

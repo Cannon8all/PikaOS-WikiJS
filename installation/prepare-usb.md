@@ -170,13 +170,3 @@ dd: writing to '/dev/sdb': Broken pipe
 7. **Begin installation** once boot menu appears
 
 > 💡 **Tip:** Once your bootable USB is ready, continue with [Boot settings](/installation/boot-settings) for the complete boot procedure.
-
----
-
-## Related Guides {#related-guides}
-
-* [**Boot settings**](/installation/boot-settings) — BIOS/UEFI configuration and booting the installer
-* [**Guided Installation**](/installation/guided-install) — Automated partitioning with advanced options
-* [**Post-Install Setup**](/installation/post-install) — Initial configuration after installation
-* [**BIOS Checklist**](/getting-started/bios-checklist) — Configure BIOS settings before installation
-* [**Common Troubleshooting Steps**](/common-faults/common-troubleshooting-steps) — Comprehensive troubleshooting guide

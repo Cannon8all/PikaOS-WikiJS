@@ -36,9 +36,3 @@ If you need to identify which USB drive is causing the issue:
 ```bash
 dmesg | grep -i scsi
 ```
-
----
-
-## Related Guides {#related-guides}
-
-* [**Troubleshooting Hub**](/README#troubleshooting) — All common troubleshooting guides

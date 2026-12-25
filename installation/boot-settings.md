@@ -144,13 +144,3 @@ The live environment takes a few minutes to load (5-15 minutes on slower hardwar
 4. Press F10 or Ctrl+X to boot with modified parameters
 
 > 💡 **Tip:** Boot parameters are temporary and only affect the current boot session. They don't modify installed system configuration.
-
----
-
-## Related Guides {#related-guides}
-
-* [**Prepare USB**](/installation/prepare-usb) — Write the ISO to a USB stick
-* [**Guided Installation**](/installation/guided-install) — Automated partitioning with advanced options
-* [**Post-Install Setup**](/installation/post-install) — Initial configuration after installation
-* [**BIOS Checklist**](/getting-started/bios-checklist) — Configure BIOS settings before installation
-* [**Common Troubleshooting Steps**](/common-faults/common-troubleshooting-steps) — Comprehensive troubleshooting guide

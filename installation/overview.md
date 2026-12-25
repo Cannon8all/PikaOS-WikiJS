@@ -41,12 +41,3 @@ Installing next to Windows instead? Use the **[Manual Dual Boot with Windows](/g
 
 - **[Common Troubleshooting Steps](/common-faults/common-troubleshooting-steps)** — boot failures, greeter and keyboard problems
 - **[Chroot from a Live ISO](/guides/chrooting-from-a-live-iso)** — repair a system that won't boot
-
----
-
-## Related Guides {#related-guides}
-
-* [**BIOS Checklist**](/getting-started/bios-checklist) — Prepare your system before installation
-* [**Prepare USB**](/installation/prepare-usb) — Write ISO to USB, verify checksum
-* [**Boot settings**](/installation/boot-settings) — Boot from the USB into the installer
-* [**Post-Install Setup**](/installation/post-install) — Configure your new system

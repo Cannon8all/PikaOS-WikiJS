@@ -53,9 +53,3 @@ nv_dlss_override_4x %command%
 ```
 
 You can use the same commands but 3x for 3x MFG.
-
----
-
-## Related Guides {#related-guides}
-
-* [**Gaming on PikaOS**](/gaming/gaming-on-pikaos) — Gaming performance optimization overview

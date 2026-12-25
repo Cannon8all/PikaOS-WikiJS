@@ -107,12 +107,3 @@ The desktop environment determines your graphical interface and workflow style. 
 Side-by-side installs are not officially supported. To change desktops, install Zoolander with Otter Shell or KDE Plasma first, then open **Welcome** → **Setup** → **Switch desktop**: you see what will be installed before you agree, and the previous desktop stays available after a restart. See [Which ISO to Download](/getting-started/which-iso#pick-a-desktop-environment).
 
 > ⚠️ **Warning:** Swapping desktop packages by hand is technically possible, but it's unsupported and tends to leave conflicting configuration behind. Use the Switch desktop flow instead, and back up your data first.
-
----
-
-## Related Guides {#related-guides}
-
-* [**BIOS Checklist**](/getting-started/bios-checklist) — Prepare your system before installation
-* [Which ISO to Download](/getting-started/which-iso) — Full vs minimal ISO and which desktops ship on it
-* [**Installation Overview**](/installation/overview) — Complete installation methods and options
-* [**NVIDIA Drivers Guide**](/hardware-and-drivers/nvidia-drivers) — GPU driver troubleshooting steps

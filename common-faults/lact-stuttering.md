@@ -75,9 +75,3 @@ sudo reboot
 ```
 
 > 💡 **Tip:** After rebooting, verify that the settings persist by checking them again in LACT before launching games.
-
----
-
-## Related Guides {#related-guides}
-
-* [**Troubleshooting Hub**](/README#troubleshooting) — All common troubleshooting guides

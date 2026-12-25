@@ -28,9 +28,3 @@ When selecting different NVIDIA driver versions, be aware of these consideration
 - **Experimental builds** - Experimental drivers are clearly labeled in the Device Manager and never set as defaults
 
 > 💡 **Recommendation:** Always check the [PikaOS Discord](https://discord.gg/Ky4tUXkMZE) before downgrading to an older driver version. Other users may have encountered similar compatibility issues with documented solutions.
-
----
-
-## Related Guides {#related-guides}
-
-* [**NVIDIA 580 Legacy Setup**](/hardware-and-drivers/nvidia-580-legacy-setup) — Legacy configuration for NVIDIA GPU systems

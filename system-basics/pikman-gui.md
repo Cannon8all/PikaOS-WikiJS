@@ -168,14 +168,6 @@ Same as "Add remote by URL":
 
 ---
 
-## Related Guides {#related-guides}
-
-* [**Pikman CLI Guide**](/system-basics/pikman-cli) — Command-line package management
-* [**Repository Management**](/system-basics/repositories) — Configure software sources and repositories
-* [**Pika Welcome App**](/system-basics/pika-welcome) — Central configuration interface for new users
-
----
-
 ## Next Steps {#next-steps}
 
 After updating your packages:

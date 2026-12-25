@@ -155,9 +155,3 @@ If your root partition won't mount after reboot:
 1. Check boot logs with `journalctl -xb -p 3`
 2. Verify filesystem type matches what's expected
 3. Rebuild initramfs: `sudo booster-kernup --all`
-
----
-
-## Related Guides {#related-guides}
-
-* [**Wiki Home**](/README) — Complete PikaOS documentation hub

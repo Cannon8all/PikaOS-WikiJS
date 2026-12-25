@@ -187,9 +187,3 @@ For a quick restart without logging out:
 ```bash
 hyprctl reload
 ```
-
----
-
-## Related Guides {#related-guides}
-
-* [**Wiki Home**](/README) — Complete PikaOS documentation hub

@@ -114,10 +114,3 @@ For Intel CPUs if the CPU has P and E cores then Falcon will put the process on 
 ## Source {#source}
 
 Falcon is written in the [Zig](https://ziglang.org/) programming language and the source can be found on our [git here](https://git.pika-os.com/general-packages/falcon/src/branch/main/falcon).
-
----
-
-## Related Guides {#related-guides}
-
-* [**Gaming on PikaOS**](/gaming/gaming-on-pikaos) — Gaming performance optimization overview
-* [**falcond Daemon**](/gaming/falcond) — Advanced gaming performance daemon

@@ -111,12 +111,3 @@ When a scheduler is selected, the interface displays:
 Displays active tuning flags (e.g., `m performance`) for fine-grained control.
 
 > 💡 **Tip:** Gaming Mode is recommended for gaming workloads on systems with hybrid CPU architectures (Intel P-cores/E-cores or AMD Ryzen X3D).
-
----
-
-## Related Guides {#related-guides}
-
-* [**Pikman CLI Guide**](/system-basics/pikman-cli) — Command-line package management
-* [**Kernel Manager**](/system-basics/kernel-manager) — Switch between kernel versions safely
-* [**Post-Install Setup**](/installation/post-install) — Initial system configuration
-* [**PikaOS Device Manager**](/system-basics/pikaos-device-manager) — GPU driver compatibility checks

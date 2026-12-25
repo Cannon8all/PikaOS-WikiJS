@@ -102,15 +102,3 @@ The **Custom Repository** contains:
 | **Kernel** | Custom PikaOS kernels |
 
 > 💡 **Tip:** This repository ensures you always have access to the latest versions of essential tools and cutting-edge features.
-
----
-
-## Related Guides {#related-guides}
-
-* [**3rd-Party Debian Repositories**](/guides/3rd-party-debian-repos) — Add external package sources safely
-* [**PikaOS Additions**](/advanced-and-internals/additions) — System enhancements & packages
-* [**Pikman CLI Guide**](/system-basics/pikman-cli) — Command-line package management
-* [**Pikman GUI**](/system-basics/pikman-gui) — Graphical software manager for package management
-* [**Kernel Manager**](/system-basics/kernel-manager) — Switch between kernel versions safely
-* [**PikaOS Device Manager**](/system-basics/pikaos-device-manager) — GPU driver installation and updates
-* [**Post-Install Setup**](/installation/post-install) — First steps after installation

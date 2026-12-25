@@ -76,21 +76,6 @@ Update **APT** and **Flatpak** with Pikman, switch kernels and schedulers, manag
 
 ---
 
-## Related Guides {#related-guides}
-
-* [**Desktop Editions**](/getting-started/editions) — Choose the right desktop environment for your workflow
-* [**BIOS Checklist**](/getting-started/bios-checklist) — Prepare your system before installation
-* [**Installation Overview**](/installation/overview) — Complete installation methods and options
-* [**Post-Install Setup**](/installation/post-install) — Essential first steps after installation
-* [**Pikman CLI & GUI**](/system-basics/pikman-cli) — Package management made simple
-* [**PikaOS Device Manager**](/system-basics/pikaos-device-manager) — Hardware and desktop detection
-* [**Gaming on PikaOS**](/gaming/gaming-on-pikaos) — Gaming setup and Proton configuration
-* [**NVIDIA Drivers**](/hardware-and-drivers/nvidia-drivers) — GPU driver installation and management
-* [**What PikaOS Changes from Debian**](/advanced-and-internals/what-pikaos-changes-from-debian) — Technical overview of modifications
-* [**Default Configuration**](/advanced-and-internals/default-configuration) — Default system settings reference
-
----
-
 ## Quick Start Checklist {#quick-start-checklist}
 
 Before you begin, make sure you have:
@@ -102,4 +87,3 @@ Before you begin, make sure you have:
 5. ✅ **Backed up your data:** The installer erases the target drive
 
 > 💡 **Tip:** A few minutes in the BIOS checklist now saves a failed install later.
-

@@ -156,9 +156,3 @@ findmnt your-drive-label-or-mount-point
 - Ensure you're running Disk Utility with appropriate permissions
 - Some drives may require unmounting before configuration changes
 - Check if the drive is in use by another process
-
----
-
-## Related Guides {#related-guides}
-
-* [**GNOME Layouts Guide**](/customization/gnome-layouts) — Desktop customization tools

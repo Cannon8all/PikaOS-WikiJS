@@ -155,10 +155,3 @@ sudo cryptsetup luksOpen /dev/nvme0n1p3 pikaos-root
 ```
 
 After unlocking, proceed with **Step 2** of the standard guide, using `/dev/mapper/pikaos-root` instead of the raw device path.
-
----
-
-## Related Guides {#related-guides}
-
-* [**Secure Boot Setup Guide**](/guides/secure-boot) — Secure boot configuration reference
-* [**Snapper Btrfs**](/guides/snapper-btrfs) — Automatic snapshots and boot entries

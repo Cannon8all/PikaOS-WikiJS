@@ -24,9 +24,3 @@ AMD GPU users have an additional option:
 - Install **AMD's proprietary driver stack** directly through the Driver Manager
   - Provides access to AMD's latest encoding technologies (AMF)
   - Recommended for advanced users who need specific features
-
----
-
-## Related Guides {#related-guides}
-
-* [**Gaming on PikaOS**](/gaming/gaming-on-pikaos) — Gaming performance optimization

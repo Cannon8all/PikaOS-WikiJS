@@ -69,9 +69,3 @@ Replace DEVICENAME with the actual device identifier from the list above.
 **3. Update BIOS/UEFI Firmware**
 
 Check your motherboard or laptop manufacturer's website for firmware updates that may improve suspend/resume compatibility.
-
----
-
-## Related Guides {#related-guides}
-
-* [**Troubleshooting Hub**](/README#troubleshooting) — All common troubleshooting guides

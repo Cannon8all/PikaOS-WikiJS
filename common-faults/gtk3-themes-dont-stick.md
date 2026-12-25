@@ -33,9 +33,3 @@ Find and disable the following extension:
 Once disabled, your GTK3 theme will remain consistent and won't reset automatically.
 
 > 💡 **Tip:** You can re-enable this extension later if you need automatic dark/light mode switching for compatible themes.
-
----
-
-## Related Guides {#related-guides}
-
-* [**Troubleshooting Hub**](/README#troubleshooting) — All common troubleshooting guides

@@ -29,9 +29,3 @@ options nvidia NVreg_RegistryDwords=EnableBrightnessControl=1
 options nvidia NVreg_EnableS0ixPowerManagement=1
 options nvidia NVreg_EnableGpuFirmware=0
 ```
-
----
-
-## Related Guides {#related-guides}
-
-* [**Wiki Home**](/README) — Complete PikaOS documentation hub

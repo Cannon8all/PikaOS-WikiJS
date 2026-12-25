@@ -59,9 +59,3 @@ The left-hand menu lists all detected hardware with associated drivers, providin
 3. **Inspect** — View detailed hardware and driver information
 
 > ℹ️ **Info:** System-wide driver management has never been easier—all controls are accessible through an intuitive graphical interface.
-
----
-
-## Related Guides {#related-guides}
-
-* [**Secure Boot Setup**](/guides/secure-boot) — Driver signing requirements for Secure Boot systems

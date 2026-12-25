@@ -134,9 +134,3 @@ Contributors are recognized in several ways:
 - **Community Spotlight**: Featured contributors highlighted in announcements
 
 Thank you for considering contributing to PikaOS! Your help makes this project better for everyone.
-
----
-
-## Related Guides {#related-guides}
-
-* [**Wiki Home**](/README) — Complete PikaOS documentation hub

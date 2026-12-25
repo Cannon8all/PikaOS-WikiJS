@@ -209,9 +209,3 @@ You can restart without logging out by:
 1. Press `Mod+Shift+E` to exit Niri (saves session)
 2. Log back in, or
 3. Reboot your system
-
----
-
-## Related Guides {#related-guides}
-
-* [**Wiki Home**](/README) — Complete PikaOS documentation hub

@@ -118,9 +118,3 @@ Create manual snapshots for specific points (e.g., before major updates):
 ```bash
 sudo snapper create --description "Before update" --type single
 ```
-
----
-
-## Related Guides {#related-guides}
-
-* [**Secure Boot Setup Guide**](/guides/secure-boot) — Secure boot configuration reference

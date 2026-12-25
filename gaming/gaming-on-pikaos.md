@@ -353,13 +353,3 @@ PROTON_LOG=1 %command%
 ```
 
 The next time you start the game, Proton writes a log file to your home folder named steam-[AppID].log. For example, Counter-Strike 2 has AppID 730, so its log is steam-730.log.
-
----
-
-## Related Guides {#related-guides}
-
-* [**Proton Versions Guide**](/gaming/falcond) — Choose the right compatibility layer
-* [**Falcon Gamemode**](/gaming/falcon-gamemode) — Alternative gaming performance profile
-* [**NVIDIA DLSS Switcher**](/gaming/nvidia-dlss-switcher) — Toggle DLSS upscaling per game
-* [**AMD FSR4 Switcher**](/gaming/amd-fsr4-switcher) — Upscaling for AMD GPUs
-* [**Winboat**](/guides/winboat) — Run Windows applications on PikaOS

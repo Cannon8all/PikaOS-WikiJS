@@ -60,11 +60,3 @@ Compare the string of characters from your terminal with the text obtained in St
 | **Mismatch**   | Delete the file and download the ISO again from the official source |
 
 > **Warning:** Never install an ISO where the checksums do not match. This indicates a corrupted download or a compromised file. Do not proceed until you have a verified download.
-
----
-
-## Related Guides {#related-guides}
-
-* [**Prepare USB**](/installation/prepare-usb) — Write the verified ISO to USB
-* [**Boot settings**](/installation/boot-settings) — Boot from the USB into the installer
-* [**Guided Installation**](/installation/guided-install) — Install PikaOS once your USB boots

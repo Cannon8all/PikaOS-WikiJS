@@ -216,10 +216,3 @@ Traditional gaming on Linux often requires manual optimization for each game—t
 5. Enabling easy switching of options for different device types
 
 This means you can focus on gaming while falcond handles all the technical optimizations in the background!
-
----
-
-## Related Guides {#related-guides}
-
-* [**Gaming on PikaOS**](/gaming/gaming-on-pikaos) — Gaming performance optimization overview
-* [**Falcon Gamemode**](/gaming/falcon-gamemode) — Alternative gaming performance profile

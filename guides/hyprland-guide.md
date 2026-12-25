@@ -101,11 +101,3 @@ ps aux | grep pikabar
 ```
 
 If not running, check `exec.conf` for startup errors.
-
----
-
-## Related Guides {#related-guides}
-
-* [**Noctalia-Shell V5 for Hyprland**](/guides/noctalia-hyprland) — Noctalia shell setup on Hyprland
-* [**Hyprland Otter Shell**](/guides/otter-shell-hyprland) — Otter shell setup on Hyprland (deprecated)
-* [**Wiki Home**](/README) — Complete PikaOS documentation hub

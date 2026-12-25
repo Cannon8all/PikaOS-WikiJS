@@ -132,22 +132,6 @@ After completing initial setup, explore these topics in order:
 
 ---
 
-## Related Guides {#related-guides}
-
-* [**BIOS Checklist**](/getting-started/bios-checklist) — Configure BIOS settings before installation
-* [**Prepare USB**](/installation/prepare-usb) — Write ISO to USB, verify checksum
-* [**Boot settings**](/installation/boot-settings) — Boot from the USB into the installer
-* [**Guided Installation**](/installation/guided-install) — Automated partitioning with advanced filesystem options
-* [**Manual Dual Boot with Windows**](/guides/manual-dual-boot-with-windows) — Safe Windows coexistence configuration and setup
-* [**Pikman CLI Guide**](/system-basics/pikman-cli) — Command-line package management
-* [**Kernel Manager**](/system-basics/kernel-manager) — Update and manage kernel versions
-* [**Automount Disks**](/guides/automount-disks) — Mount extra drives automatically
-* [**CUPS Printer Stack**](/guides/cups-printers) — Install and configure printers
-* [**Secure Boot Setup**](/guides/secure-boot) — Enable Secure Boot for enhanced security (optional)
-* [**Common Troubleshooting Steps**](/common-faults/common-troubleshooting-steps) — Comprehensive troubleshooting guide
-
----
-
 ## Congratulations! {#congratulations}
 
 You've successfully completed the initial PikaOS setup. Your system is now ready for regular use with:

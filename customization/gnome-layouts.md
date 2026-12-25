@@ -67,11 +67,3 @@ Before switching layouts, be aware of these limitations:
 - **Required reloads** - A logout or shell restart (`Alt+F2`, type `r`, press Enter) may be required for changes to apply
 
 > 💡 **Tip:** If a layout doesn't work as expected after switching, try logging out and back in, or restart the GNOME Shell with `Alt+F2` → `r`.
-
----
-
-## Related Guides {#related-guides}
-
-* [**Pikman CLI Guide**](/system-basics/pikman-cli) — Command-line package management
-* [**Hyprland Guide**](/guides/hyprland-guide) — Tiling Wayland compositor setup on PikaOS
-* [**Niri Guide**](/guides/niri-guide) — Dynamic tiling Wayland compositor setup on PikaOS

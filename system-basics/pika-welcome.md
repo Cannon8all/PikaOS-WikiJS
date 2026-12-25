@@ -63,14 +63,3 @@ The Welcome App includes additional features to explore:
 - Quick access to system utilities
 
 > ℹ️ **Info:** The Welcome App is designed to be intuitive and user-friendly. All major setup tasks are accessible through the graphical interface.
-
----
-
-## Related Guides {#related-guides}
-
-* [**Pikman CLI Guide**](/system-basics/pikman-cli) — Command-line package management
-* [**Pikman GUI**](/system-basics/pikman-gui) — Graphical software manager for package management
-* [**Kernel Manager**](/system-basics/kernel-manager) — Switch between kernel versions safely
-* [**Gaming on PikaOS**](/gaming/gaming-on-pikaos) — Gaming setup and Proton guides
-* [**NVIDIA Drivers**](/hardware-and-drivers/nvidia-drivers) — GPU driver installation guide
-* [**PikaOS Device Manager**](/system-basics/pikaos-device-manager) — Driver management interface

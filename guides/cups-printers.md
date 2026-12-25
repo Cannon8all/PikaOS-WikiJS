@@ -99,9 +99,3 @@ cupsenable <printer-name>
 ```
 
 Replace `<printer-name>` with your actual printer name from `lpstat -p`.
-
----
-
-## Related Guides {#related-guides}
-
-* [**GNOME Layouts Guide**](/customization/gnome-layouts) — Desktop customization tools

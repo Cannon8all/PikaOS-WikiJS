@@ -65,9 +65,3 @@ sudo reboot
 ```
 
 > 💡 **Tip:** This setting applies system-wide to all GTK applications. You can verify it's active by checking if GTK apps launch without crashing.
-
----
-
-## Related Guides {#related-guides}
-
-* [**Troubleshooting Hub**](/README#troubleshooting) — All common troubleshooting guides

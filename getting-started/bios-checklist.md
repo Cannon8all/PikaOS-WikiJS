@@ -198,11 +198,3 @@ Once PikaOS is installed and configured with Secure Boot support:
 See [Secure Boot Setup Guide](/guides/secure-boot) for detailed post-installation configuration.
 
 > 💡 **Tip:** You don't need to disable Secure Boot again after initial setup. PikaOS handles updates automatically once configured.
-
----
-
-## Related Guides {#related-guides}
-
-* [**Installation Overview**](/installation/overview) — Complete installation methods and options
-* [**Guided Installation**](/installation/guided-install) — Step-by-step automated partitioning guide
-* [**Secure Boot Setup Guide**](/guides/secure-boot) — Post-installation secure boot configuration

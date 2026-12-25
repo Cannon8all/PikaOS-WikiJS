@@ -201,11 +201,3 @@ pikman --aur unexport youtube-music
 ```
 
 > ℹ️ **Info:** Unexporting only removes the launcher entry, not the installed application. Use `remove` to uninstall from your system.
-
----
-
-## Related Guides {#related-guides}
-
-* [**Pikman GUI**](/system-basics/pikman-gui) — Graphical software manager for package management
-* [**Repository Management**](/system-basics/repositories) — Configure software sources and repositories
-* [**Pika Welcome App**](/system-basics/pika-welcome) — Central configuration interface for new users

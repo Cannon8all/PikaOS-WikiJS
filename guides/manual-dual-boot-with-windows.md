@@ -93,12 +93,3 @@ Make sure PikaOS appears in your boot menu (rEFInd handles this by default). You
 - PikaOS `Secure Boot` (if you enabled it)
 
 ![The rEFInd boot menu showing both Windows and PikaOS entries](/refind_dualboot__edit_.png)
-
----
-
-## Related Guides {#related-guides}
-
-* [**Prepare USB**](/installation/prepare-usb) — Write the ISO to USB
-* [**Boot settings**](/installation/boot-settings) — Boot from the USB into the installer
-* [**Secure Boot Setup Guide**](/guides/secure-boot) — Enable Secure Boot for enhanced security
-* [**Common Troubleshooting Steps**](/common-faults/common-troubleshooting-steps) — Fix issues after installing

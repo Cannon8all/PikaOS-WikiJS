@@ -208,9 +208,3 @@ Make the most of the project board:
 | **Roadmap**       | See upcoming features | [View Roadmap](https://projects.pika-os.com/roadmap)    |
 | **Changelog**     | Track releases        | [Release Notes](https://projects.pika-os.com/changelog) |
 | **Documentation** | Wiki guides           | [Wiki Home](/README)                               |
-
----
-
-## Related Guides {#related-guides}
-
-* [**Getting Involved Overview**](/getting-involved/overview#community-participation) — Community contribution paths reference

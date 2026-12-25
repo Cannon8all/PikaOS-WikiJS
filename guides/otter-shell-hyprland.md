@@ -132,9 +132,3 @@ bindle = , XF86MonBrightnessDown, exec, brightnessctl set 5%- && otter-osd brigh
 ```
 
 > For laptops this could need additional parameters to make sure the correct backlight is controlled.
-
----
-
-## Related Guides {#related-guides}
-
-* [**Wiki Home**](/README) — Complete PikaOS documentation hub

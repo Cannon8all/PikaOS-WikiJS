@@ -72,9 +72,3 @@ Device-specific packages for enhanced laptop functionality:
 | **Recommendation** | Install only if experiencing backlight issues on supported Lenovo models |
 
 > ⚠️ **Warning:** This package is not recommended for general use. Only install if you have confirmed compatibility issues with your specific Lenovo AMD laptop model.
-
----
-
-## Related Guides {#related-guides}
-
-* [**Device Manager**](/system-basics/pikaos-device-manager) — Complete hardware management interface

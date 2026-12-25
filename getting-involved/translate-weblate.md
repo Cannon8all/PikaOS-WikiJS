@@ -204,9 +204,3 @@ Monitor your contributions:
 | **String looks wrong in context** | Check the screenshot and comments for usage details |
 | **Translation rejected** | Review feedback and adjust accordingly |
 | **Conflicting translations** | Wait for resolution or discuss with other translators |
-
----
-
-## Related Guides {#related-guides}
-
-* [**Getting Involved Overview**](/getting-involved/overview#documentation-contributions) — Community contribution paths reference

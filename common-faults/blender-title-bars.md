@@ -78,9 +78,3 @@ Exec=env WAYLAND_DISPLAY= blender %f
 ```
 
 > 💡 **Tip:** After making changes to desktop files, log out and back in for the changes to take effect.
-
----
-
-## Related Guides {#related-guides}
-
-* [**Troubleshooting Hub**](/README#troubleshooting) — All common troubleshooting guides

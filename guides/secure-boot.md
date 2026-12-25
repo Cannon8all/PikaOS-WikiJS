@@ -224,11 +224,3 @@ efibootmgr -v
 ```
 
 The PikaOS entry should point to `\EFI\refind\refind_x64.efi` or `\EFI\BOOT\BOOTX64.EFI`. Both get replaced by shim. If it points somewhere else, pick the rEFInd entry in your firmware's boot menu.
-
----
-
-## Related Guides {#related-guides}
-
-* [**Anti-Cheat (EAC v2): Fortnite and Other EAC Games**](/gaming/anti-cheat) — Play Fortnite and other EAC games
-* [**Post-Install Setup**](/installation/post-install) — Initial system configuration guide
-* [**Manual Dual Boot with Windows**](/guides/manual-dual-boot-with-windows) — Install PikaOS alongside Windows

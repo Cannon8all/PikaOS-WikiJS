@@ -186,9 +186,3 @@ Verify port `3389` is not blocked by firewall:
 ```bash
 sudo ufw allow 3389/tcp
 ```
-
----
-
-## Related Guides {#related-guides}
-
-* [**Wiki Home**](/README) — Complete PikaOS documentation hub

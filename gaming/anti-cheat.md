@@ -136,10 +136,3 @@ You don't have to do anything when updates come in. New kernels and modules get 
 ### A Module Won't Load in Anti-Cheat Mode {#a-module-wont-load-in-anti-cheat-mode}
 
 It isn't signed by PikaOS, so lockdown refuses it. Boot the standard options when you need it, or use the prebuilt PikaOS version if there is one.
-
----
-
-## Related Guides {#related-guides}
-
-* [**Secure Boot**](/guides/secure-boot) — Set up the signed boot chain and the PikaOS key
-* [**Gaming on PikaOS**](/gaming/gaming-on-pikaos) — The rest of the gaming setup

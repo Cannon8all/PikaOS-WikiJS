@@ -154,7 +154,7 @@ Proper BIOS configuration is critical for successful Linux installation:
 
 ### Issue: Installation Hangs After Boot Menu Selection? {#issue-installation-hangs-after-boot-menu-selection}
 
-**Solution:** Re-check SATA mode (must be AHCI). Some systems need nomodeset kernel parameter added to boot options. See [Installation Troubleshooting](/installation/prepare-usb-and-boot) for more details.
+**Solution:** Re-check SATA mode (must be AHCI). Some systems need nomodeset kernel parameter added to boot options. See [Boot settings](/installation/boot-settings) for more details.
 
 ---
 

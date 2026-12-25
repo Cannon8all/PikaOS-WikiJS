@@ -2,7 +2,7 @@
 
 ---
 
-**Check that your downloaded ISO is complete and uncorrupted before writing it to USB.** This page covers getting the published checksum, generating the local one, and comparing the two. For why this matters, see [Why Verify the ISO?](/installation/prepare-usb-and-boot#why-verify-the-iso).
+**Check that your downloaded ISO is complete and uncorrupted before writing it to USB.** This page covers getting the published checksum, generating the local one, and comparing the two. For why this matters, see [Why Verify the ISO?](/installation/prepare-usb#why-verify-the-iso).
 
 ---
 
@@ -65,5 +65,6 @@ Compare the string of characters from your terminal with the text obtained in St
 
 ## Related Guides {#related-guides}
 
-* [**Preparing USB and Booting**](/installation/prepare-usb-and-boot) — Write the verified ISO to USB and boot the installer
+* [**Prepare USB**](/installation/prepare-usb) — Write the verified ISO to USB
+* [**Boot settings**](/installation/boot-settings) — Configure BIOS/UEFI and boot the installer
 * [**Guided Installation**](/installation/guided-install) — Install PikaOS once your USB boots

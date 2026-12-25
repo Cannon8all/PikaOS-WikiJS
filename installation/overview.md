@@ -22,7 +22,8 @@ Decide what you're installing and get the machine ready.
 ## Phase 2: Install {#phase-2-install}
 
 - **[Verify the PikaOS ISO](/installation/verify-iso)** — check the download's MD5/SHA-256 checksum before writing it to USB
-- **[Preparing USB and Booting](/installation/prepare-usb-and-boot)** — write the ISO to a USB stick and boot from it
+- **[Prepare USB](/installation/prepare-usb)** — write the ISO to a USB stick
+- **[Boot settings](/installation/boot-settings)** — configure BIOS/UEFI and boot the installer
 - **[Guided Installation](/installation/guided-install)** — the automated, step-by-step install
 
 Installing next to Windows instead? Use the **[Manual Dual Boot with Windows](/guides/manual-dual-boot-with-windows)** guide for this phase.
@@ -46,5 +47,6 @@ Installing next to Windows instead? Use the **[Manual Dual Boot with Windows](/g
 ## Related Guides {#related-guides}
 
 * [**BIOS Checklist**](/getting-started/bios-checklist) — Prepare your system before installation
-* [**Preparing USB and Booting**](/installation/prepare-usb-and-boot) — Write ISO to USB, verify checksum, boot the installer
+* [**Prepare USB**](/installation/prepare-usb) — Write ISO to USB, verify checksum
+* [**Boot settings**](/installation/boot-settings) — Configure BIOS/UEFI and boot the installer
 * [**Post-Install Setup**](/installation/post-install) — Configure your new system

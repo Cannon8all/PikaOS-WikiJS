@@ -37,7 +37,8 @@ Read in order: overview → prepare USB → install → post-install.
 | Document | Description |
 |----------|-------------|
 | [Installation Overview](/installation/overview) | What you need before installing, phase-by-phase summary |
-| [Preparing USB and Booting](/installation/prepare-usb-and-boot) | Verify checksum, write ISO to USB, boot the installer |
+| [Prepare USB](/installation/prepare-usb) | Verify checksum, write ISO to USB |
+| [Boot settings](/installation/boot-settings) | Configure BIOS/UEFI and boot the installer |
 | [Verify the PikaOS ISO](/installation/verify-iso) | Check the download's MD5/SHA-256 checksum before writing it to USB |
 | [Guided Installation](/installation/guided-install) | Step-by-step automated partitioning and install |
 | [Post-Install Setup](/installation/post-install) | First steps after installation: updates, repositories, wizard |

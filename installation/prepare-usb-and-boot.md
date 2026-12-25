@@ -189,12 +189,6 @@ dd: writing to '/dev/sdb': Broken pipe
 6. **Follow guided steps** until installation completes
 7. **Reboot your system** when prompted
 
-![PikaOS bird logo boot menu — press Enter to load the installer](/pikaboot.jpg)
-
-![The PikaOS installer after loading](/installer.jpg)
-
-![Installation complete — reboot the system when prompted](/installed.jpg)
-
 ---
 
 ### Important Information for MSI Systems {#important-information-for-msi-systems}

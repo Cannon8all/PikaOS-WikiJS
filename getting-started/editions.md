@@ -2,7 +2,9 @@
 
 ---
 
-**PikaOS offers multiple editions to suit different preferences and hardware configurations.** Every edition gets the same PikaOS base; you choose your desktop environment based on your workflow. The desktop environment determines your graphical interface and workflow style. Choose a familiar traditional desktop or jump straight into a modern tiling window manager.
+**PikaOS offers multiple editions to suit different preferences and hardware configurations.** Every edition gets the same PikaOS base; you choose your desktop environment based on your workflow.
+
+The desktop environment determines your graphical interface and workflow style. Choose a familiar traditional desktop or jump straight into a modern tiling window manager.
 
 The installer detects your GPU and picks the driver automatically — there is no separate NVIDIA ISO. Two desktops come on the ISO and the rest are added after installing. See [Which ISO to Download](/getting-started/which-iso).
 

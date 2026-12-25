@@ -122,14 +122,6 @@ The booster-generated initramfs includes:
 
 ---
 
-## Related Documentation {#related-documentation}
-
-- [Secure Boot Setup Guide](/guides/secure-boot) - How to enable and configure Secure Boot
-- [Gaming on PikaOS](/gaming/gaming-on-pikaos#troubleshooting-proton) - Proton troubleshooting with bootloader context
-- [Manual Dual Boot with Windows](/guides/manual-dual-boot-with-windows) - Bootloader configuration for dual-boot systems
-
----
-
 ## Troubleshooting {#troubleshooting}
 
 ### rEFInd not appearing with Secure Boot {#refind-not-appearing-with-secure-boot}

@@ -210,13 +210,3 @@ Set the mode to `Hybrid`, then save with **Ctrl+O** and exit with **Ctrl+X**.
 ## Additional Support {#additional-support}
 
 You can always ask for further advice on the [`PikaOS Discord`](https://discord.gg/Ky4tUXkMZE).
-
----
-
-## Related Documentation {#related-documentation}
-
-System recovery and diagnostics:
-
-* [**Chroot from a Live ISO**](/guides/chrooting-from-a-live-iso) — Restore system when boot fails
-* [**Secure Boot Setup**](/guides/secure-boot) — Enable Secure Boot for enhanced security
-* [**PikaOS Paste**](/system-basics/pika-paste) — Share logs cleanly when asking for help

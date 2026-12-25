@@ -108,23 +108,6 @@ Building dependency tree... Done
 
 ## Cross-Linking {#cross-linking}
 
-### Related Guides Section {#related-guides-section}
-
-At the bottom of each file, include a "Related Guides" section using this format:
-
-```markdown
-## Related Guides
-
-* [**Title**](/folder-name/page-name) — Brief description (5-8 words) explaining relevance
-* [**Another Guide**](/other-folder/another-page) — Another brief description
-```
-
-**Rules:**
-- Use root-absolute Wiki.js page paths: start with `/`, use the folder/page structure, and leave off the `.md` extension
-- Bold the title: `[**Title**]`
-- Include a brief description (5-8 words) after an em dash (`—`)
-- Sort links alphabetically by title when possible
-
 ### Body Text Links {#body-text-links}
 
 In body text and callout boxes, use standard markdown links without bolding:
@@ -179,7 +162,6 @@ Before publishing a new wiki page, ensure it includes:
 ✅ Callout boxes for tips and warnings (`💡`, `⚠️`, `ℹ️`)  
 ✅ Horizontal rules separating major sections  
 ✅ Table formatting for settings/comparisons  
-✅ Related Guides section at the end  
 
 ---
 

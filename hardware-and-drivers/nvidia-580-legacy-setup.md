@@ -38,7 +38,7 @@ This driver package is officially required for the following legacy NVIDIA GPU s
 | :--- | :--- |
 | **TITAN Series (Volta)** | TITAN V |
 
-> 💡 **Tip:** If your GPU is not listed above, you may be eligible for the modern NVIDIA driver stack. Check [NVIDIA Drivers (Modern)](/hardware-and-drivers/nvidia-drivers) for current-generation support.
+> ⚠️ **Important:** The NVIDIA legacy drivers are autodetected during the PikaOS installation process
 
 ---
 
@@ -50,10 +50,6 @@ The setup is bundled into a single installation step:
 | :--- | :--- |
 | **`pika-nvidia-driver`** | The NVIDIA 580 legacy graphics driver |
 | **`kernel-pika-legacy`** | Customized kernel patch (automatically installed as dependency) |
-
----
-
-> ⚠️ **Important:** The NVIDIA legacy drivers are autodetected during the PikaOS installation process
 
 ---
 

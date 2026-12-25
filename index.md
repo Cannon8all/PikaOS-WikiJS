@@ -26,7 +26,7 @@ The iso detects your GPU and picks the driver, and older NVIDIA cards get the 58
 | Document | Description |
 |----------|-------------|
 | [Introduction](/getting-started/intro) | What PikaOS is, core specifications, and quick-start checklist |
-| [Editions Guide](/getting-started/editions) | Choose GNOME, KDE, Hyprland, Niri, or COSMIC |
+| [Editions Guide](/getting-started/editions) | Choose Zoolander, GNOME, KDE, Hyprland, Niri, or COSMIC |
 | [Which ISO to Download](/getting-started/which-iso) | Full vs minimal ISO, and which desktops the installer offers |
 | [BIOS Checklist](/getting-started/bios-checklist) | Prepare firmware before install: Secure Boot, CSM, SATA mode |
 

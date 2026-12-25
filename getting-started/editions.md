@@ -12,6 +12,21 @@ The desktop environment determines your graphical interface and workflow style. 
 
 ---
 
+## Zoolander - PikaOS Native Compositor {#zoolander---pikaos-native-compositor}
+
+**Best for:** Users who want the window manager developed in-house for PikaOS, configured entirely in Lua.
+
+- **Philosophy:** Built from scratch on Zooland, PikaOS's own compositor library with its own Wayland wire implementation
+- **Workflow:** Tiling, scrolling, floating and spatial layouts, configured in a single Lua file that reloads on save
+- **Customization:** Extensive built-in effects, GLSL shaders, switchers and accessibility options; runs alongside Otter Shell for bar, launcher and notifications
+- **Experience:** Vulkan 1.3 rendering, HDR, variable refresh rate, fullscreen tearing and crash recovery built in
+
+**Availability:** included on both the Full and Minimal ISOs, and the default session. Switch to it anytime via **Welcome** → **Setup** → **Switch desktop**.
+
+> 💡 **Tip:** Zoolander is the only edition maintained by the PikaOS team itself — see the [official Zoolander documentation](https://docs.otter-shell.org/zoolander/overview) for the full feature list.
+
+---
+
 ## GNOME - Focused & Calm {#gnome---focused--calm}
 
 **Best for:** Users who prefer simplicity and minimal configuration. Ideal for first-time Linux users.

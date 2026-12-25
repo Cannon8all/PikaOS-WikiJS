@@ -28,7 +28,7 @@ For the full walkthrough, see [Verify the PikaOS ISO](/installation/verify-iso).
 
 | Item                                  | Status | Notes                                 |
 |:------------------------------------- |:------:|:------------------------------------- |
-| **Correct PikaOS edition downloaded** | ☐      | GNOME, KDE, Hyprland, Niri, or COSMIC |
+| **Correct PikaOS edition downloaded** | ☐      | Zoolander, GNOME, KDE, Hyprland, Niri, or COSMIC |
 | **USB drive ≥8GB capacity**         | ☐      | USB 3.0+ recommended for speed      |
 | **BIOS Secure Boot disabled**         | ☐      | Required for initial installation     |
 | **Important data backed up**          | ☐      | USB will be completely erased       |

@@ -95,6 +95,7 @@ Read in order: overview → prepare USB → install → post-install.
 | [Noctalia Shell (Hyprland)](/guides/noctalia-hyprland) | Noctalia shell setup for Hyprland |
 | [Otter-Shell (Hyprland)](/guides/otter-shell-hyprland) | Otter-Shell setup for Hyprland |
 | [Winboat Podman](/guides/winboat) | Run Windows applications in containers |
+| [Winboat Docker](/guides/winboat-docker) | Run Windows applications in containers with Docker |
 | [CUPS Printers](/guides/cups-printers) | Printer and scanner support |
 | [DualSense Controller Fix](/guides/dualsense-controller-fix) | Stop the DualSense touchpad acting as a mouse |
 | [Snapper + Btrfs](/guides/snapper-btrfs) | Automatic snapshots and boot-entry rollback |

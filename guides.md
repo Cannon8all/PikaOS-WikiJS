@@ -11,6 +11,7 @@ Browse the pages in this section.
 - [Noctalia-Shell V5 for Hyprland](/guides/noctalia-hyprland)
 - [Otter-Shell for Hyprland - Complete Guide (Deprecated)](/guides/otter-shell-hyprland)
 - [Winboat Installation Guide](/guides/winboat)
+- [Winboat Docker](/guides/winboat-docker)
 - [CUPS Printer Stack Installation Guide](/guides/cups-printers)
 - [Change the Dualsense Controller to not act as a mouse on desktop](/guides/dualsense-controller-fix)
 - [Snapper Btrfs with Automatic Boot Entries](/guides/snapper-btrfs)

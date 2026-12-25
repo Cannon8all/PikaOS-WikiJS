@@ -33,7 +33,7 @@ For the full walkthrough, see [Verify the PikaOS ISO](/installation/verify-iso).
 
 Two methods write the image to a USB drive; the GUI one is recommended on Linux.
 
-# Method 1: GNOME Disks (GUI - Recommended for Linux) {#method-1-gnome-disks-gui---recommended-for-linux}
+## Method 1: GNOME Disks (GUI - Recommended for Linux) {#method-1-gnome-disks-gui---recommended-for-linux}
 
 **Best for:** Beginners and GNOME desktop users
 
@@ -50,7 +50,7 @@ Two methods write the image to a USB drive; the GUI one is recommended on Linux.
 
 > 💡 **Tip:** GNOME Disks automatically verifies the write after completion, providing extra assurance.
 
-# Method 2: Balena Etcher (Cross-Platform) {#method-2-balena-etcher-cross-platform}
+## Method 2: Balena Etcher (Cross-Platform) {#method-2-balena-etcher-cross-platform}
 
 **Best for:** Users on Windows, macOS, or Linux who prefer GUI tools
 
@@ -66,7 +66,7 @@ Two methods write the image to a USB drive; the GUI one is recommended on Linux.
 
 > 💡 **Tip:** Balena Etcher automatically validates the write process, reducing user error.
 
-# Method 3: dd Command (Terminal - Advanced) {#method-3-dd-command-terminal---advanced}
+## Method 3: dd Command (Terminal - Advanced) {#method-3-dd-command-terminal---advanced}
 
 **Best for:** Experienced users who prefer command-line tools or scripting automation
 
@@ -101,7 +101,7 @@ dd: writing to '/dev/sdb': Broken pipe
 - Never run as root without necessity
 - Have backups of important data on target system
 
-# Method 4: Ventoy (Multi-Boot USB) {#method-4-ventoy-multi-boot-usb}
+## Method 4: Ventoy (Multi-Boot USB) {#method-4-ventoy-multi-boot-usb}
 
 **Best for:** Users wanting multiple ISOs on one portable drive
 

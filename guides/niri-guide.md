@@ -21,7 +21,7 @@ Niri is a dynamic tiling Wayland compositor designed for simplicity and elegance
 
 These input and output settings cover the common niri configurations.
 
-# Input Keymap Settings {#input-keymap-settings}
+## Input Keymap Settings {#input-keymap-settings}
 
 **To configure your keyboard layout, edit the following file:**
 
@@ -29,7 +29,7 @@ These input and output settings cover the common niri configurations.
 
 Change the `layout` setting from `us` to your preferred locale (e.g., `de`, `fr`, `es`).
 
-# Monitor Configuration {#monitor-configuration}
+## Monitor Configuration {#monitor-configuration}
 
 **Set your monitor resolutions, refresh rates, and scaling factors in:**
 
@@ -41,7 +41,7 @@ Common settings include:
 - Refresh rate (e.g., `60Hz`, `144Hz`)
 - Scale factor for high-DPI displays (`scale 1.5` or `scale 2`)
 
-# Pikabar Settings {#pikabar-settings}
+## Pikabar Settings {#pikabar-settings}
 
 **To change weather location or temperature units (imperial/Metric):**
 
@@ -50,11 +50,11 @@ Edit the configuration file:
 
 > 💡 **Tip:** Niri includes extensive customization options in its config file. Explore settings for wallpaper, animations, and behavior tweaks.
 
-# Modifying Pikabar Safely {#modifying-pikabar-safely}
+## Modifying Pikabar Safely {#modifying-pikabar-safely}
 
 Pikabar is designed to receive updates without requiring manual intervention. However, if you need deep customization, follow this safe approach:
 
-# Safe Customization Method {#safe-customization-method}
+### Safe Customization Method {#safe-customization-method}
 
 1. **Copy base configuration:**
 
@@ -128,7 +128,7 @@ pikman update && pikman install pika-niri-desktop-minimal pika-niri-settings-nvi
 
 If niri does not start, these checks usually reveal why.
 
-# Niri Doesn't Start After Installation? {#niri-doesnt-start-after-installation}
+## Niri Doesn't Start After Installation? {#niri-doesnt-start-after-installation}
 
 Check for configuration errors:
 
@@ -140,7 +140,7 @@ niri --check-config ~/.config/niri/config.kdl
 journalctl -xe | grep niri
 ```
 
-# Display Issues on NVIDIA GPU? {#display-issues-on-nvidia-gpu}
+## Display Issues on NVIDIA GPU? {#display-issues-on-nvidia-gpu}
 
 Ensure you installed the correct NVIDIA variant:
 

@@ -16,11 +16,11 @@ This is caused by the "Legacy (GTK3) Theme Scheme Auto Switcher" extension, whic
 
 Apply the setting through Extension Manager so it survives restarts:
 
-# Step 1: Open Extension Manager {#step-1-open-extension-manager}
+## Step 1: Open Extension Manager {#step-1-open-extension-manager}
 
 Install and open the **Extension Manager** application from your app launcher (if not already installed).
 
-# Step 2: Disable Problematic Extension {#step-2-disable-problematic-extension}
+## Step 2: Disable Problematic Extension {#step-2-disable-problematic-extension}
 
 Find and disable the following extension:
 

@@ -58,11 +58,11 @@ hl.exec_cmd("noctalia")
 
 Rebind the shell keys to match your habits.
 
-# Core Noctalia-Shell Keybinds {#core-noctalia-shell-keybinds}
+## Core Noctalia-Shell Keybinds {#core-noctalia-shell-keybinds}
 
 **Open your `~/.config/hypr/keybinds.lua`:**
 
-## Step 1: Remove `Otter-Shell` Keybinds {#step-1-remove-otter-shell-keybinds}
+### Step 1: Remove `Otter-Shell` Keybinds {#step-1-remove-otter-shell-keybinds}
 
 Remove or comment (`--`) the following keybinds:
 
@@ -74,7 +74,7 @@ hl.bind(mainMod .. " + " .. "T", hl.dsp.exec_cmd("otter-transcribectl toggle"), 
 hl.bind(mainMod .. " + " .. "tab", hl.dsp.exec_cmd("otter-overview"), { description = "Show Overview" })
 ```
 
-## Step 2: Add Noctalia-Shell Variables {#step-2-add-noctalia-shell-variables}
+### Step 2: Add Noctalia-Shell Variables {#step-2-add-noctalia-shell-variables}
 
 At the top of the config file, add:
 
@@ -83,7 +83,7 @@ local mainMod = "SUPER"
 local ipc = "noctalia msg "
 ```
 
-## Step 3: Add Noctalia-Shell Keybinds {#step-3-add-noctalia-shell-keybinds}
+### Step 3: Add Noctalia-Shell Keybinds {#step-3-add-noctalia-shell-keybinds}
 
 Add the following keybinds:
 
@@ -95,7 +95,7 @@ hl.bind("ALT + Tab", hl.dsp.exec_cmd(ipc .. "window-switcher"))
 hl.bind("PRINT", hl.dsp.exec_cmd("noctalia msg screenshot-region"))
 ```
 
-# Audio Keybinds {#audio-keybinds}
+## Audio Keybinds {#audio-keybinds}
 
 **Replace `Otter-Shell` audio bindings:**
 
@@ -115,7 +115,7 @@ hl.bind("XF86AudioLowerVolume", hl.dsp.exec_cmd(ipc .. "volume-down"))
 hl.bind("XF86AudioMute", hl.dsp.exec_cmd(ipc .. "volume-mute"))
 ```
 
-# Brightness Keybinds {#brightness-keybinds}
+## Brightness Keybinds {#brightness-keybinds}
 
 **Replace `Otter-Shell` brightness bindings:**
 
@@ -138,7 +138,7 @@ hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd(ipc .. "brightness-down"))
 
 **Open your `~/.config/hypr/windows.lua`:**
 
-# Enable Blur for Noctalia Components {#enable-blur-for-noctalia-components}
+## Enable Blur for Noctalia Components {#enable-blur-for-noctalia-components}
 
 Add blur to Noctalia-Shell's bar, panels, dock, and notifications:
 
@@ -156,7 +156,7 @@ blur_popups = true,
 })
 ```
 
-# Noctalia-Shell Settings Window Rule {#noctalia-shell-settings-window-rule}
+## Noctalia-Shell Settings Window Rule {#noctalia-shell-settings-window-rule}
 
 Configure the settings window appearance:
 

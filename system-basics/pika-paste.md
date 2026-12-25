@@ -39,7 +39,7 @@ pika-paste [options]
 
 These examples show the kind of output worth sharing with PikaOS Paste.
 
-# Paste Command Output (with hardware info) {#paste-command-output-with-hardware-info}
+## Paste Command Output (with hardware info) {#paste-command-output-with-hardware-info}
 
 Recommended for support requests:
 
@@ -49,7 +49,7 @@ journalctl -b -1 -p err --no-pager | pika-paste
 
 > 💡 **Tip:** This includes system context automatically, making it easier for others to help diagnose issues.
 
-# Paste a Config File (without hardware info) {#paste-a-config-file-without-hardware-info}
+## Paste a Config File (without hardware info) {#paste-a-config-file-without-hardware-info}
 
 Use `--no-hwinfo` and specify the language:
 
@@ -57,7 +57,7 @@ Use `--no-hwinfo` and specify the language:
 cat ~/.config/hypr/hyprland.conf | pika-paste --no-hwinfo --language ini
 ```
 
-# Paste a Screenshot {#paste-a-screenshot}
+## Paste a Screenshot {#paste-a-screenshot}
 
 Pipe an image file directly:
 
@@ -73,7 +73,7 @@ pika-paste < ~/Pictures/Screenshots/"Screenshot from 2026-08-07 14-24-10.png"
 
 > ⚠️ **Note:** Supported image formats: PNG, JPEG, GIF, WebP
 
-# Password-Protected Paste with Custom Expiry {#password-protected-paste-with-custom-expiry}
+## Password-Protected Paste with Custom Expiry {#password-protected-paste-with-custom-expiry}
 
 For sensitive data:
 

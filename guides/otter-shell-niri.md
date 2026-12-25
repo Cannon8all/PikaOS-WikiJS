@@ -65,7 +65,7 @@ Configure your primary navigation and session shortcuts. You can adjust these ke
 
 The following keybinds can be used as an example.
 
-# Launcher {#launcher}
+## Launcher {#launcher}
 
 > Adjust the Pikabar or noctalia app launcher with the new otter-launcher keybind
 
@@ -73,35 +73,35 @@ The following keybinds can be used as an example.
 Mod+D { spawn "sh" "-c" "pkill otter-launcher || otter-launcher"; }
 ```
 
-# `Otter-Logout` {#otter-logout}
+## `Otter-Logout` {#otter-logout}
 
 ```kdl
 Ctrl+Alt+Delete { spawn "otter-logout"; }
 ```
 
-# `Otter-Lock` {#otter-lock}
+## `Otter-Lock` {#otter-lock}
 
 ```kdl
 Mod+Alt+L allow-when-locked=true { spawn "sh" "-c" "otter-lock"; }
 ```
 
-# `Otter-OSD` {#otter-osd}
+## `Otter-OSD` {#otter-osd}
 
 Add the following keybinds to manage system indicators and media controls:
 
-# CapsLock {#capslock}
+### CapsLock {#capslock}
 
 ```kdl
 Caps_Lock allow-when-locked=true { spawn "sh" "-c" "otter-osd caps-lock && wtype -k Caps_Lock"; }
 ```
 
-# NumLock {#numlock}
+### NumLock {#numlock}
 
 ```kdl
 Num_Lock allow-when-locked=true { spawn "sh" "-c" "otter-osd num-lock && wtype -k Num_Lock"; }
 ```
 
-# Audio {#audio}
+### Audio {#audio}
 
 ```kdl
 XF86AudioRaiseVolume allow-when-locked=true { spawn "otter-osd" "volume-up" "5"; }
@@ -109,14 +109,14 @@ XF86AudioLowerVolume allow-when-locked=true { spawn "otter-osd" "volume-down" "5
 XF86AudioMute allow-when-locked=true { spawn "otter-osd" "volume-mute-toggle"; }
 ```
 
-# Brightness {#brightness}
+### Brightness {#brightness}
 
 ```kdl
 XF86MonBrightnessUp allow-when-locked=true { spawn "sh" "-c" "brightnessctl set +5% && otter-osd brightness-up"; }
 XF86MonBrightnessDown allow-when-locked=true { spawn "sh" "-c" "brightnessctl set 5%- && otter-osd brightness-down"; }
 ```
 
-# Mediakeys {#mediakeys}
+### Mediakeys {#mediakeys}
 
 ```kdl
 XF86AudioPlay allow-when-locked=true { spawn "playerctl" "play-pause"; }

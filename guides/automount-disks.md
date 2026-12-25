@@ -16,7 +16,7 @@ This occurs because disks are not properly configured in `/etc/fstab` (the syste
 
 Persistent mounts survive reboots; set them up once and forget them.
 
-# Step 1: Install GNOME Disk Utility {#step-1-install-gnome-disk-utility}
+## Step 1: Install GNOME Disk Utility {#step-1-install-gnome-disk-utility}
 
 Install the disk management tool from PikaOS repositories:
 
@@ -29,7 +29,7 @@ pikman install gnome-disk-utility
 - **Software Center:** Search for "Disks" in Cosmic Store/Discover
 - **Application Menu:** Type disks to launch the GUI utility
 
-# Step 2: Launch Disk Utility {#step-2-launch-disk-utility}
+## Step 2: Launch Disk Utility {#step-2-launch-disk-utility}
 
 Open the application from your menu or by running:
 
@@ -39,11 +39,11 @@ disks
 
 The application will display as **"Disks - Disk Image Writer"** or simply **"Disks"**.
 
-# Configure Mount Options {#configure-mount-options}
+## Configure Mount Options {#configure-mount-options}
 
 > 💡 **Note:** Your actual device names, serial numbers, and UUIDs will differ from the examples below. Always verify you're configuring the correct drive.
 
-# 1. Select Target Drive {#1-select-target-drive}
+### 1. Select Target Drive {#1-select-target-drive}
 
 1. In the left sidebar, **click on your target disk/partition**
 2. The main panel shows information about the selected volume
@@ -51,7 +51,7 @@ The application will display as **"Disks - Disk Image Writer"** or simply **"Dis
 
 ![GNOME Disks with the target drive selected](/gnomedisks1.webp)
 
-# 2. Access Mount Options {#2-access-mount-options}
+### 2. Access Mount Options {#2-access-mount-options}
 
 1. Look for the **second box from the left** under the partition diagram
 2. This section is labeled **"Additional Partition Options"** or similar
@@ -59,23 +59,23 @@ The application will display as **"Disks - Disk Image Writer"** or simply **"Dis
 
 ![Opening the Additional Partition Options menu](/gnomedisks2.webp)
 
-# 3. Configure Persistent Mounting {#3-configure-persistent-mounting}
+### 3. Configure Persistent Mounting {#3-configure-persistent-mounting}
 
 Configure mounting so the disk appears at a stable path every boot.
 
-## Deselect User Session Defaults {#deselect-user-session-defaults}
+#### Deselect User Session Defaults {#deselect-user-session-defaults}
 
 - **Uncheck** the option labeled `User Session Defaults`
 - This allows you to customize mount behavior beyond user session settings
 
 ![Mount options with User Session Defaults deselected](/gnomedisks3.webp)
 
-## Enable System Startup Mount {#enable-system-startup-mount}
+#### Enable System Startup Mount {#enable-system-startup-mount}
 
 - **Check** the box for `Mount at system startup`
 - This ensures the disk mounts automatically when your system boots
 
-# 4. Set Display Name {#4-set-display-name}
+### 4. Set Display Name {#4-set-display-name}
 
 Enter a **user-friendly display name** for the drive:
 
@@ -85,7 +85,7 @@ Enter a **user-friendly display name** for the drive:
 
 > 💡 **Tip:** Use consistent naming conventions like "Games Drive", "Media Storage", or "Backup Volume" for clarity.
 
-# Complete Configuration {#complete-configuration}
+## Complete Configuration {#complete-configuration}
 
 After making all changes:
 
@@ -93,7 +93,7 @@ After making all changes:
 2. The drive should now be mounted immediately
 3. Verify it remains accessible after rebooting
 
-# Verification Steps {#verification-steps}
+## Verification Steps {#verification-steps}
 
 To confirm your configuration is correct:
 
@@ -112,7 +112,7 @@ findmnt your-drive-label-or-mount-point
 
 A few caveats apply, especially with Steam libraries.
 
-# Steam Integration {#steam-integration}
+## Steam Integration {#steam-integration}
 
 **If Steam was open during configuration changes:**
 
@@ -122,7 +122,7 @@ A few caveats apply, especially with Steam libraries.
 
 > 💡 **Tip:** Always close Steam before modifying disk configurations to avoid stale device lists.
 
-# File System Compatibility {#file-system-compatibility}
+## File System Compatibility {#file-system-compatibility}
 
 - Ensure your partition uses a **Linux-compatible filesystem** (EXT4, XFS, Btrfs) for best compatibility
 - NTFS/FAT32 partitions may have different mount requirements
@@ -132,7 +132,7 @@ A few caveats apply, especially with Steam libraries.
 
 If a disk still misbehaves, these checks usually find the cause.
 
-# Disk Still Not Mounting After Reboot? {#disk-still-not-mounting-after-reboot}
+## Disk Still Not Mounting After Reboot? {#disk-still-not-mounting-after-reboot}
 
 1. **Verify fstab entry exists:**
 
@@ -153,7 +153,7 @@ If a disk still misbehaves, these checks usually find the cause.
    journalctl -xe | grep -i mount
    ```
 
-# GUI Options Grayed Out? {#gui-options-grayed-out}
+## GUI Options Grayed Out? {#gui-options-grayed-out}
 
 - Ensure you're running Disk Utility with appropriate permissions
 - Some drives may require unmounting before configuration changes

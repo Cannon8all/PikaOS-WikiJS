@@ -20,7 +20,7 @@ Install all essential gaming tools:
 **Proton** is the compatibility layer that lets Windows games run on Linux.
 ```
 
-### Heading Hierarchy {#heading-hierarchy}
+## Heading Hierarchy {#heading-hierarchy}
 
 Headings follow a strict hierarchy so pages scan at a glance:
 
@@ -31,7 +31,7 @@ Headings follow a strict hierarchy so pages scan at a glance:
 
 Never skip a level: do not jump from H1 to H3 or H2 to H4. If a section needs an intermediate level, add the missing heading or restructure the content.
 
-### Spacing Rules {#spacing-rules}
+## Spacing Rules {#spacing-rules}
 
 - Leave exactly one blank line before and after headings, code blocks, tables, lists, and callout boxes.
 - Do not place horizontal rules (`---`) directly above an H1 or H2 — the heading itself provides the separation.

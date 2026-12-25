@@ -39,7 +39,7 @@ This is global configuration. All options other than profile_mode override indiv
 
 There is also a list of proton/wine system processes in `/usr/share/falcond/system.conf`. This list can be updated if, for example, a crash handler intercepts your profile and needs to be ignored.
 
-# Configuration Options {#configuration-options}
+## Configuration Options {#configuration-options}
 
 | Option                    | Description                                                  | Default   |
 |:------------------------- | ------------------------------------------------------------ |:---------:|
@@ -49,7 +49,7 @@ There is also a list of proton/wine system processes in `/usr/share/falcond/syst
 | vcache_mode             | VCache management mode (none, cache, freq)                   | `none`    |
 | profile_mode            | Device type (none=desktop, handheld, htpc)                   | `none`    |
 
-# Profile Modes {#profile-modes}
+## Profile Modes {#profile-modes}
 
 falcond supports different profile modes for different device types:
 
@@ -69,7 +69,7 @@ Game profiles are stored in `/usr/share/falcond/profiles/` and define specific o
 
 [Falcond Profiles Repository](https://github.com/PikaOS-Linux/falcond-profiles)
 
-# Example Profile {#example-profile}
+## Example Profile {#example-profile}
 
 ```ini
 name = "game.exe"
@@ -81,7 +81,7 @@ start_script = "/home/ferreo/start.sh"
 stop_script = "notify-send 'game stopped'"
 ```
 
-# Available Options {#available-options}
+## Available Options {#available-options}
 
 | Option             | Description                                                                                                                         |
 |:------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
@@ -94,7 +94,7 @@ stop_script = "notify-send 'game stopped'"
 | `stop_script`      | Script to run when the game stops                                                                                                   |
 | idle_inhibit     | Prevent screensaver/idle while game is running (default: `false`)                                                                   |
 
-# User Profiles {#user-profiles}
+## User Profiles {#user-profiles}
 
 falcond supports user-specific profiles that override system profiles. User profiles are stored in `/usr/share/falcond/profiles/user/` and take precedence over system profiles with the same name. This allows you to customize game settings without modifying system files.
 

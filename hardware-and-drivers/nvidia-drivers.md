@@ -17,7 +17,7 @@ This is ideal for users who need older versions for compatibility with specific 
 
 Read these warnings before installing or changing drivers.
 
-# Driver Version Compatibility {#driver-version-compatibility}
+## Driver Version Compatibility {#driver-version-compatibility}
 
 When selecting different NVIDIA driver versions, be aware of these considerations:
 

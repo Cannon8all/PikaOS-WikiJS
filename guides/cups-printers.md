@@ -18,7 +18,7 @@ The **`CUPS Printer Stack`** is intentionally excluded from default PikaOS insta
 
 Install the CUPS components first; then add the printer by either method.
 
-# Option A: Graphical Interface (Recommended) {#option-a-graphical-interface-recommended}
+## Option A: Graphical Interface (Recommended) {#option-a-graphical-interface-recommended}
 
 Use your system settings application to add printers through the graphical interface:
 
@@ -30,7 +30,7 @@ Use your system settings application to add printers through the graphical inter
 
 > 💡 **Tip:** Most modern printers will be automatically detected and configured with appropriate drivers.
 
-# Option B: Command Line Installation {#option-b-command-line-installation}
+## Option B: Command Line Installation {#option-b-command-line-installation}
 
 For advanced users or server environments, install all required components via terminal:
 
@@ -67,7 +67,7 @@ Expected output should show `active (running)`.
 
 If the printer is still missing, these checks usually locate the problem.
 
-# Printer Still Not Detected? {#printer-still-not-detected}
+## Printer Still Not Detected? {#printer-still-not-detected}
 
 1. **Check USB/Network Connection:**
 
@@ -88,7 +88,7 @@ If the printer is still missing, these checks usually locate the problem.
    lpstat -p
    ```
 
-# Print Jobs Stuck in Queue? {#print-jobs-stuck-in-queue}
+## Print Jobs Stuck in Queue? {#print-jobs-stuck-in-queue}
 
 Clear the print queue:
 

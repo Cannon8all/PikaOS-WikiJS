@@ -18,13 +18,13 @@ Before proceeding, ensure your system meets these requirements:
 
 Set up snapshots once; the steps below install and configure them.
 
-# Step 1: Update System {#step-1-update-system}
+## Step 1: Update System {#step-1-update-system}
 
 ```bash
 pikman update
 ```
 
-# Step 2: Install Required Packages {#step-2-install-required-packages}
+## Step 2: Install Required Packages {#step-2-install-required-packages}
 
 Install Snapper and related tools from the PikaOS repository:
 
@@ -32,7 +32,7 @@ Install Snapper and related tools from the PikaOS repository:
 pikman install snapper snapper-gui
 ```
 
-# Step 3: Configure Btrfs Snapshots {#step-3-configure-btrfs-snapshots}
+## Step 3: Configure Btrfs Snapshots {#step-3-configure-btrfs-snapshots}
 
 Create the default snapshot configuration for your root filesystem:
 
@@ -40,7 +40,7 @@ Create the default snapshot configuration for your root filesystem:
 sudo snapper create-config /
 ```
 
-# Step 4: Set Up rEFInd Integration {#step-4-set-up-refind-integration}
+## Step 4: Set Up rEFInd Integration {#step-4-set-up-refind-integration}
 
 Enable automatic boot entry creation for snapshots:
 
@@ -73,7 +73,7 @@ After completing the setup, **reboot your system**. You should see:
 
 If snapshots do not show up, check these common causes.
 
-# Snapshots Not Appearing? {#snapshots-not-appearing}
+## Snapshots Not Appearing? {#snapshots-not-appearing}
 
 Check if Snapper is properly configured:
 
@@ -87,7 +87,7 @@ If no snapshots appear, verify your boot partition label:
 lsblk -f | grep PikaOS
 ```
 
-# Secure Boot Conflicts {#secure-boot-conflicts}
+## Secure Boot Conflicts {#secure-boot-conflicts}
 
 Snapper with UKIs may cause issues when `Secure Boot` is enabled. Consider:
 
@@ -99,7 +99,7 @@ Snapper with UKIs may cause issues when `Secure Boot` is enabled. Consider:
 
 Beyond the defaults, snapshots can be tailored per dataset.
 
-# Custom Snapshot Configurations {#custom-snapshot-configurations}
+## Custom Snapshot Configurations {#custom-snapshot-configurations}
 
 For advanced users, customize snapshot creation rules:
 
@@ -109,7 +109,7 @@ sudo snapper create-config / --type SINGLE --after-options 'retention=5'
 
 This creates snapshots with a retention policy of 5 versions.
 
-# Manual Snapshot Creation {#manual-snapshot-creation}
+## Manual Snapshot Creation {#manual-snapshot-creation}
 
 Create manual snapshots for specific points (e.g., before major updates):
 

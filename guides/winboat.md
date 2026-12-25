@@ -20,13 +20,13 @@ During system startup, press the designated key to enter your motherboard's BIOS
 
 **Common keys:** Delete, F10, F1, F2 (consult your manual if unsure)
 
-# Common BIOS Setting Names for Intel {#common-bios-setting-names-for-intel}
+## Common BIOS Setting Names for Intel {#common-bios-setting-names-for-intel}
 
 - `Intel Virtualization Technology`
 - `Intel VT-x` / Intel VT
 - `Intel (VMX) Virtualization Technology`
 
-# Common BIOS Setting Names for AMD {#common-bios-setting-names-for-amd}
+## Common BIOS Setting Names for AMD {#common-bios-setting-names-for-amd}
 
 - SVM Mode (`Secure Virtual Machine`)
 - AMD Virtualization
@@ -61,7 +61,7 @@ pikman i podman podman-compose aardvark-dns
 
 FreeRDP provides the remote desktop functionality needed by Winboat. Choose one of two installation methods:
 
-# Option A: Stable Version (Recommended) via Flatpak {#option-a-stable-version-recommended-via-flatpak}
+## Option A: Stable Version (Recommended) via Flatpak {#option-a-stable-version-recommended-via-flatpak}
 
 ```bash
 flatpak install com.freerdp.FreeRDP
@@ -73,7 +73,7 @@ flatpak install com.freerdp.FreeRDP
 - Automatic updates through your package manager
 - Best compatibility for most users
 
-# Option B: Experimental Version via Repository {#option-b-experimental-version-via-repository}
+## Option B: Experimental Version via Repository {#option-b-experimental-version-via-repository}
 
 For the latest features and nightly builds, follow instructions at: [FreeRDP Pre-Builds Wiki](https://github.com/FreeRDP/FreeRDP/wiki/PreBuilds)
 
@@ -83,13 +83,13 @@ For the latest features and nightly builds, follow instructions at: [FreeRDP Pre
 
 Download and install the Winboat package, then follow the first-run steps.
 
-# Step 1: Download Winboat {#step-1-download-winboat}
+## Step 1: Download Winboat {#step-1-download-winboat}
 
 Download the latest `.deb` package from the official website:
 
 **Winboat Official Site:** <https://winboat.app/>
 
-# Step 2: Install the Package {#step-2-install-the-package}
+## Step 2: Install the Package {#step-2-install-the-package}
 
 Navigate to your Downloads folder or run this command (adjust filename to match your download):
 
@@ -103,11 +103,11 @@ pikman i ~/Downloads/winboat-0.9.2-amd64.deb
 
 The first launch configures containers and defaults.
 
-# Launch Winboat {#launch-winboat}
+## Launch Winboat {#launch-winboat}
 
 Open the newly installed **Winboat** application from your application menu or launcher.
 
-# Initial Setup Steps {#initial-setup-steps}
+## Initial Setup Steps {#initial-setup-steps}
 
 1. **Toggle Docker to Podman:**
    - Open Winboat's settings
@@ -123,17 +123,17 @@ Open the newly installed **Winboat** application from your application menu or l
 
 > 💡 **Important Note:** Winboat runs a containerized Windows environment in the background. By default, Podman and Winboat are configured to start automatically when your system boots.
 
-# Performance Impact {#performance-impact}
+## Performance Impact {#performance-impact}
 
 - **Boot times** may increase slightly
 - **CPU and RAM** resources consumed by background container
 - **Lower-end systems** (4GB RAM, 2 cores) may experience noticeable slowdowns
 
-# Optimize Performance {#optimize-performance}
+## Optimize Performance {#optimize-performance}
 
 These tweaks keep Winboat fast on your hardware.
 
-# Disable Automatic Container Startup {#disable-automatic-container-startup}
+### Disable Automatic Container Startup {#disable-automatic-container-startup}
 
 If you experience performance degradation on lower-end systems, configure Winboat to run only on demand:
 
@@ -150,7 +150,7 @@ If you experience performance degradation on lower-end systems, configure Winboa
 - Lower idle resource usage
 - Manual control over when Windows environment starts
 
-# When to Use On-Demand Mode {#when-to-use-on-demand-mode}
+## When to Use On-Demand Mode {#when-to-use-on-demand-mode}
 
 Recommended for:
 
@@ -164,7 +164,7 @@ Avoid on-demand mode if you frequently switch between Linux and Windows apps.
 
 If containers fail to start, these checks usually find the cause.
 
-# Container Won't Start? {#container-wont-start}
+## Container Won't Start? {#container-wont-start}
 
 Check Podman service status:
 
@@ -173,7 +173,7 @@ systemctl --user status podman.socket
 podman info
 ```
 
-# Connection Issues with FreeRDP? {#connection-issues-with-freerdp}
+## Connection Issues with FreeRDP? {#connection-issues-with-freerdp}
 
 Verify port `3389` is not blocked by firewall:
 

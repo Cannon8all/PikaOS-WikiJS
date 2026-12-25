@@ -31,7 +31,7 @@ Look for filesystem types:
 
 Recover or repair a non-encrypted installation from a live session.
 
-# Step 1: Identify Your Partitions {#step-1-identify-your-partitions}
+## Step 1: Identify Your Partitions {#step-1-identify-your-partitions}
 
 **Open a terminal in the live ISO environment and run:**
 
@@ -49,11 +49,11 @@ sudo lsblk -f
 
 > ⚠️ **Warning:** Double-check partition sizes and labels before proceeding. Mounting the wrong partition can cause data loss.
 
-# Step 2: Mount Your Installed System {#step-2-mount-your-installed-system}
+## Step 2: Mount Your Installed System {#step-2-mount-your-installed-system}
 
 **Replace example partition names (nvme0n1pX) with your actual partitions found in Step 1.**
 
-## Option A: For Btrfs Filesystems (Default on PikaOS) {#option-a-for-btrfs-filesystems-default-on-pikaos}
+### Option A: For Btrfs Filesystems (Default on PikaOS) {#option-a-for-btrfs-filesystems-default-on-pikaos}
 
 ```bash
 sudo mkdir -p /mnt
@@ -62,7 +62,7 @@ sudo mount -o subvol=@ /dev/nvme0n1p3 /mnt
 
 **Note:** The `-o subvol=@` flag is required for Btrfs root subvolumes.
 
-## Option B: For Non-Btrfs Filesystems (EXT4, XFS) {#option-b-for-non-btrfs-filesystems-ext4-xfs}
+### Option B: For Non-Btrfs Filesystems (EXT4, XFS) {#option-b-for-non-btrfs-filesystems-ext4-xfs}
 
 If you did not use Btrfs during installation, omit the subvolume parameter:
 
@@ -71,7 +71,7 @@ sudo mkdir -p /mnt
 sudo mount /dev/nvme0n1p3 /mnt
 ```
 
-# Step 3: Mount Virtual Filesystems {#step-3-mount-virtual-filesystems}
+## Step 3: Mount Virtual Filesystems {#step-3-mount-virtual-filesystems}
 
 **Bind essential host system directories to your mounted installation:**
 
@@ -92,7 +92,7 @@ sudo mount --make-rslave /mnt/dev
 sudo mount --make-rslave /mnt/run
 ```
 
-# Step 4: Configure Network Access {#step-4-configure-network-access}
+## Step 4: Configure Network Access {#step-4-configure-network-access}
 
 **Copy DNS resolution settings so the chroot has network access:**
 
@@ -104,7 +104,7 @@ sudo cp -L /etc/resolv.conf /mnt/etc/resolv.conf
 
 > 💡 **Tip:** If the above command produces no output or an empty file, try the fallback below instead.
 
-# Step 5: Enter Chroot Environment {#step-5-enter-chroot-environment}
+## Step 5: Enter Chroot Environment {#step-5-enter-chroot-environment}
 
 **Execute the chroot command to enter your installed system as root user:**
 
@@ -114,7 +114,7 @@ sudo chroot /mnt
 
 You are now operating within your installed PikaOS environment with full root privileges.
 
-## Common Recovery Tasks Inside Chroot {#common-recovery-tasks-inside-chroot}
+### Common Recovery Tasks Inside Chroot {#common-recovery-tasks-inside-chroot}
 
 - **Fix broken updates:** `apt --fix-broken install`
 - **Reinstall bootloader:** See Secure Boot guide for rEFInd reinstallation
@@ -123,7 +123,7 @@ You are now operating within your installed PikaOS environment with full root pr
 
 > 💡 **Tip:** Keep a reference sheet handy with common recovery commands before entering chroot.
 
-# Step 6: Safe Exit and Cleanup {#step-6-safe-exit-and-cleanup}
+## Step 6: Safe Exit and Cleanup {#step-6-safe-exit-and-cleanup}
 
 **Once repairs are complete, exit the chroot environment carefully:**
 
@@ -139,12 +139,12 @@ sudo reboot
 
 **If your root partition shows crypto_LUKS filesystem type, follow these additional steps BEFORE Step 2 above.**
 
-# Pre-Requisites for Encrypted Systems {#pre-requisites-for-encrypted-systems}
+## Pre-Requisites for Encrypted Systems {#pre-requisites-for-encrypted-systems}
 
 1. **LUKS password** for your root partition
 2. **Partitions identified** from Step 1 (standard guide)
 
-# Additional Steps Before Standard Recovery {#additional-steps-before-standard-recovery}
+## Additional Steps Before Standard Recovery {#additional-steps-before-standard-recovery}
 
 ```bash
 sudo cryptsetup luksOpen /dev/nvme0n1p3 pikaos-root

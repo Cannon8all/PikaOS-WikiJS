@@ -18,7 +18,7 @@ The guided installer provides an intuitive interface for automatic partitioning,
 
 Automatic partitioning lets the installer lay out the disk for you; review what it chooses.
 
-# Initial Installation Screen {#initial-installation-screen}
+## Initial Installation Screen {#initial-installation-screen}
 
 During installation, you'll see two primary options:
 
@@ -35,7 +35,7 @@ During installation, you'll see two primary options:
 
 Pick the target disk carefully — this step decides what gets overwritten.
 
-# Step-by-Step Disk Selection {#step-by-step-disk-selection}
+## Step-by-Step Disk Selection {#step-by-step-disk-selection}
 
 1. **Locate yellow box** labeled **(No Disk Selected for Installation)**
 2. Click to open disk selection window
@@ -51,7 +51,7 @@ Pick the target disk carefully — this step decides what gets overwritten.
 
 ![Disk selection erases all data on the chosen drive — back up first](/partitioning-images/partitioning3.png)
 
-# Understanding Disk Options {#understanding-disk-options}
+## Understanding Disk Options {#understanding-disk-options}
 
 | Column | Information Provided | What to Look For |
 | :--- | :---: | :--- |
@@ -66,7 +66,7 @@ Pick the target disk carefully — this step decides what gets overwritten.
 
 Click **"Advanced Options"** button to access detailed configuration settings before installation begins.
 
-# Filesystem Selection {#filesystem-selection}
+## Filesystem Selection {#filesystem-selection}
 
 PikaOS offers three filesystem options for your root partition:
 
@@ -76,7 +76,7 @@ PikaOS offers three filesystem options for your root partition:
 | **EXT4** | ❌ | Traditional, stable, widely supported | Maximum compatibility, simplicity |
 | **BTRFS** | ❌ | Copy-on-write, built-in snapshots, compression | Users who want automatic backup and recovery features |
 
-# XFS (Recommended Default) {#xfs-recommended-default}
+### XFS (Recommended Default) {#xfs-recommended-default}
 
 **Advantages:**
 
@@ -89,7 +89,7 @@ PikaOS offers three filesystem options for your root partition:
 
 > 💡 **Tip:** XFS is the default because PikaOS is a performance-focused distro, and XFS delivers reliable high-throughput for desktop and workstation use cases.
 
-# EXT4 (Traditional Choice) {#ext4-traditional-choice}
+### EXT4 (Traditional Choice) {#ext4-traditional-choice}
 
 **Advantages:**
 
@@ -100,7 +100,7 @@ PikaOS offers three filesystem options for your root partition:
 
 **Best for:** Users who prioritize stability over features or have specific compatibility requirements.
 
-# BTRFS (Snapshot Option) {#btrfs-snapshot-option}
+### BTRFS (Snapshot Option) {#btrfs-snapshot-option}
 
 **Advantages:**
 
@@ -111,7 +111,7 @@ PikaOS offers three filesystem options for your root partition:
 
 **Best for:** Users who want automatic backup and recovery features.
 
-# Directory Separation Options {#directory-separation-options}
+## Directory Separation Options {#directory-separation-options}
 
 Choose how your home directory is structured relative to the system:
 
@@ -121,7 +121,7 @@ Choose how your home directory is structured relative to the system:
 | **Yes, via Subvolume** | BTRFS subvolume for `/home`, system shares disk | Users choosing BTRFS |
 | **Yes, via Partition** | Separate physical partition for `/home` | Users wanting complete separation |
 
-# No Separation (Single Partition) {#no-separation-single-partition}
+### No Separation (Single Partition) {#no-separation-single-partition}
 
 **Configuration:**
 
@@ -133,7 +133,7 @@ Choose how your home directory is structured relative to the system:
 
 > 💡 **Tip:** If you choose this option and need to reinstall later, remember to back up `/home` manually before formatting the root partition.
 
-# Yes, via Subvolume {#yes-via-subvolume}
+### Yes, via Subvolume {#yes-via-subvolume}
 
 **Configuration:**
 
@@ -146,7 +146,7 @@ Choose how your home directory is structured relative to the system:
 
 > 💡 **Recommendation:** Select **"Yes, via a Subvolume"** if using BTRFS — it provides easy backup and snapshot capabilities while maintaining separation between system and user data.
 
-# Yes, via Partition (Complete Separation) {#yes-via-partition-complete-separation}
+### Yes, via Partition (Complete Separation) {#yes-via-partition-complete-separation}
 
 **Configuration:**
 
@@ -159,7 +159,7 @@ Choose how your home directory is structured relative to the system:
 
 > ⚠️ **Note:** Partition-based separation is not available with EXT4 filesystem — only works with BTRFS or during manual partitioning.
 
-# Swap Configuration Options {#swap-configuration-options}
+## Swap Configuration Options {#swap-configuration-options}
 
 Choose how virtual memory (swap) is configured:
 
@@ -170,7 +170,7 @@ Choose how virtual memory (swap) is configured:
 | **Equal to RAM** | ❌ | Swap file = 100% of installed RAM | Low-RAM systems (<4GB) |
 | **Custom Size** | ❌ | Manual swap size in GB increments | Advanced users, specific needs |
 
-# None/Zram (Recommended Default) {#nonezram-recommended-default}
+### None/Zram (Recommended Default) {#nonezram-recommended-default}
 
 **How it works:**
 
@@ -187,7 +187,7 @@ Choose how virtual memory (swap) is configured:
 
 > 💡 **Recommendation:** For most users, Zram is sufficient and reduces wear on SSDs while providing fast virtual memory when needed.
 
-# Equal System RAM {#equal-system-ram}
+### Equal System RAM {#equal-system-ram}
 
 **When to use traditional swap:**
 
@@ -198,7 +198,7 @@ Choose how virtual memory (swap) is configured:
 
 > 💡 **Tip:** If you have 4GB or less of physical RAM, select "Equal to System Ram" to ensure adequate virtual memory.
 
-# Custom Swap Size {#custom-swap-size}
+### Custom Swap Size {#custom-swap-size}
 
 **Manual configuration for advanced users:**
 
@@ -210,11 +210,11 @@ Choose how virtual memory (swap) is configured:
 
 > ⚠️ **Warning:** Setting swap too large wastes disk space. For most desktop users, Zram provides better performance and flexibility.
 
-# Bootloader (rEFInd) Configuration {#bootloader-refind-configuration}
+## Bootloader (rEFInd) Configuration {#bootloader-refind-configuration}
 
 PikaOS uses rEFInd as the default bootloader, providing a modern boot menu interface. Configure your preferred behavior:
 
-# rEFInd Display Options {#refind-display-options}
+### rEFInd Display Options {#refind-display-options}
 
 | Option | Description | Behavior |
 | :--- | :---: | :--- |
@@ -222,7 +222,7 @@ PikaOS uses rEFInd as the default bootloader, providing a modern boot menu inter
 | **Show Selection** (Default) | Full rEFInd interface at every boot | Manual selection required each time |
 | **Show with Timeout** | Menu appears with countdown timer | Auto-boots after timeout expires |
 
-# Choosing Your Boot Strategy {#choosing-your-boot-strategy}
+### Choosing Your Boot Strategy {#choosing-your-boot-strategy}
 
 **Skip Selection and Boot Automatically:**
 
@@ -244,11 +244,11 @@ PikaOS uses rEFInd as the default bootloader, providing a modern boot menu inter
 
 > 💡 **Tip:** If you're dual-booting, select **"Show Selection"** to always have the option to choose your OS at startup. For single-boot PikaOS systems, automatic boot is faster and simpler.
 
-# Special Notes for MSI Motherboard Users {#special-notes-for-msi-motherboard-users}
+### Special Notes for MSI Motherboard Users {#special-notes-for-msi-motherboard-users}
 
 **MSI systems require additional configuration** for proper UEFI compatibility:
 
-# MSI-Specific Boot Setting {#msi-specific-boot-setting}
+#### MSI-Specific Boot Setting {#msi-specific-boot-setting}
 
 1. During installation, click **"Advanced Options"**
 2. Navigate to **Boot** tab within advanced settings
@@ -259,11 +259,11 @@ PikaOS uses rEFInd as the default bootloader, providing a modern boot menu inter
 
 > 💡 **Why this matters:** This setting ensures compatibility with MSI's UEFI implementation and prevents boot issues after installation. Without it, you may encounter "No bootable device" errors despite correct BIOS configuration.
 
-# Confirming Changes Before Installation {#confirming-changes-before-installation}
+## Confirming Changes Before Installation {#confirming-changes-before-installation}
 
 Review the summary before committing; every choice made above is listed here.
 
-# Review Summary Screen {#review-summary-screen}
+### Review Summary Screen {#review-summary-screen}
 
 After configuring all options, the installer presents a summary of planned changes:
 
@@ -294,7 +294,7 @@ Once you've confirmed all details:
 
 **Once the installation finishes, the system reboot automatically and land in the setup stage.** Complete the following steps to prepare your system for daily use.
 
-# Setup Steps {#setup-steps}
+## Setup Steps {#setup-steps}
 
 - [ ] **Connect to the internet** — configure Wi-Fi or confirm the wired connection from the network menu. An internet connection is required for the remaining steps.
 - [ ] **Create your user account** — set your username and password when prompted. This is the account you will use for daily login and administrative tasks.
@@ -313,7 +313,7 @@ Once you've confirmed all details:
 
 These defaults suit most machines; adjust only if your hardware needs it.
 
-# For Most Users (Default Configuration) {#for-most-users-default-configuration}
+## For Most Users (Default Configuration) {#for-most-users-default-configuration}
 
 - **Filesystem:** XFS (default)
 - **Home Separation:** Yes, via Subvolume

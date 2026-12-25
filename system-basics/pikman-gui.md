@@ -18,7 +18,7 @@ The main page displays:
 
 Pikman keeps your base system current with plain APT updates.
 
-# Overview {#overview}
+## Overview {#overview}
 
 This section shows a list of packages with upgrades available. Each row provides:
 
@@ -32,7 +32,7 @@ At the end of each row is a checkbox that marks the package for upgrade. Package
 
 ![The native updates list](/pikman-native-update-page.png)
 
-# Description Tab {#description-tab}
+## Description Tab {#description-tab}
 
 Click on any row to expand it and reveal:
 
@@ -41,7 +41,7 @@ Click on any row to expand it and reveal:
 
 ![The expanded package description](/pikman-native-update-page-description.png)
 
-# Additional Info Tab {#additional-info-tab}
+## Additional Info Tab {#additional-info-tab}
 
 View additional metadata:
 
@@ -53,13 +53,13 @@ View additional metadata:
 
 ![The additional info tab](/pikman-native-update-page-commit.png)
 
-# Download URIs Tab {#download-uris-tab}
+## Download URIs Tab {#download-uris-tab}
 
 Shows the exact repository sources where packages are hosted.
 
 ![The download URIs tab](/pikman-native-update-page-info.png)
 
-# Transaction Window {#transaction-window}
+## Transaction Window {#transaction-window}
 
 The **Commit** page displays:
 
@@ -73,7 +73,7 @@ The **Commit** page displays:
 
 Flatpak apps update separately from the base system.
 
-# Overview {#overview-1}
+## Overview {#overview-1}
 
 Similar to the native APT section, but includes additional fields:
 
@@ -90,7 +90,7 @@ Similar to the native APT section, but includes additional fields:
 
 Manage the software sources Pikman and the system use here.
 
-# APT Settings {#apt-settings}
+## APT Settings {#apt-settings}
 
 The **APT Settings** page lets you set a mirror URL for the PikaOS repositories, manage 3rd-party APT sources (add, edit, delete), and toggle automatic update checking:
 
@@ -100,11 +100,11 @@ The **Edit Selected Repository** page lets you change the same values as the Add
 
 ![The edit repository page](/pikman-apt-settings-edit.png)
 
-# Flatpak Remotes {#flatpak-remotes}
+## Flatpak Remotes {#flatpak-remotes}
 
 ![The Flatpak settings page listing installed remotes](/pikman-flatpak-settings.png)
 
-# Add Remote by URL {#add-remote-by-url}
+### Add Remote by URL {#add-remote-by-url}
 
 Add a new Flatpak remote repository:
 
@@ -114,7 +114,7 @@ Add a new Flatpak remote repository:
 
 ![Adding a remote by URL](/pikman-flatpak-settings-add-url0.png)
 
-# Add Remote by File {#add-remote-by-file}
+### Add Remote by File {#add-remote-by-file}
 
 Provide a path to an existing Flatpak configuration file:
 
@@ -123,7 +123,7 @@ Provide a path to an existing Flatpak configuration file:
 
 ![Adding a remote by flatpakref file](/pikman-flatpak-settings-add-flatref.png)
 
-# Installation Target Options {#installation-target-options}
+### Installation Target Options {#installation-target-options}
 
 Same as "Add remote by URL":
 
@@ -143,7 +143,7 @@ Same as "Add remote by URL":
 
 If updates misbehave, these fixes cover the common cases.
 
-# No updates available {#no-updates-available}
+## No updates available {#no-updates-available}
 
 **Possible causes:**
 
@@ -153,7 +153,7 @@ If updates misbehave, these fixes cover the common cases.
 
 **Solution:** Click the refresh/sync button in the top toolbar.
 
-# Update commit fails {#update-commit-fails}
+## Update commit fails {#update-commit-fails}
 
 **Common errors and fixes:**
 

@@ -18,7 +18,7 @@
 
 The welcome app collects the essential first-run setup in one place.
 
-# Setup Steps {#setup-steps}
+## Setup Steps {#setup-steps}
 
 Quickly install, configure, and maintain essential components:
 
@@ -38,14 +38,14 @@ Quickly install, configure, and maintain essential components:
 
 Hand-picked tools and packages for gamers and creative professionals:
 
-# Gaming Essentials {#gaming-essentials}
+## Gaming Essentials {#gaming-essentials}
 
 | Package | Purpose |
 | :--- | :--- |
 | **PikaOS Game Utilities** | One-click install for Steam, Lutris, MangoHud, VKBasalt, Wine, Winetricks, and more |
 | **Game Utilities Extras** | Additional launchers: Heroic Games Launcher and Bottles |
 
-# Hardware Support {#hardware-support}
+## Hardware Support {#hardware-support}
 
 | Package | Purpose |
 | :--- | :--- |

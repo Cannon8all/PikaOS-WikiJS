@@ -117,12 +117,12 @@ You don't have to do anything when updates come in. New kernels and modules get 
 
 If a game refuses to launch, check the fixes below.
 
-# A Game Says My System Isn't Allowed {#a-game-says-my-system-isnt-allowed}
+## A Game Says My System Isn't Allowed {#a-game-says-my-system-isnt-allowed}
 
 - Make sure you booted **Boot with anti-cheat lockdown**. `pika-secureboot status` should say `lockdown_active=yes`.
 - Make sure Secure Boot and the TPM are on in your firmware.
 - Don't enroll your own keys (like the DKMS key) as MOKs.
 
-# A Module Won't Load in Anti-Cheat Mode {#a-module-wont-load-in-anti-cheat-mode}
+## A Module Won't Load in Anti-Cheat Mode {#a-module-wont-load-in-anti-cheat-mode}
 
 It isn't signed by PikaOS, so lockdown refuses it. Boot the standard options when you need it, or use the prebuilt PikaOS version if there is one.

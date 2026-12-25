@@ -48,7 +48,7 @@ If you want to use it in Heroic launcher, check the configuration below.
 
 The configuration file is stored at ` ~/.config/falcon/config.json`
 
-# Configuration options {#configuration-options}
+## Configuration options {#configuration-options}
 
 ```jsonc
 {
@@ -62,7 +62,7 @@ The configuration file is stored at ` ~/.config/falcon/config.json`
 }
 ```
 
-# Core Selection Strategies {#core-selection-strategies}
+## Core Selection Strategies {#core-selection-strategies}
 
 **HighestFreq:** Selects cores with the highest frequency capability (default)
 
@@ -74,7 +74,7 @@ On AMD systems, Falcon automatically detects what cores the system prefers, this
 
 For non-AMD systems or when force_lscpu is true, it falls back to lscpu for core frequency detection and uses that to rank the cores instead.
 
-# Thread Count Defaults {#thread-count-defaults}
+## Thread Count Defaults {#thread-count-defaults}
 
 When override_thread_count is false, Falcon uses these defaults for AMD CPUs:
 

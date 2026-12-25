@@ -35,28 +35,28 @@ Once set, boot into your PikaOS live medium.
 
 In the Disk Partitioner, right-click your **free space** (the space you freed up from Windows) and select **New** to create each of the following partitions, in order:
 
-# EFI System Partition {#efi-system-partition}
+## EFI System Partition {#efi-system-partition}
 
 - Size: `512 MiB`
 - Filesystem: `EFI System Partition`
 
 ![Creating the EFI System Partition in the partitioner](/create_efi__edit_.png)
 
-# Boot partition {#boot-partition}
+## Boot partition {#boot-partition}
 
 - Size: `1024 MiB` (1 GB)
 - Filesystem: ext4
 
 ![Creating the Boot partition](/create_boot__edit_.png)
 
-# Root partition {#root-partition}
+## Root partition {#root-partition}
 
 - Size: remaining free space (or leave some free space aside if you plan to add a separate Home partition)
 - Filesystem: ext4
 
 ![Creating the Root partition](/addxfs__edit_.png)
 
-# Home partition (optional) {#home-partition-optional}
+## Home partition (optional) {#home-partition-optional}
 
 - Size: e.g., `50 GB` or less (if you want a separate home partition)
 - Filesystem: ext4

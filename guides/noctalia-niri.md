@@ -26,7 +26,7 @@ pikman install noctalia
 
 **Open your `~/.config/niri/config.kdl`:**
 
-# Step 1: Remove Otter-Shell Components {#step-1-remove-otter-shell-components}
+## Step 1: Remove Otter-Shell Components {#step-1-remove-otter-shell-components}
 
 Remove or comment out (`//`) the following lines:
 
@@ -48,7 +48,7 @@ spawn-at-startup "otter-bar"
 > - If you disable `otter-polkit`, enable `Polkit-Agent` in Noctalia-Shell settings (**Settings → Security / Authentication / Polkit Agent**)
 > - If you disable `otter-idle`, enable idle in Noctalia-Shell settings (**Settings → Screenoff / Idle / Lock and Suspend**)
 
-# Step 2: Add Noctalia to Startup {#step-2-add-noctalia-to-startup}
+## Step 2: Add Noctalia to Startup {#step-2-add-noctalia-to-startup}
 
 Add the following line to your config:
 
@@ -60,7 +60,7 @@ spawn-at-startup "noctalia"
 
 Remove the Otter-Shell defaults first, then add your own bindings.
 
-# Remove Otter-Shell Keybinds {#remove-otter-shell-keybinds}
+## Remove Otter-Shell Keybinds {#remove-otter-shell-keybinds}
 
 Delete or comment out (`//`) these keybinds from your `config.kdl`:
 
@@ -69,11 +69,11 @@ Super+Alt+L { spawn "otter-lock"; }
 Mod+O { toggle-overview; }
 ```
 
-# Core Noctalia Keybinds {#core-noctalia-keybinds}
+## Core Noctalia Keybinds {#core-noctalia-keybinds}
 
 The launcher binding opens your app menu.
 
-# Launcher {#launcher}
+### Launcher {#launcher}
 
 **Replace the old keybind:**
 
@@ -89,7 +89,7 @@ New:
 Mod+D { spawn-sh "noctalia msg panel-toggle launcher"; }
 ```
 
-# Control Center {#control-center}
+### Control Center {#control-center}
 
 Add this keybind to access the control center:
 
@@ -97,7 +97,7 @@ Add this keybind to access the control center:
 Mod+S { spawn-sh "noctalia msg panel-toggle control-center"; }
 ```
 
-# Settings {#settings}
+### Settings {#settings}
 
 Add this keybind to open Noctalia settings:
 
@@ -105,7 +105,7 @@ Add this keybind to open Noctalia settings:
 Mod+Comma { spawn-sh "noctalia msg settings-toggle"; }
 ```
 
-# Window Switcher {#window-switcher}
+### Window Switcher {#window-switcher}
 
 Niri has a built-in window switcher. Choose which one you prefer:
 
@@ -121,11 +121,11 @@ Niri has a built-in window switcher. Choose which one you prefer:
 Alt+Tab { spawn-sh "noctalia msg window-switcher"; }
 ```
 
-# Audio Keybinds {#audio-keybinds}
+## Audio Keybinds {#audio-keybinds}
 
 Replace the default audio bindings with yours.
 
-# Replace Otter-Shell Audio Bindings {#replace-otter-shell-audio-bindings}
+### Replace Otter-Shell Audio Bindings {#replace-otter-shell-audio-bindings}
 
 Old:
 
@@ -143,11 +143,11 @@ XF86AudioLowerVolume { spawn-sh "noctalia msg volume-down"; }
 XF86AudioMute { spawn-sh "noctalia msg volume-mute"; }
 ```
 
-# Brightness Keybinds {#brightness-keybinds}
+## Brightness Keybinds {#brightness-keybinds}
 
 Replace the default brightness bindings with yours.
 
-# Replace Otter-Shell Brightness Bindings {#replace-otter-shell-brightness-bindings}
+### Replace Otter-Shell Brightness Bindings {#replace-otter-shell-brightness-bindings}
 
 Old:
 

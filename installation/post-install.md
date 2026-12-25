@@ -8,7 +8,7 @@
 
 The first boot sets the stage; a few immediate actions keep the system healthy.
 
-# Immediate Actions After Installation {#immediate-actions-after-installation}
+## Immediate Actions After Installation {#immediate-actions-after-installation}
 
 When installation completes and system prompts reboot:
 
@@ -23,7 +23,7 @@ When installation completes and system prompts reboot:
 
 Watch what happens while the desktop loads, then finish the welcome wizard.
 
-# First Boot Sequence {#first-boot-sequence}
+## First Boot Sequence {#first-boot-sequence}
 
 **Expected flow after pressing Enter:**
 
@@ -39,13 +39,13 @@ Watch what happens while the desktop loads, then finish the welcome wizard.
 
 > 💡 **Tip:** Take your time through the wizard — it guides you through essential configuration steps tailored to your system and preferences.
 
-# Welcome App Overview {#welcome-app-overview}
+## Welcome App Overview {#welcome-app-overview}
 
 The Welcome app (Pika Hub) is PikaOS's central configuration interface, designed to help new users get started quickly while providing advanced options for experienced users.
 
 ![The PikaOS Welcome (Pika Hub) app after the final reboot](/welcome.jpg)
 
-# What the Welcome App Helps Configure {#what-the-welcome-app-helps-configure}
+### What the Welcome App Helps Configure {#what-the-welcome-app-helps-configure}
 
 | Feature | Description | Priority |
 | :--- | :--- | :---: |
@@ -61,7 +61,7 @@ The Welcome app (Pika Hub) is PikaOS's central configuration interface, designed
 
 Knock these out in order of priority after your first boot.
 
-# Priority 1: System Updates (Critical) {#priority-1-system-updates-critical}
+## Priority 1: System Updates (Critical) {#priority-1-system-updates-critical}
 
 **Run system updates immediately after first boot:**
 
@@ -79,7 +79,7 @@ pikman upgrade
 
 > ⚠️ **Warning:** Always update immediately after installation to ensure system stability and security. Outdated packages may have known vulnerabilities.
 
-# Priority 2: Install Recommended Applications {#priority-2-install-recommended-applications}
+## Priority 2: Install Recommended Applications {#priority-2-install-recommended-applications}
 
 **Use the Welcome app to install common applications:**
 
@@ -96,7 +96,7 @@ pikman upgrade
 
 A final reboot applies everything configured during setup.
 
-# When to Reboot {#when-to-reboot}
+## When to Reboot {#when-to-reboot}
 
 The Welcome wizard may instruct you to reboot in these scenarios:
 
@@ -111,7 +111,7 @@ The Welcome wizard may instruct you to reboot in these scenarios:
 
 Once setup is done, these pages make good next reads.
 
-# Recommended Learning Path {#recommended-learning-path}
+## Recommended Learning Path {#recommended-learning-path}
 
 After completing initial setup, explore these topics in order:
 

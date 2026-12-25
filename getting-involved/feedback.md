@@ -57,7 +57,7 @@ Track the lifecycle of any feedback item:
 
 Good feedback is specific; these pointers make reports actionable.
 
-# For Bug Reports {#for-bug-reports}
+## For Bug Reports {#for-bug-reports}
 
 Include these details:
 
@@ -83,7 +83,7 @@ Include these details:
 **Environment:** PikaOS 2024.1, NVIDIA GPU system
 ```
 
-# For Feature Requests {#for-feature-requests}
+## For Feature Requests {#for-feature-requests}
 
 Include these details:
 
@@ -110,19 +110,19 @@ Include these details:
 
 Follow along to see where the project is heading.
 
-# Roadmap View {#roadmap-view}
+## Roadmap View {#roadmap-view}
 
 See upcoming features and their planned release: [PikaOS Roadmap](https://projects.pika-os.com/roadmap)
 
 *Expected result:* Timeline view showing features organized by quarter or milestone.
 
-# Changelog {#changelog}
+## Changelog {#changelog}
 
 Track what's new in each release: [Changelog](https://projects.pika-os.com/changelog)
 
 *Tip:* Check the changelog before submitting feedback to avoid duplicate requests!
 
-# Search & Filter {#search--filter}
+## Search & Filter {#search--filter}
 
 Make the most of the project board:
 
@@ -136,19 +136,19 @@ Make the most of the project board:
 
 Community votes help prioritize what gets built next.
 
-# Voting on Features {#voting-on-features}
+## Voting on Features {#voting-on-features}
 
 - Upvote features you'd like to see implemented
 - Higher vote counts increase priority
 - Check existing votes before submitting similar requests
 
-# Discussion Threads {#discussion-threads}
+## Discussion Threads {#discussion-threads}
 
 - Comment on issues to share experiences
 - Provide additional details or workarounds
 - Stay updated on implementation progress
 
-# Response Time Expectations {#response-time-expectations}
+## Response Time Expectations {#response-time-expectations}
 
 | Item Type                   | Typical Response Time |
 |:--------------------------- |:--------------------- |
@@ -163,20 +163,20 @@ Community votes help prioritize what gets built next.
 
 After you submit, here is what happens to your report.
 
-# Review Process {#review-process}
+## Review Process {#review-process}
 
 1. **Triage**: Maintainers review and categorize the feedback
 2. **Labeling**: Add tags for priority, component, and status
 3. **Discussion**: Community may weigh in with additional insights
 4. **Decision**: Approved items move to "Planned" or "In Progress"
 
-# If Your Request is Declined {#if-your-request-is-declined}
+## If Your Request is Declined {#if-your-request-is-declined}
 
 - Maintainers will provide reasoning
 - Alternative solutions may be suggested
 - You can discuss the decision respectfully
 
-# Track Your Feedback {#track-your-feedback}
+## Track Your Feedback {#track-your-feedback}
 
 - **Your Dashboard**: View all submissions you've created
 - **Notifications:** Get updates when status changes

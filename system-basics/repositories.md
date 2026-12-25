@@ -15,7 +15,7 @@ The **Base Repository** is a custom compilation of Debian Sid packages with the 
 | O3 (Optimization Level 3) | Maximum compilation optimization |
 | **ABI Compatibility** | Packages compiled against each other to prevent conflicts |
 
-# Included Repositories {#included-repositories}
+## Included Repositories {#included-repositories}
 
 | Repository | Contents | Purpose |
 | :--- | :---: | :--- |
@@ -32,7 +32,7 @@ The **Base Repository** is a custom compilation of Debian Sid packages with the 
 
 The **GFX/Compute Repository** contains specialized stacks for graphics and compute workloads:
 
-# AMD GPU Stack {#amd-gpu-stack}
+## AMD GPU Stack {#amd-gpu-stack}
 
 | Component | Description |
 | :--- | :--- |
@@ -40,13 +40,13 @@ The **GFX/Compute Repository** contains specialized stacks for graphics and comp
 | AMF (1.5 branch) | AMF encoding for RDNA3 and newer GPUs |
 | `AMF Legacy` (1.4 branch) | AMF encoding for RDNA2 and older GPUs |
 
-# Intel GPU Stack {#intel-gpu-stack}
+## Intel GPU Stack {#intel-gpu-stack}
 
 | Component | Description |
 | :--- | :--- |
 | **Modified Intel Level Zero** | Enables OneAPI and other Intel compute frameworks on modern Debian bases |
 
-# Compute Frameworks {#compute-frameworks}
+## Compute Frameworks {#compute-frameworks}
 
 | Framework | Purpose | Includes |
 | :--- | :---: | :--- |
@@ -58,7 +58,7 @@ The **GFX/Compute Repository** contains specialized stacks for graphics and comp
 
 The **3rd-Party Sync Repository** integrates popular applications from their official sources:
 
-# Gaming & Communication {#gaming--communication}
+## Gaming & Communication {#gaming--communication}
 
 | Application | Source | Notes |
 | :--- | :---: | :--- |
@@ -66,7 +66,7 @@ The **3rd-Party Sync Repository** integrates popular applications from their off
 | **Discord** | [palfrey/discord-apt](https://github.com/palfrey/discord-apt) | Stable and Canary builds |
 | **xivlauncher** | [Maia Everett PPA](https://launchpad.net/~linneris/+archive/ubuntu/xivlauncher-core-stable) | Final Fantasy XIV launcher |
 
-# Productivity & Privacy {#productivity--privacy}
+## Productivity & Privacy {#productivity--privacy}
 
 | Application | Source | Notes |
 | :--- | :---: | :--- |
@@ -76,7 +76,7 @@ The **3rd-Party Sync Repository** integrates popular applications from their off
 | **Mullvad** | Official Mullvad repository | VPN client |
 | **ProtonVPN** | Official Proton repository | VPN client |
 
-# Window Managers & Tools {#window-managers--tools}
+## Window Managers & Tools {#window-managers--tools}
 
 | Application | Source | Notes |
 | :--- | :---: | :--- |
@@ -89,7 +89,7 @@ The **Custom Repository** contains:
 - **PikaOS-maintained packages** from <https://git.pika-os.com/>
 - **Latest versions** of critical applications not yet in upstream Debian
 
-# Included Applications {#included-applications}
+## Included Applications {#included-applications}
 
 | Category | Packages |
 | :--- | :--- |

@@ -8,7 +8,7 @@
 
 This driver package is officially required for the following legacy NVIDIA GPU series and architectures (including desktop and mobile variants) supported by the **580 driver branch**:
 
-# Pascal Architecture {#pascal-architecture}
+## Pascal Architecture {#pascal-architecture}
 
 | Product Line | Models |
 | :--- | :--- |
@@ -18,7 +18,7 @@ This driver package is officially required for the following legacy NVIDIA GPU s
 | **TITAN Series (Pascal)** | TITAN X / Xp |
 | **NVIDIA RTX/Quadro (Pascal)** | Quadro P6000, P5000, P4000, P3200, P3000, P2200, P2000, P1000, P620, P600, P520, P500 |
 
-# Maxwell Architecture {#maxwell-architecture}
+## Maxwell Architecture {#maxwell-architecture}
 
 | Product Line | Models |
 | :--- | :--- |
@@ -30,7 +30,7 @@ This driver package is officially required for the following legacy NVIDIA GPU s
 | **TITAN Series (Volta)** | GeForce GTX TITAN X |
 | **NVIDIA RTX/Quadro (Maxwell)** | Quadro M6000, M5000, M4000, M2000, M1200, M620, M520, Quadro K620 (Maxwell variant) |
 
-# Volta Architecture {#volta-architecture}
+## Volta Architecture {#volta-architecture}
 
 | Product Line | Models |
 | :--- | :--- |
@@ -51,7 +51,7 @@ The setup is bundled into a single installation step:
 
 After rebooting, verify that the correct driver is active:
 
-# Check NVIDIA Driver Status {#check-nvidia-driver-status}
+## Check NVIDIA Driver Status {#check-nvidia-driver-status}
 
 Run the following command in terminal:
 

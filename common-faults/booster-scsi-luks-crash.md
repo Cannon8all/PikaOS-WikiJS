@@ -16,15 +16,15 @@ Some **Sketchy USB drives** report themselves as SCSI drives instead of USB flas
 
 Remove the offending drive first, then rebuild the initramfs:
 
-# Step 1: Remove Problematic USB Drive {#step-1-remove-problematic-usb-drive}
+## Step 1: Remove Problematic USB Drive {#step-1-remove-problematic-usb-drive}
 
 Before booting, ensure you do **NOT** have any USB drives plugged in that may be incorrectly reporting as SCSI drives.
 
-# Step 2: Boot Normally {#step-2-boot-normally}
+## Step 2: Boot Normally {#step-2-boot-normally}
 
 With the problematic drive removed, your system should boot normally and unlock the LUKS partition without issues.
 
-# Step 3: Identify Problematic Drive (Optional) {#step-3-identify-problematic-drive-optional}
+## Step 3: Identify Problematic Drive (Optional) {#step-3-identify-problematic-drive-optional}
 
 If you need to identify which USB drive is causing the issue:
 

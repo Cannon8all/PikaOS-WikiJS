@@ -8,7 +8,7 @@
 
 Basic profiles cover the supported GPU families; choose the one matching your hardware.
 
-# For AMD/Intel GPUs {#for-amdintel-gpus}
+## For AMD/Intel GPUs {#for-amdintel-gpus}
 
 | Profile | Description | Use Case |
 | :--- | :---: | :--- |
@@ -17,7 +17,7 @@ Basic profiles cover the supported GPU families; choose the one matching your ha
 
 > 💡 **Tip:** All profiles default to the latest non-experimental drivers for optimal performance and compatibility.
 
-# AMD-Specific Options {#amd-specific-options}
+## AMD-Specific Options {#amd-specific-options}
 
 AMD GPU users have an additional option:
 

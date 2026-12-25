@@ -68,13 +68,13 @@ Follow the FreeRDP instructions on how to add the repository and installation.
 
 <https://winboat.app/>
 
-# Install the package
+## Install the package
 
 **Run the installer (adapt the filename below to match your downloaded version):**
 
 >`pikman i ~/Downloads/winboat-0.9.0-amd64.deb`
 
-# Final Step: Reboot
+## Final Step: Reboot
 
 > You must **log out and log back in** (or restart your PC) before launching Winboat.
 > This applies the changes to your user groups so Winboat can communicate with Docker without permission issues.
@@ -88,7 +88,7 @@ Follow the FreeRDP instructions on how to add the repository and installation.
 
 **If you experience performance degradation on lower-end systems, consider disabling the Docker service at boot or configuring Winboat to run only on demand.**
 
-# Disable Winboat Container Autostart (Application Level)
+## Disable Winboat Container Autostart (Application Level)
 
 **To prevent the Windows environment itself from launching automatically in the background when Docker starts, change the toggle inside the application settings:**
 
@@ -98,7 +98,7 @@ Follow the FreeRDP instructions on how to add the repository and installation.
 
 ![winboatautostart.png](/winboatauto.png)
 
-# Disable Docker Service Autostart
+## Disable Docker Service Autostart
 
 **To prevent Docker from running automatically when you boot your computer, run this command in your terminal:**
 

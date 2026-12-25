@@ -15,7 +15,7 @@ PikaOS on Weblate to make the distribution accessible to speakers worldwide! You
 
 Get started translating in a few minutes:
 
-# Step 1: Visit Weblate Project {#step-1-visit-weblate-project}
+## Step 1: Visit Weblate Project {#step-1-visit-weblate-project}
 
 Open our Weblate instance: [hosted.weblate.org/projects/pikaos](https://hosted.weblate.org/projects/pikaos/)
 
@@ -23,7 +23,7 @@ Open our Weblate instance: [hosted.weblate.org/projects/pikaos](https://hosted.w
 
 ![The PikaOS project components on Weblate](/weblate-components.png)
 
-# Step 2: Select Component Type {#step-2-select-component-type}
+## Step 2: Select Component Type {#step-2-select-component-type}
 
 Choose what you want to translate:
 
@@ -35,7 +35,7 @@ Choose what you want to translate:
 
 ![Selecting a component type, e.g. GUI Applications](/weblate-subcomponents.png)
 
-# Step 3: Choose Sub-component {#step-3-choose-sub-component}
+## Step 3: Choose Sub-component {#step-3-choose-sub-component}
 
 Select the specific application or documentation set. For example:
 
@@ -47,7 +47,7 @@ Select the specific application or documentation set. For example:
 
 ![Selecting a sub-component, e.g. Pika Device Manager](/weblate-subcomponents.png)
 
-# Step 4: Select Your Language {#step-4-select-your-language}
+## Step 4: Select Your Language {#step-4-select-your-language}
 
 **For New Languages:**
 
@@ -67,7 +67,7 @@ Select the specific application or documentation set. For example:
 
 ![Contributing to an existing language](/weblate-contribute-to-existing.png)
 
-# Step 5: Find Untranslated Strings {#step-5-find-untranslated-strings}
+## Step 5: Find Untranslated Strings {#step-5-find-untranslated-strings}
 
 Navigate to the **Untranslated** tab to see strings needing translation:
 
@@ -79,7 +79,7 @@ Navigate to the **Untranslated** tab to see strings needing translation:
 
 *Tip*: Start with strings marked as "high priority" or frequently used.
 
-# Step 6: Translate & Save {#step-6-translate--save}
+## Step 6: Translate & Save {#step-6-translate--save}
 
 **Translation Process:**
 
@@ -103,7 +103,7 @@ Navigate to the **Untranslated** tab to see strings needing translation:
 
 Keep formatting intact so strings render correctly.
 
-# Preserving Formatting {#preserving-formatting}
+## Preserving Formatting {#preserving-formatting}
 
 Always maintain the original structure of strings:
 
@@ -114,7 +114,7 @@ Always maintain the original structure of strings:
 | **Spaces** | ` PikaOS Welcome` | ` Bienvenido de PikaOS` | `Bienvenido de PikaOS` |
 | **Symbols** | `⚠️ Warning!` | `⚠️ ¡Advertencia!` | `¡Cuidado! ⚠️` |
 
-# Common Pitfalls to Avoid {#common-pitfalls-to-avoid}
+## Common Pitfalls to Avoid {#common-pitfalls-to-avoid}
 
 - **Removing formatting markers**: Keep all brackets, code blocks, and symbols  
 - **Changing capitalization**: Match the original's capital style  
@@ -126,13 +126,13 @@ Always maintain the original structure of strings:
 
 Context prevents mistranslations; read these notes first.
 
-# Context Matters {#context-matters}
+## Context Matters {#context-matters}
 
 - **Read the full sentence**: Understand how the string is used
 - **Check screenshots**: Some components show preview images
 - **Review comments**: Translators may add helpful notes
 
-# Quality Checks {#quality-checks}
+## Quality Checks {#quality-checks}
 
 Before submitting:
 ✅ Read your translation aloud in the target language  
@@ -140,7 +140,7 @@ Before submitting:
 ✅ Ensure technical terms match existing translations  
 ✅ Check for proper punctuation (especially question marks!)  
 
-# Translation Review Process {#translation-review-process}
+## Translation Review Process {#translation-review-process}
 
 1. **Submit Translation**: Save your work to Weblate
 2. **Community Review**: Other translators review suggestions
@@ -150,7 +150,7 @@ Before submitting:
 
 **Typical timeline:** 1-7 days from submission to approval
 
-# Pro Tips for Translators {#pro-tips-for-translators}
+## Pro Tips for Translators {#pro-tips-for-translators}
 
 > 💡 **Tip:** Start with short strings (under 20 words) to build confidence before tackling longer documentation.
 
@@ -172,13 +172,13 @@ Monitor your contributions:
 
 Weblate's collaboration tools keep translators in sync.
 
-# Discussion Threads {#discussion-threads}
+## Discussion Threads {#discussion-threads}
 
 - Ask questions about ambiguous strings
 - Discuss terminology choices with other translators
 - Get clarification from project maintainers
 
-# Translation Memory {#translation-memory}
+## Translation Memory {#translation-memory}
 
 - Reuse approved translations for similar strings
 - Maintain consistency across different components

@@ -27,7 +27,7 @@ Manually provide a valid Debian codename when running the installation script. U
 - trixie (Debian testing) - Recommended for stability
 - sid (Debian unstable) - For latest packages
 
-# Modified Command Format {#modified-command-format}
+## Modified Command Format {#modified-command-format}
 
 Add `distro` and `codename` parameters before bash:
 
@@ -39,7 +39,7 @@ curl -1sLf \
 
 > 💡 **Tip:** Always verify the script URL is from an official source before running it with elevated privileges.
 
-# General Pattern for Other Repositories {#general-pattern-for-other-repositories}
+## General Pattern for Other Repositories {#general-pattern-for-other-repositories}
 
 For any 3rd-party Debian repository setup script:
 
@@ -51,13 +51,13 @@ For any 3rd-party Debian repository setup script:
 
 Weigh these security and compatibility points before adding a repository.
 
-# Security & Compatibility {#security--compatibility}
+## Security & Compatibility {#security--compatibility}
 
 - **Verify repository sources** before adding them to your system
 - **Test applications** after installation to ensure compatibility
 - **Monitor for updates** from 3rd-party maintainers
 
-# When NOT to Use This Method {#when-not-to-use-this-method}
+## When NOT to Use This Method {#when-not-to-use-this-method}
 
 - If the application provides a native PikaOS package (use that instead)
 - If the repository already supports Debian testing/unstable directly

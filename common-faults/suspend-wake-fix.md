@@ -22,7 +22,7 @@ This is typically caused by **PCI device power management conflicts**. Certain h
 
 Try the solutions in order; the first that matches your hardware usually wins.
 
-# Solution 1: Check Arch Linux Community Thread {#solution-1-check-arch-linux-community-thread}
+## Solution 1: Check Arch Linux Community Thread {#solution-1-check-arch-linux-community-thread}
 
 Follow the detailed instructions in this **Arch Linux Forums** thread, particularly the solutions near the end:
 
@@ -30,7 +30,7 @@ Follow the detailed instructions in this **Arch Linux Forums** thread, particula
 
 This thread contains multiple community-suggested fixes for suspend/resume issues on various hardware configurations.
 
-# Solution 2: Prevent Immediate Wake from PCI Devices {#solution-2-prevent-immediate-wake-from-pci-devices}
+## Solution 2: Prevent Immediate Wake from PCI Devices {#solution-2-prevent-immediate-wake-from-pci-devices}
 
 If the first solution doesn't resolve your issue, try disabling wake triggers from specific PCI devices:
 
@@ -38,7 +38,7 @@ If the first solution doesn't resolve your issue, try disabling wake triggers fr
 
 This guide provides commands to identify and disable devices that may be preventing proper suspend behavior.
 
-# Solution 3: Common Fixes to Try {#solution-3-common-fixes-to-try}
+## Solution 3: Common Fixes to Try {#solution-3-common-fixes-to-try}
 
 Here are some general troubleshooting steps you can attempt:
 

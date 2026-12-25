@@ -50,7 +50,7 @@ You can now troubleshoot from the terminal.
 2. Select an older kernel from the list
 3. If the system boots normally, the issue is likely with your newest kernel
 
-### Option B: Boot to Runlevel 3 Terminal {#option-b-boot-to-runlevel-3-terminal}
+## Option B: Boot to Runlevel 3 Terminal {#option-b-boot-to-runlevel-3-terminal}
 
 If booting an older kernel doesn't help:
 
@@ -61,7 +61,7 @@ If booting an older kernel doesn't help:
 
 This boots you into a terminal (runlevel 3) for further troubleshooting.
 
-### Option C: Chroot from Live ISO {#option-c-chroot-from-live-iso}
+## Option C: Chroot from Live ISO {#option-c-chroot-from-live-iso}
 
 If neither option works, you can still reach your installed system by chrooting from a live ISO:
 
@@ -77,7 +77,7 @@ If neither option works, you can still reach your installed system by chrooting 
 2. Launch into an older kernel
 3. Proceed to terminal commands below
 
-### If You're Stuck at the Greeter {#if-youre-stuck-at-the-greeter}
+## If You're Stuck at the Greeter {#if-youre-stuck-at-the-greeter}
 
 1. Press **Ctrl+Alt+F3** to start a TTY terminal
 2. Log in and proceed with commands below:
@@ -120,13 +120,13 @@ pikman upgrade
 
 Press **Ctrl+Alt+F1** to switch to a TTY.
 
-### Step 2: Edit `Otter-Greeter` Configuration {#step-2-edit-otter-greeter-configuration}
+## Step 2: Edit `Otter-Greeter` Configuration {#step-2-edit-otter-greeter-configuration}
 
 ```
 sudo nano /etc/otter-shell/otter-greeter/otter-greeter-hyprland.lua
 ```
 
-### Step 3: Add or Edit Keyboard Layout Line {#step-3-add-or-edit-keyboard-layout-line}
+## Step 3: Add or Edit Keyboard Layout Line {#step-3-add-or-edit-keyboard-layout-line}
 
 Add (or edit) this line in the otter-greeter Hyprland config:
 
@@ -136,7 +136,7 @@ kb_layout = "gb",
 
 Replace gb with your required keyboard layout code (e.g., us, de, fr).
 
-### Step 4: Save and Reboot {#step-4-save-and-reboot}
+## Step 4: Save and Reboot {#step-4-save-and-reboot}
 
 - Press **Ctrl+O**, then **Enter** to save
 - Press **Ctrl+X** to exit nano
@@ -179,7 +179,7 @@ If `supergfxctl` was set to a mode your GPU does not support, the graphics stack
 supergfxctl --mode Hybrid
 ```
 
-### Option 2: Edit the config directly {#option-2-edit-the-config-directly}
+## Option 2: Edit the config directly {#option-2-edit-the-config-directly}
 
 ```bash
 sudo nano /etc/supergfxd.conf

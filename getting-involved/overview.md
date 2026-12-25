@@ -8,13 +8,13 @@ PikaOS thrives on community contributions! Whether you're a developer, designer,
 
 Developers contribute code and packages to PikaOS.
 
-# Code & Packages {#code--packages}
+## Code & Packages {#code--packages}
 
 - **Git Server**: Report bugs, suggest features, or submit pull requests on [PikaOS Git](https://git.pika-os.com/)
 - **Package Maintenance**: Help maintain PikaOS-specific packages in the AUR or official repos
 - **Kernel Customization**: Contribute to the PikaOS kernel patches and configurations
 
-# Tools & Utilities {#tools--utilities}
+## Tools & Utilities {#tools--utilities}
 
 - **Welcome App**: Help improve the PikaOS Welcome application that guides new users
 - **System Tools**: Contribute to pikman, falcond, and other system utilities
@@ -23,13 +23,13 @@ Developers contribute code and packages to PikaOS.
 
 Design work covers the look and feel of the distribution.
 
-# Visual Identity {#visual-identity}
+## Visual Identity {#visual-identity}
 
 - **Logos & Icons**: Contribute artwork for the project branding
 - **Wallpapers**: Submit high-quality wallpapers for PikaOS releases
 - **Theme Design**: Create GTK, Qt, and terminal themes
 
-# Documentation Design {#documentation-design}
+## Documentation Design {#documentation-design}
 
 - **Wiki Layouts**: Help design clean, professional documentation structures
 - **Infographics**: Create visual guides for complex topics
@@ -38,7 +38,7 @@ Design work covers the look and feel of the distribution.
 
 Documentation keeps the wiki and guides accurate.
 
-# Wiki Writing {#wiki-writing}
+## Wiki Writing {#wiki-writing}
 
 - **User Guides**: Write or improve step-by-step tutorials
 - **Technical Docs**: Document system internals and advanced features
@@ -50,7 +50,7 @@ See our [Documentation Guidelines](/getting-involved/documentation-guidelines) f
 
 Translators make PikaOS usable in more languages.
 
-# Translation Work {#translation-work}
+## Translation Work {#translation-work}
 
 - **Weblate Platform**: Contribute translations via our Weblate instance
 - **Community Review**: Help review and approve translation suggestions
@@ -62,7 +62,7 @@ See [Translating with Weblate](/getting-involved/translate-weblate) for details.
 
 Participate in discussions to shape the community.
 
-# Discussion & Support {#discussion--support}
+## Discussion & Support {#discussion--support}
 
 - **Discussions Forum**: Engage in community discussions and feature proposals
 - **User Support**: Help other users with questions and troubleshooting
@@ -74,7 +74,7 @@ See [Feedback & Suggestions](/getting-involved/feedback) for reporting issues.
 
 Pick the path that matches your skills and start here.
 
-# For Developers {#for-developers}
+## For Developers {#for-developers}
 
 ```bash
 # Clone the repository
@@ -87,14 +87,14 @@ cd pikaos
 cat CONTRIBUTING.md
 ```
 
-# For Writers {#for-writers}
+## For Writers {#for-writers}
 
 1. Review [Documentation Guidelines](/getting-involved/documentation-guidelines)
 2. Find topics needing improvement in our issue tracker
 3. Draft your content following the formatting standards
 4. Submit via pull request or discussion
 
-# For Designers {#for-designers}
+## For Designers {#for-designers}
 
 1. Browse our current visual assets on GitHub
 2. Check for design requests in community discussions

@@ -53,7 +53,7 @@ The following keybinds can be used as an example.
 
 **Edit** `~/.config/hypr/keybinds.conf`
 
-# Launcher {#launcher}
+## Launcher {#launcher}
 
 **Change**
 
@@ -67,7 +67,7 @@ bind=$mainMod,d,exec,pikabar-launcher
 bind=$mainMod, d, exec, pkill otter-launcher || otter-launcher
 ```
 
-# Logout {#logout}
+## Logout {#logout}
 
 **Add**
 
@@ -75,7 +75,7 @@ bind=$mainMod, d, exec, pkill otter-launcher || otter-launcher
 bind=CTRL ALT, Delete, exec, pkill otter-logout || otter-logout
 ```
 
-# Screenshot {#screenshot}
+## Screenshot {#screenshot}
 
 **Delete** all 5 lines at the bottom of the config from:
 
@@ -97,11 +97,11 @@ This keybind will use **Shift+PrtScn** and save screenshots to the Pictures fold
 bind = SHIFT, Print, exec, otter-screenshot --freeze --output ~/Pictures/screenshot.png
 ```
 
-# Notifications and OSD {#notifications-and-osd}
+## Notifications and OSD {#notifications-and-osd}
 
 On-screen feedback settings live here, including the lock-key indicators.
 
-# Capslock and Numlock {#capslock-and-numlock}
+### Capslock and Numlock {#capslock-and-numlock}
 
 **Add**
 
@@ -110,7 +110,7 @@ bindl = , Caps_Lock, exec, otter-osd caps-lock
 bindl = , Num_Lock, exec, otter-osd num-lock
 ```
 
-# Audio {#audio}
+### Audio {#audio}
 
 **Replace the current 3 XF86Audio keybinds**
 
@@ -120,7 +120,7 @@ bindle = , XF86AudioLowerVolume, exec, otter-osd volume-down 5
 bindl = , XF86AudioMute, exec, otter-osd volume-mute-toggle
 ```
 
-# Brightness {#brightness}
+### Brightness {#brightness}
 
 **Replace the current XF86MonBrightness keybinds**
 

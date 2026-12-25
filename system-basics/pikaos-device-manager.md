@@ -23,7 +23,7 @@ The Device Manager simplifies installing and switching between major graphics dr
 
 Manage drivers for nearly any device on your system:
 
-# Driver Management Features {#driver-management-features}
+## Driver Management Features {#driver-management-features}
 
 | Action | Description | Use Case |
 | :--- | :---: | :--- |
@@ -38,7 +38,7 @@ Manage drivers for nearly any device on your system:
 
 The left-hand menu lists all detected hardware with associated drivers, providing a comprehensive view of your system's components:
 
-# Supported Device Categories {#supported-device-categories}
+## Supported Device Categories {#supported-device-categories}
 
 - Graphics Cards (GPU)
 - Network Adapters (Wi-Fi/Ethernet)

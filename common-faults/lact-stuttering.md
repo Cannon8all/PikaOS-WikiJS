@@ -17,7 +17,7 @@ Your GPU may not be using the correct power profiles, causing it to remain in a 
 
 Install LACT and set a stable performance profile:
 
-# Step 1: Install LACT {#step-1-install-lact}
+## Step 1: Install LACT {#step-1-install-lact}
 
 Open a terminal and run:
 
@@ -25,7 +25,7 @@ Open a terminal and run:
 pikman update && pikman install lact
 ```
 
-# Step 2: Launch LACT {#step-2-launch-lact}
+## Step 2: Launch LACT {#step-2-launch-lact}
 
 You can start LACT from your app launcher, or run it via terminal:
 
@@ -35,7 +35,7 @@ lact
 
 **Official Package Info:** [LACT on GitHub](https://github.com/ilya-zlobintsev/LACT)
 
-# Step 3: Configure Performance Settings {#step-3-configure-performance-settings}
+## Step 3: Configure Performance Settings {#step-3-configure-performance-settings}
 
 1. **Select Your Dedicated GPU**  
 
@@ -69,7 +69,7 @@ lact
 
 ![Power Profile Mode set to 3D_FULL_SCREEN, then press Apply](/screenshots/lact_pika_settings_3.png)
 
-# Step 4: Reboot (Recommended) {#step-4-reboot-recommended}
+## Step 4: Reboot (Recommended) {#step-4-reboot-recommended}
 
 As a precaution, reboot your system after making these changes:
 

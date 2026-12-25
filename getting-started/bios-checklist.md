@@ -158,19 +158,7 @@ Proper BIOS configuration is critical for successful Linux installation:
 
 ---
 
-## Manufacturer-Specific Quick Reference {#manufacturer-specific-quick-reference}
-
-| Brand | Boot Menu Key | BIOS Entry Key | Notes |
-| :--- | :---: | :---: | :--- |
-| **ASUS** | F8, F11 | Del, F2 | May require holding Shift during boot |
-| **MSI** | F11 | Del, F2 | Enable BOOTX64 Mode for PikaOS — see [Boot settings](/installation/boot-settings#important-information-for-msi-systems) |
-| **Gigabyte** | F12 | Del | Easy BIOS option available on newer models |
-| **Dell** | F12 | F2, F12 | Press F12 multiple times during startup |
-| **HP** | F9, Esc | Esc, then F10 | May require Fn key combination |
-| **Lenovo** | F12, Fn+F12 | F2, Enter | Novo button on some models |
-| **Acer** | F12 | Del, F2 | May need to enable Boot Menu first |
-
-### Notes by Manufacturer {#notes-by-manufacturer}
+## Manufacturer-Specific Notes {#manufacturer-specific-notes}
 
 #### ASUS Systems {#asus-systems}
 

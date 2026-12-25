@@ -15,7 +15,7 @@
 - **SATA operation** set to AHCI
 - **Windows Fast Startup** disabled (dual-boot systems only)
 
-> 💡 **Tip:** Boot menu and BIOS entry keys differ by manufacturer — see the key table in the [BIOS Checklist](/getting-started/bios-checklist#manufacturer-specific-quick-reference).
+> 💡 **Tip:** Boot menu and BIOS entry keys differ by manufacturer — see the key table in [Step 1](/installation/boot-settings#step-1-access-boot-menu-or-bios) below.
 
 ---
 
@@ -31,6 +31,20 @@
 4. **Navigate BIOS settings** if you need to modify boot configuration
 
 *Expected result:* Either boot menu appears with USB option, or BIOS/UEFI interface loads.
+
+**Boot menu and BIOS entry keys by manufacturer:**
+
+| Brand | Boot Menu Key | BIOS Entry Key | Notes |
+| :--- | :---: | :---: | :--- |
+| **ASUS** | F8, F11 | Del, F2 | May require holding Shift during boot |
+| **MSI** | F11 | Del, F2 | Enable BOOTX64 Mode for PikaOS — see [MSI Systems](/installation/boot-settings#important-information-for-msi-systems) |
+| **Gigabyte** | F12 | Del | Easy BIOS option available on newer models |
+| **Dell** | F12 | F2, F12 | Press F12 multiple times during startup |
+| **HP** | F9, Esc | Esc, then F10 | May require Fn key combination |
+| **Lenovo** | F12, Fn+F12 | F2, Enter | Novo button on some models |
+| **Acer** | F12 | Del, F2 | May need to enable Boot Menu first |
+
+> 💡 **Tip:** Watch for on-screen prompts during startup. Most systems display a brief message like "Press F12 for Boot Menu" when powering on.
 
 ---
 

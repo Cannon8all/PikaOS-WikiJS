@@ -90,10 +90,10 @@ Read in order: overview → prepare USB → install → post-install.
 | [Manual Dual Boot with Windows](/guides/manual-dual-boot-with-windows) | Install PikaOS alongside Windows |
 | [Niri Guide](/guides/niri-guide) | Configure the Niri compositor |
 | [Noctalia Shell (Niri)](/guides/noctalia-niri) | Noctalia shell setup for Niri |
-| [Otter-Shell (Niri)](/guides/otter-shell-niri) | Otter-Shell setup for Niri |
+| [Niri Otter Shell](/guides/otter-shell-niri) | Otter-Shell setup for Niri |
 | [Hyprland Guide](/guides/hyprland-guide) | Configure the Hyprland compositor and keybindings |
 | [Noctalia Shell (Hyprland)](/guides/noctalia-hyprland) | Noctalia shell setup for Hyprland |
-| [Otter-Shell (Hyprland)](/guides/otter-shell-hyprland) | Otter-Shell setup for Hyprland |
+| [Hyprland Otter Shell](/guides/otter-shell-hyprland) | Otter-Shell setup for Hyprland |
 | [Winboat Podman (Recommended)](/guides/winboat) | Run Windows applications in containers |
 | [Winboat Docker](/guides/winboat-docker) | Run Windows applications in containers with Docker |
 | [CUPS Printers](/guides/cups-printers) | Printer and scanner support |

@@ -1,4 +1,4 @@
-# Otter-Shell for Niri - Complete Guide (Deprecated) {#otter-shell-for-niri---complete-guide-deprecated}
+# Niri Otter Shell {#niri-otter-shell}
 
 ---
 

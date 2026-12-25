@@ -1,4 +1,4 @@
-# Otter-Shell for Hyprland - Complete Guide (Deprecated) {#otter-shell-for-hyprland---complete-guide-deprecated}
+# Hyprland Otter Shell {#hyprland-otter-shell}
 
 ---
 

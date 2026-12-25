@@ -16,11 +16,11 @@ This preinstalls launchers and utilities including Steam, Heroic, Lutris, Proton
 
 ---
 
-## Which Proton Version Should I Use? {#which-proton-version-should-i-use}
+# Which Proton Version Should I Use? {#which-proton-version-should-i-use}
 
 **Proton** is the compatibility layer that lets Windows games run on Linux. Steam picks a version for each game by default, but some games run better with different versions.
 
-### Official Proton Versions (Valve) {#official-proton-versions-valve}
+## Official Proton Versions (Valve) {#official-proton-versions-valve}
 
 - **Proton 11.0:** The current stable series. Recommended as the default for most games and updated automatically through Steam.
 - **Proton Experimental:** Valve's bleeding-edge branch. New fixes land here first. Use it for new games or titles that don't work well on stable Proton.
@@ -34,7 +34,7 @@ Community builds add extra features and fixes that Valve's Proton doesn't have y
 
 Install and update community builds with ProtonPlus, which comes with pika-gameutils-meta. It can set them up for Steam, Lutris, and Heroic.
 
-#### Proton-GE (GloriousEggroll) {#proton-ge-gloriouseggroll}
+### Proton-GE (GloriousEggroll) {#proton-ge-gloriouseggroll}
 
 Made by GloriousEggroll and based on Valve's Proton. Known features:
 
@@ -56,7 +56,7 @@ Made by the CachyOS team and based on Proton Experimental. Adds:
 
 Choose x86_64_v3 if your CPU supports it; otherwise use the plain x86_64 build. Available in SLR (Steam Linux Runtime) and native variants.
 
-#### Proton-EM (Etaash-mathamsetty) {#proton-em-etaash-mathamsetty}
+### Proton-EM (Etaash-mathamsetty) {#proton-em-etaash-mathamsetty}
 
 Focuses on:
 
@@ -81,15 +81,15 @@ Many of Proton-CachyOS's and Proton-GE's Wayland improvements originate here. Ch
 
 ---
 
-## Proton Launch Commands {#proton-launch-commands}
+# Proton Launch Commands {#proton-launch-commands}
 
 Launch commands (also called launch options) let you change how a game starts. You can switch Proton features on or off, show an FPS overlay, run the game inside Gamescope, and more.
 
-### How to Use Launch Commands {#how-to-use-launch-commands}
+## How to Use Launch Commands {#how-to-use-launch-commands}
 
 In Steam, right-click the game, select **Properties**, and type the command into the **Launch Options** box under the **General** tab.
 
-### What Is %command%? {#what-is-command}
+## What Is %command%? {#what-is-command}
 
 %command% stands for the game's normal start command. Steam replaces it with the real command when you press Play. Everything you write around it changes how the game is started:
 
@@ -97,7 +97,7 @@ In Steam, right-click the game, select **Properties**, and type the command into
 VARIABLE=value program %command% -game-argument
 ```
 
-### Command Structure {#command-structure}
+## Command Structure {#command-structure}
 
 | Position | Content | Description |
 | :--- | :--- | :--- |
@@ -113,7 +113,7 @@ PROTON_LOG=1 mangohud %command% -novid
 
 > ⚠️ If a game won't start after you change its launch options, clear the box and try one option at a time. A typo is the most common cause.
 
-### General Commands (Any GPU) {#general-commands-any-gpu}
+## General Commands (Any GPU) {#general-commands-any-gpu}
 
 | Command | Description |
 | :--- | --- |
@@ -125,7 +125,7 @@ PROTON_LOG=1 mangohud %command% -novid
 | `PROTON_NO_FSYNC=1 %command%` | Turns off fsync. Try it if a game crashes or freezes. |
 | `VKD3D_CONFIG=dxr %command%` | Enables ray tracing in DirectX 12 games, if your GPU supports it. |
 
-### NVIDIA Commands {#nvidia-commands}
+## NVIDIA Commands {#nvidia-commands}
 
 | Command | Description |
 | :--- | --- |
@@ -134,11 +134,11 @@ PROTON_LOG=1 mangohud %command% -novid
 | `__GL_THREADED_OPTIMIZATIONS=1 %command%` | Moves some of the NVIDIA OpenGL driver's CPU work to a separate thread. Off by default because it can lower performance in some games. Only affects OpenGL games. |
 | `__GL_MaxFramesAllowed=1 %command%` | Limits how many frames the NVIDIA driver queues ahead (2 by default), which can lower input latency. |
 
-### DLSS and Frame Generation (NVIDIA) {#dlss-and-frame-generation-nvidia}
+## DLSS and Frame Generation (NVIDIA) {#dlss-and-frame-generation-nvidia}
 
 DLSS is NVIDIA's technology for upscaling and frame generation on RTX GPUs. Games ship with their own copy of DLSS, which is often an older version. PikaOS includes launch commands that update a game to the latest DLSS models and turn on 4x multi frame generation (MFG) for you.
 
-#### What Your GPU Supports {#what-your-gpu-supports}
+### What Your GPU Supports {#what-your-gpu-supports}
 
 | Feature | Description | GPUs |
 | :--- | --- | :---: |
@@ -148,7 +148,7 @@ DLSS is NVIDIA's technology for upscaling and frame generation on RTX GPUs. Game
 
 > ⚠️ The game itself must support DLSS. The commands below upgrade what a game already has. They can't add DLSS to a game that has none.
 
-#### Step 1: Add the Launch Command {#step-1-add-the-launch-command}
+### Step 1: Add the Launch Command {#step-1-add-the-launch-command}
 
 In the game's Steam launch options, enter:
 
@@ -162,11 +162,11 @@ This does three things:
 - Updates ray reconstruction and frame generation to their latest models
 - Enables 4x multi frame generation
 
-#### Step 2: Enable In-Game {#step-2-enable-in-game}
+### Step 2: Enable In-Game {#step-2-enable-in-game}
 
 Start the game and open its graphics settings. Turn on DLSS, and turn on frame generation if you want it. The command upgrades the models, but the game still decides which features are active.
 
-#### If the Game Won't Start {#if-the-game-wont-start}
+### If the Game Won't Start {#if-the-game-wont-start}
 
 Some games don't support the NGX updater used by the command above. For those games, use this instead:
 
@@ -180,7 +180,7 @@ It applies the same overrides but doesn't update the DLSS files for you. You hav
 2. Find nvngx_dlss.dll in the game's folder (same location as other DLSS files).
 3. Replace it with the downloaded file.
 
-### NVIDIA Hybrid Laptops {#nvidia-hybrid-laptops}
+## NVIDIA Hybrid Laptops {#nvidia-hybrid-laptops}
 
 To run a game on the dedicated NVIDIA GPU instead of the integrated one:
 
@@ -188,14 +188,14 @@ To run a game on the dedicated NVIDIA GPU instead of the integrated one:
 __NV_PRIME_RENDER_OFFLOAD=1 __GLX_VENDOR_LIBRARY_NAME=nvidia __VK_LAYER_NV_optimus=NVIDIA_only %command%
 ```
 
-### AMD Commands {#amd-commands}
+## AMD Commands {#amd-commands}
 
 | Command | Description |
 | :--- | --- |
 | `mesa_glthread=true %command%` | Enables threaded OpenGL in Mesa, which can reduce CPU load in OpenGL games. Some games already have it on by default. |
 | `PROTON_FSR4_UPGRADE=1 %command%` | Upgrades FSR 3.1 games to FSR4 on supported AMD GPUs. Recent Proton-CachyOS builds do this automatically. |
 
-### AMD Hybrid Laptops {#amd-hybrid-laptops}
+## AMD Hybrid Laptops {#amd-hybrid-laptops}
 
 To run a game on the dedicated AMD GPU instead of the integrated one:
 
@@ -205,7 +205,7 @@ DRI_PRIME=1 %command%
 
 ---
 
-## Gamescope {#gamescope}
+# Gamescope {#gamescope}
 
 Gamescope runs the game inside its own small window or fullscreen session. It's useful for fixing resolution or scaling problems, capping the framerate, and upscaling.
 
@@ -215,7 +215,7 @@ gamescope -W 2560 -H 1440 -r 144 -f -- %command%
 
 The `--` separates Gamescope's options from the game. Everything before it is for Gamescope; %command% comes after it.
 
-### Common Options {#common-options}
+## Common Options {#common-options}
 
 | Option | Description |
 | :--- | --- |
@@ -235,27 +235,27 @@ The `--` separates Gamescope's options from the game. Everything before it is fo
 
 > ⚠️ Use --mangoapp instead of mangohud when running a game inside Gamescope. Using both shows two overlays.
 
-### Examples {#examples}
+## Examples {#examples}
 
-#### Example: 1080p Upscaling {#example-1080p-upscaling}
+### Example: 1080p Upscaling {#example-1080p-upscaling}
 
 ```bash
 gamescope -w 1920 -h 1080 -W 2560 -H 1440 -r 144 -F fsr -f -- %command%
 ```
 
-#### Example: Integer Scaling with VRR {#example-integer-scaling-with-vrr}
+### Example: Integer Scaling with VRR {#example-integer-scaling-with-vrr}
 
 ```bash
 gamescope -W 2560 -H 1440 -S integer -e --adaptive-sync -f -- %command%
 ```
 
-#### Example: Borderless Window Mode {#example-borderless-window-mode}
+### Example: Borderless Window Mode {#example-borderless-window-mode}
 
 ```bash
 gamescope -W 2560 -H 1440 -b --force-grab-cursor --mangoapp -- %command%
 ```
 
-#### Example: Framerate Capping {#example-framerate-capping}
+### Example: Framerate Capping {#example-framerate-capping}
 
 ```bash
 gamescope -W 2560 -H 1440 -r 60 -f -- %command%
@@ -263,7 +263,7 @@ gamescope -W 2560 -H 1440 -r 60 -f -- %command%
 
 ---
 
-## Steam Shader Pre-caching {#steam-shader-pre-caching}
+# Steam Shader Pre-caching {#steam-shader-pre-caching}
 
 Games compile shaders (small programs for your GPU) while you play. The first time you meet a new effect, this can cause stutter or long loading times.
 
@@ -278,11 +278,11 @@ To turn it off, open **Steam → Settings → Downloads** and untick:
 
 > ⚠️ After turning off Steam's shader pre-caching, increase your maximum shader cache size (see below).
 
-### Increasing the Shader Cache Size {#increasing-the-shader-cache-size}
+## Increasing the Shader Cache Size {#increasing-the-shader-cache-size}
 
 Compiled shaders are stored on your system and reused later. By default, the cache has a size limit, and once it's full, the oldest shaders are dropped. Some large games have over 1 GB of shaders, so they can end up recompiling on every launch. Raising the limit avoids repeated stutter and long load times.
 
-#### Configure Shader Cache Size {#configure-shader-cache-size}
+### Configure Shader Cache Size {#configure-shader-cache-size}
 
 **Create the config directory if it doesn't exist:**
 
@@ -314,7 +314,7 @@ Save with `Ctrl + O`, press `Enter`, then exit nano with `Ctrl + X`. Log out and
 
 ---
 
-## falcond Performance Daemon {#falcond-performance-daemon}
+# falcond Performance Daemon {#falcond-performance-daemon}
 
 falcond is PikaOS's profile-based gaming performance daemon. It runs quietly in the background, notices when you start a game, and applies the right performance settings for that game. You can make your own profiles and tweak settings by hand for each title.
 
@@ -325,7 +325,7 @@ A selection of popular profiles is already included, like the Proton profile tha
 > ⚠️ Don't use falcond together with feral gamemode. They will interfere.  
 > falcond does not have to be added to game launch options.
 
-### Features {#features}
+## Features {#features}
 
 - **Automatic game detection:** Detects running games and applies optimized settings
 - **Per-game profiles:** Each game can have its own profile
@@ -339,9 +339,9 @@ A selection of popular profiles is already included, like the Proton profile tha
 
 ---
 
-## Troubleshooting Proton {#troubleshooting-proton}
+# Troubleshooting Proton {#troubleshooting-proton}
 
-### Capturing and Sharing Proton Logs {#capturing-and-sharing-proton-logs}
+## Capturing and Sharing Proton Logs {#capturing-and-sharing-proton-logs}
 
 To turn on Proton logging for a game:
 

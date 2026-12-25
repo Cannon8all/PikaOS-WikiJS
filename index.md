@@ -79,6 +79,7 @@ Read in order: overview → prepare USB → install → post-install.
 | Document | Description |
 |----------|-------------|
 | [GNOME Layouts](/customization/gnome-layouts) | Switch between Windows, macOS, Unity, and GNOME layouts |
+| [Otter Layouts](/customization/otter-layouts) | Switch between Otter, Classic, Eleven, GNOME 2, PineApple, Unity, and Vertical layouts |
 
 ### Guides {#guides}
 

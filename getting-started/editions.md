@@ -1,7 +1,5 @@
 # PikaOS Desktop Editions Guide {#pikaos-desktop-editions-guide}
 
----
-
 **PikaOS offers multiple editions to suit different preferences and hardware configurations.** Every edition ships the same PikaOS base — the real choice is your desktop environment.
 
 That choice sets your graphical interface and workflow style: pick a familiar traditional desktop, or jump straight into a modern tiling window manager.

@@ -2,7 +2,7 @@
 
 ---
 
-Otter Shell is the desktop shell behind the PikaOS window-manager editions — Zoolander, Niri, Hyprland and Mango. As part of the system's desktop customization tools it ships with the Desktop Layout picker, which lets users instantly switch between complete interface styles without manually configuring bars, docks or extensions. This page documents every layout the picker offers.
+Otter Shell is the desktop shell behind the PikaOS window-manager editions: Zoolander, Niri, Hyprland and Mango. As part of the system's desktop customization tools it ships with the Desktop Layout picker, which lets users instantly switch between complete interface styles without manually configuring bars, docks or extensions. This page documents every layout the picker offers.
 
 ![Otter Shell Desktop Layout picker in the PikaOS settings](/screenshots/otter_layout_pika.png)
 

@@ -87,8 +87,6 @@ The live environment takes a few minutes to load (5-15 minutes on slower hardwar
 
 1. Navigate to **Advanced Mode** → **Boot settings**
 2. Enable **BOOTX64 Mode (MSI Compatibility Mode)**
-3. Save changes and reboot with USB inserted
-4. Select USB from boot menu when prompted
 
 ![BOOTX64 Mode (MSI Compatibility Mode) in Advanced Boot Options](/partitioning-images/partitioning7.png)
 

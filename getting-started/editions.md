@@ -10,18 +10,18 @@ The installer detects your GPU and picks the driver automatically — there is n
 
 The desktop environment determines your graphical interface and workflow style. Choose a familiar traditional desktop or jump straight into a modern tiling window manager.
 
-# Zoolander - PikaOS Native Compositor {#zoolander---pikaos-native-compositor}
+# KDE Plasma - Familiar & Flexible {#kde-plasma---familiar--flexible}
 
-**Best for:** Users who want the window manager developed in-house for PikaOS, configured entirely in Lua.
+**Best for:** Windows users transitioning to Linux who want customization without complexity.
 
-- **Philosophy:** Built from scratch on Zooland, PikaOS's own compositor library with its own Wayland wire implementation
-- **Workflow:** Tiling, scrolling, floating and spatial layouts, configured in a single Lua file that reloads on save
-- **Customization:** Extensive built-in effects, GLSL shaders, switchers and accessibility options; runs alongside Otter Shell for bar, launcher and notifications
-- **Experience:** Vulkan 1.3 rendering, HDR, variable refresh rate, fullscreen tearing and crash recovery built in
+- **Philosophy:** Deeply adjustable, becomes exactly your desktop
+- **Workflow:** Traditional desktop metaphor with modern features
+- **Customization:** Extensive configuration options out of the box
+- **Experience:** Familiar interface with powerful capabilities
 
-**Availability:** included on both the Full and Minimal ISOs, and the default session. Switch to it anytime via **Welcome** → **Setup** → **Switch desktop**.
+**Availability:** included on both the Full and Minimal ISOs.
 
-> 💡 **Tip:** Zoolander is the only edition maintained by the PikaOS team itself — see the [official Zoolander documentation](https://docs.otter-shell.org/zoolander/overview) for the full feature list.
+> 💡 **Tip:** KDE Plasma is ideal if you want a familiar Windows-like experience with endless customization options.
 
 # GNOME - Focused & Calm {#gnome---focused--calm}
 
@@ -36,31 +36,31 @@ The desktop environment determines your graphical interface and workflow style. 
 
 > 💡 **Tip:** GNOME is perfect if you want the computer to stay out of your way and focus on your work.
 
-# KDE Plasma - Familiar & Flexible {#kde-plasma---familiar--flexible}
+# COSMIC - Modern Rust Desktop {#cosmic---modern-rust-desktop}
 
-**Best for:** Windows users transitioning to Linux who want customization without complexity.
+**Best for:** Users who want innovation and a unique desktop experience built from the ground up.
 
-- **Philosophy:** Deeply adjustable, becomes exactly your desktop
-- **Workflow:** Traditional desktop metaphor with modern features
-- **Customization:** Extensive configuration options out of the box
-- **Experience:** Familiar interface with powerful capabilities
-
-**Availability:** included on both the Full and Minimal ISOs.
-
-> 💡 **Tip:** KDE Plasma is ideal if you want a familiar Windows-like experience with endless customization options.
-
-# Hyprland - Polished Tiling {#hyprland---polished-tiling}
-
-**Best for:** Keyboard-first users who want modern aesthetics without manual configuration.
-
-- **Philosophy:** Dynamic tiling with motion and flexibility
-- **Workflow:** Keyboard-driven, window auto-arrangement
-- **Customization:** Pre-configured but fully customizable via Lua scripts
-- **Experience:** Modern, animated tiling window manager
+- **Philosophy:** Built in Rust, designed for productivity and modern workflows
+- **Workflow:** Tiling support, intelligent workspaces, workspace overview
+- **Customization:** Growing ecosystem with focus on usability
+- **Experience:** Innovative desktop environment with forward-thinking design
 
 **Availability:** not offered by the installer — add it after installing via **Welcome** → **Setup** → **Switch desktop** (see [Which ISO to Download](/getting-started/which-iso#pick-a-desktop-environment)).
 
-> 💡 **Tip:** Hyprland is perfect if you want a modern tiling workflow with beautiful animations already dialed in.
+> ⚠️ **Note:** COSMIC is in early development by System76. The PikaOS COSMIC edition may be experimental and subject to change.
+
+# Zoolander - PikaOS Native Compositor {#zoolander---pikaos-native-compositor}
+
+**Best for:** Users who want the window manager developed in-house for PikaOS, configured entirely in Lua.
+
+- **Philosophy:** Built from scratch on Zooland, PikaOS's own compositor library with its own Wayland wire implementation
+- **Workflow:** Tiling, scrolling, floating and spatial layouts, configured in a single Lua file that reloads on save
+- **Customization:** Extensive built-in effects, GLSL shaders, switchers and accessibility options; runs alongside Otter Shell for bar, launcher and notifications
+- **Experience:** Vulkan 1.3 rendering, HDR, variable refresh rate, fullscreen tearing and crash recovery built in
+
+**Availability:** included on both the Full and Minimal ISOs, and the default session. Switch to it anytime via **Welcome** → **Setup** → **Switch desktop**.
+
+> 💡 **Tip:** Zoolander is the only edition maintained by the PikaOS team itself — see the [official Zoolander documentation](https://docs.otter-shell.org/zoolander/overview) for the full feature list.
 
 # Niri - Scrollable Tiling {#niri---scrollable-tiling}
 
@@ -75,18 +75,31 @@ The desktop environment determines your graphical interface and workflow style. 
 
 > 💡 **Tip:** Niri is ideal if you want to experiment with a unique tiling approach and learn by using it.
 
-# COSMIC - Modern Rust Desktop {#cosmic---modern-rust-desktop}
+# Hyprland - Polished Tiling {#hyprland---polished-tiling}
 
-**Best for:** Users who want innovation and a unique desktop experience built from the ground up.
+**Best for:** Keyboard-first users who want modern aesthetics without manual configuration.
 
-- **Philosophy:** Built in Rust, designed for productivity and modern workflows
-- **Workflow:** Tiling support, intelligent workspaces, workspace overview
-- **Customization:** Growing ecosystem with focus on usability
-- **Experience:** Innovative desktop environment with forward-thinking design
+- **Philosophy:** Dynamic tiling with motion and flexibility
+- **Workflow:** Keyboard-driven, window auto-arrangement
+- **Customization:** Pre-configured but fully customizable via Lua scripts
+- **Experience:** Modern, animated tiling window manager
 
 **Availability:** not offered by the installer — add it after installing via **Welcome** → **Setup** → **Switch desktop** (see [Which ISO to Download](/getting-started/which-iso#pick-a-desktop-environment)).
 
-> ⚠️ **Note:** COSMIC is in early development by System76. The PikaOS COSMIC edition may be experimental and subject to change.
+> 💡 **Tip:** Hyprland is perfect if you want a modern tiling workflow with beautiful animations already dialed in.
+
+# Mango - Lightweight Tiling {#mango---lightweight-tiling}
+
+**Best for:** People who want a lean tiling desktop with little else on the screen.
+
+- **Philosophy:** Built on dwl and wlroots, keeping the lightweight, fast-build philosophy while adding day-to-day features without the bloat
+- **Workflow:** Tiling with tags instead of workspaces, each tag keeping its own layout; keyboard-driven
+- **Customization:** Configured with a dwl-style config file; runs alongside Otter Shell for bar, launcher and notifications
+- **Experience:** Lean and fast, with excellent Xwayland support for running X11 apps
+
+**Availability:** not offered by the installer — add it after installing via **Welcome** → **Setup** → **Switch desktop** (see [Which ISO to Download](/getting-started/which-iso#pick-a-desktop-environment)).
+
+> 💡 **Tip:** Mango is ideal if you want almost nothing between you and your windows — the lightest tiling edition PikaOS offers.
 
 # Converting Between Editions {#converting-between-editions}
 

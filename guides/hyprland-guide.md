@@ -4,9 +4,7 @@
 
 Hyprland is a dynamic tiling Wayland compositor included in PikaOS. This guide covers essential keybindings, configuration tips, and customization options.
 
----
-
-## Default Keybindings {#default-keybindings}
+# Default Keybindings {#default-keybindings}
 
 | Key Combination | Action |
 | :--- | :--- |
@@ -20,11 +18,11 @@ Hyprland is a dynamic tiling Wayland compositor included in PikaOS. This guide c
 
 > 💡 **Tip:** View all available keybindings in `~/.config/hypr/keybinds.conf`. Many more are configured beyond the essential ones listed above.
 
----
+# Configuration Tips {#configuration-tips}
 
-## Configuration Tips {#configuration-tips}
+These settings cover the most common Hyprland customizations.
 
-### Disable Welcome App on Boot {#disable-welcome-app-on-boot}
+# Disable Welcome App on Boot {#disable-welcome-app-on-boot}
 
 To prevent the PikaOS Welcome app from launching automatically:
 
@@ -33,14 +31,14 @@ To prevent the PikaOS Welcome app from launching automatically:
 
 > 💡 **Tip:** Use a text editor like nano or vim to edit configuration files in the terminal.
 
-### NVIDIA users {#nvidia-users-non-nvidia-iso}
+# NVIDIA users {#nvidia-users-non-nvidia-iso}
 
 If you're using an NVIDIA GPU, you may need to adjust environment variables:
 
 1. Open `~/.config/hypr/env.conf`
 2. Remove or comment out the **NVIDIA-specific section** at the bottom once booted into your installed system
 
-### Display Configuration {#display-configuration}
+# Display Configuration {#display-configuration}
 
 Set your monitor resolutions and scaling factors in:
 
@@ -48,39 +46,40 @@ Set your monitor resolutions and scaling factors in:
 
 > 💡 **Tip:** Common settings include resolution, refresh rate, and scale factor for high-DPI displays.
 
-### Customize Pikabar Settings {#customize-pikabar-settings}
+# Customize Pikabar Settings {#customize-pikabar-settings}
 
 Modify weather location or temperature units (imperial/Metric):
 
 1. Edit `~/.config/pikabar/config.json`
 2. Adjust the appropriate fields for your region preferences
 
----
-
-## Modifying Pikabar Safely {#modifying-pikabar-safely}
+# Modifying Pikabar Safely {#modifying-pikabar-safely}
 
 **Pikabar is designed to receive updates without requiring manual intervention.** However, if you need deep customization, follow this approach:
 
-### Safe Customization Method {#safe-customization-method}
+# Safe Customization Method {#safe-customization-method}
 
 1. **Copy base configuration:**
+
    ```bash
    cp -r /usr/share/pikabar ~/.config/quickshell
    ```
 
 2. **Update exec.conf** to use quickshell instead of pikabar:
+
    Edit `~/.config/hypr/exec.conf` and replace the pikabar startup command with quickshell.
 
 3. **Customize your copy:**
+
    All modifications are now in `~/.config/quickshell` and won't be overwritten by updates.
 
 > ⚠️ **Warning:** Directly modifying files in `/usr/share/pikabar` will cause issues during system updates. Always use the user configuration directory instead.
 
----
+# Troubleshooting {#troubleshooting}
 
-## Troubleshooting {#troubleshooting}
+If Hyprland fails to start, work through the checks below.
 
-### Hyprland Won't Start? {#hyprland-wont-start}
+# Hyprland Won't Start? {#hyprland-wont-start}
 
 Check for configuration errors:
 
@@ -92,7 +91,7 @@ hyprctl --batch "-e reload"
 journalctl -xe | grep hyprland
 ```
 
-### Pikabar Not Showing? {#pikabar-not-showing}
+# Pikabar Not Showing? {#pikabar-not-showing}
 
 Verify the process is running:
 

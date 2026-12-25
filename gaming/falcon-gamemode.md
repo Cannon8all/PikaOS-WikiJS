@@ -6,9 +6,7 @@ Falcon is a lightweight command-line utility designed to optimize game performan
 
 It works by managing CPU core affinity and system power profiles when launching applications.
 
----
-
-## Features {#features}
+# Features {#features}
 
 - Automatically detects and assigns optimal CPU cores
 - Manages power profiles for better performance
@@ -16,9 +14,7 @@ It works by managing CPU core affinity and system power profiles when launching 
 - Configurable core selection strategies
 - Custom core assignment options
 
----
-
-## Usage {#usage}
+# Usage {#usage}
 
 When used in Steam game cmd line options:
 
@@ -48,13 +44,11 @@ If you want to use it in Heroic launcher, check the configuration below.
 
 ![Falcon setup in the Heroic launcher](/heroic.png)
 
----
-
-## Configuration {#configuration}
+# Configuration {#configuration}
 
 The configuration file is stored at ` ~/.config/falcon/config.json`
 
-### Configuration options {#configuration-options}
+# Configuration options {#configuration-options}
 
 ```jsonc
 {
@@ -68,19 +62,19 @@ The configuration file is stored at ` ~/.config/falcon/config.json`
 }
 ```
 
-### Core Selection Strategies {#core-selection-strategies}
+# Core Selection Strategies {#core-selection-strategies}
 
 **HighestFreq:** Selects cores with the highest frequency capability (default)
 
 **Sequential:** Selects cores in sequential order
 
-### AMD-Specific Features {#amd-specific-features}
+# AMD-Specific Features {#amd-specific-features}
 
 On AMD systems, Falcon automatically detects what cores the system prefers, this could be ones with higher frequency or ones with extra cache.
 
 For non-AMD systems or when force_lscpu is true, it falls back to lscpu for core frequency detection and uses that to rank the cores instead.
 
-### Thread Count Defaults {#thread-count-defaults}
+# Thread Count Defaults {#thread-count-defaults}
 
 When override_thread_count is false, Falcon uses these defaults for AMD CPUs:
 
@@ -91,17 +85,13 @@ When override_thread_count is false, Falcon uses these defaults for AMD CPUs:
 
 For Intel CPUs if the CPU has P and E cores then Falcon will put the process on the P cores.
 
----
-
-## Requirements {#requirements}
+# Requirements {#requirements}
 
 - A Linux system
 - powerprofilesctl for power profile management
 - taskset for CPU affinity management
 
----
-
-## How It Works {#how-it-works}
+# How It Works {#how-it-works}
 
 1. Loads configuration from ` ~/.config/falcon/config.json`
 2. Detects available CPU cores and their frequencies/preference
@@ -109,8 +99,6 @@ For Intel CPUs if the CPU has P and E cores then Falcon will put the process on 
 4. Sets power profile to performance mode (if enabled)
 5. Launches the specified command with CPU affinity set to selected cores
 
----
-
-## Source {#source}
+# Source {#source}
 
 Falcon is written in the [Zig](https://ziglang.org/) programming language and the source can be found on our [git here](https://git.pika-os.com/general-packages/falcon/src/branch/main/falcon).

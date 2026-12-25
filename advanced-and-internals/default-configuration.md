@@ -1,4 +1,4 @@
-## Configuration Changes {#configuration-changes}
+# Configuration Changes {#configuration-changes}
 
 - fish configured to source /etc/profile
 - All desktop environments configured with mouse acceleration off by default.

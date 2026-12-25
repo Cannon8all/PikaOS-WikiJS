@@ -4,4 +4,3 @@ Browse the pages in this section.
 - [Documentation Guidelines](/getting-involved/documentation-guidelines)
 - [Translate with Weblate](/getting-involved/translate-weblate)
 - [Feedback & Suggestions](/getting-involved/feedback)
-

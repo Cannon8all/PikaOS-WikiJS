@@ -4,13 +4,11 @@
 
 > ℹ️ **Overview:** The PikaOS Kernel Manager is a system utility that provides comprehensive information about your current kernel version, scheduling system, and available updates. It also displays the latest stable kernel version and allows easy switching between kernels and schedulers for performance tuning or hardware compatibility.
 
----
-
-## Main Page {#main-page}
+# Main Page {#main-page}
 
 ![The PikaOS Kernel Manager main page](/kernel-manager-main-page.png)
 
-### Version Information {#version-information}
+# Version Information {#version-information}
 
 | Display Element           | Description                                                         | Status Indicator                      |
 |:------------------------- |:-------------------------------------------------------------------:|:------------------------------------- |
@@ -19,17 +17,17 @@
 | **Running Kernel**        | Full kernel identifier with OS-specific build (e.g., 6.15.0-pikaos) | Always displayed                      |
 | **Running Sched**         | Active scheduler framework (e.g., `sched_ext: lawd`)                | Always displayed                      |
 
----
-
-## Kernel Version Page {#kernel-version-page}
+# Kernel Version Page {#kernel-version-page}
 
 This screen displays all available kernel packages that can be installed on PikaOS, including version details and installation status.
 
 ![The Kernel Version page with available kernel packages](/kernel-manager-kernel-version-page.png)
 
-### Interface Elements {#interface-elements}
+# Interface Elements {#interface-elements}
 
-#### Kernel Package Entry Format {#kernel-package-entry-format}
+Each installed kernel is shown as an entry; this explains what its parts mean.
+
+## Kernel Package Entry Format {#kernel-package-entry-format}
 
 Each kernel version shows:
 
@@ -49,7 +47,7 @@ Status Indicator (✔)
 - **Package Name:** `linux-image-6.15.0-pikaos` (installable via package manager)
 - **Status Indicator:** ✔ (available for installation)
 
-### Status Indicators {#status-indicators}
+# Status Indicators {#status-indicators}
 
 | Symbol             | Meaning          | Description                   |
 |:------------------ |:----------------:|:----------------------------- |
@@ -57,14 +55,14 @@ Status Indicator (✔)
 | **✔** (standalone) | Available        | Ready to install              |
 | *No indicator*     | —                | Not available in repositories |
 
-### Kernel Types {#kernel-types}
+# Kernel Types {#kernel-types}
 
 | Type                   | Examples                           | Use Case                                 |
 |:---------------------- |:----------------------------------:|:---------------------------------------- |
 | **Stable Kernels**     | 6.14.5, 6.15.0 (non-"rc" versions) | Production systems, maximum stability    |
 | **Testing/RC Kernels** | 6.15.0-rc5, 6.15.0-rc6             | Testing new features, development builds |
 
-### Usage Recommendations {#usage-recommendations}
+# Usage Recommendations {#usage-recommendations}
 
 | Goal                              | Recommendation                                                 |
 |:--------------------------------- |:-------------------------------------------------------------- |
@@ -75,26 +73,24 @@ Status Indicator (✔)
 
 > ⚠️ **Warning:** RC kernels may offer newer features but could be less stable than release versions.
 
----
-
-## SCX Scheduler Page {#scx-scheduler-page}
+# SCX Scheduler Page {#scx-scheduler-page}
 
 This screen allows configuration of the Sched-Ext (SCX) scheduler, which replaces the default Linux kernel scheduler for optimized performance.
 
 ![The SCX Scheduler configuration page](/kernel-manager-scx-page.png)
 
-### Current Scheduler Status {#current-scheduler-status}
+# Current Scheduler Status {#current-scheduler-status}
 
 Displays the active scheduler: `sched_ext: lavd`
 
-### Scheduler Selection Options {#scheduler-selection-options}
+# Scheduler Selection Options {#scheduler-selection-options}
 
 | Option                                 | Description                              |
 |:-------------------------------------- |:---------------------------------------- |
 | **Disable SCX**                      | Revert to default Linux BORE scheduler |
 | **Enable SCX with Custom Scheduler** | Use extended scheduler framework         |
 
-### Scheduler Mode Selection {#scheduler-mode-selection}
+# Scheduler Mode Selection {#scheduler-mode-selection}
 
 When a scheduler is selected, the interface displays:
 
@@ -106,7 +102,7 @@ When a scheduler is selected, the interface displays:
 | **Multimedia Mode** | Optimized for audio processing and multimedia applications                                                         | Media workloads     |
 | **Gaming Mode**     | Prioritizes P-cores on Intel CPUs<br>Optimizes Ryzen X3D cache-dense CCDs<br>General high-performance tuning | Gaming performance  |
 
-### Scheduler Flags {#scheduler-flags}
+# Scheduler Flags {#scheduler-flags}
 
 Displays active tuning flags (e.g., `m performance`) for fine-grained control.
 

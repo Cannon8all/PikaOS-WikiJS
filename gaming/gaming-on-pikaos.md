@@ -1,8 +1,6 @@
 PikaOS ships with the latest graphics drivers out of the box. Your GPU is ready for gaming from the first boot.
 
----
-
-## Quick Start {#quick-start}
+# Quick Start {#quick-start}
 
 Install all essential gaming tools:
 
@@ -13,8 +11,6 @@ pikman i pika-gameutils-meta
 > 💡 **Tip:** You can also install this package via the **PikaOS Welcome** app.
 
 This preinstalls launchers and utilities including Steam, Heroic, Lutris, ProtonPlus, GOverlay, MangoHud, and Gamescope.
-
----
 
 # Which Proton Version Should I Use? {#which-proton-version-should-i-use}
 
@@ -28,7 +24,7 @@ This preinstalls launchers and utilities including Steam, Heroic, Lutris, Proton
 
 To choose a version for one game in Steam: right-click the game, select **Properties → Compatibility**, tick **Force the use of a specific Steam Play compatibility tool**, then pick from the list.
 
-### Community Proton Builds {#community-proton-builds}
+## Community Proton Builds {#community-proton-builds}
 
 Community builds add extra features and fixes that Valve's Proton doesn't have yet. They are made by volunteers and are not supported by Valve.
 
@@ -44,7 +40,7 @@ Made by GloriousEggroll and based on Valve's Proton. Known features:
 
 The most widely used community build.
 
-#### Proton-CachyOS {#proton-cachyos}
+### Proton-CachyOS {#proton-cachyos}
 
 Made by the CachyOS team and based on Proton Experimental. Adds:
 
@@ -78,8 +74,6 @@ Many of Proton-CachyOS's and Proton-GE's Wayland improvements originate here. Ch
 | Want native Wayland or HDR | **Proton-EM** |
 
 > ⚠️ **Note:** FSR 4 support in Proton-CachyOS is experimental and may change between releases. Verify game compatibility before relying on it.
-
----
 
 # Proton Launch Commands {#proton-launch-commands}
 
@@ -203,8 +197,6 @@ To run a game on the dedicated AMD GPU instead of the integrated one:
 DRI_PRIME=1 %command%
 ```
 
----
-
 # Gamescope {#gamescope}
 
 Gamescope runs the game inside its own small window or fullscreen session. It's useful for fixing resolution or scaling problems, capping the framerate, and upscaling.
@@ -237,6 +229,8 @@ The `--` separates Gamescope's options from the game. Everything before it is fo
 
 ## Examples {#examples}
 
+Common gamescope invocations you can copy and adapt:
+
 ### Example: 1080p Upscaling {#example-1080p-upscaling}
 
 ```bash
@@ -260,8 +254,6 @@ gamescope -W 2560 -H 1440 -b --force-grab-cursor --mangoapp -- %command%
 ```bash
 gamescope -W 2560 -H 1440 -r 60 -f -- %command%
 ```
-
----
 
 # Steam Shader Pre-caching {#steam-shader-pre-caching}
 
@@ -312,8 +304,6 @@ __GL_SHADER_DISK_CACHE_SIZE=12000000000
 
 Save with `Ctrl + O`, press `Enter`, then exit nano with `Ctrl + X`. Log out and back in for the change to apply.
 
----
-
 # falcond Performance Daemon {#falcond-performance-daemon}
 
 falcond is PikaOS's profile-based gaming performance daemon. It runs quietly in the background, notices when you start a game, and applies the right performance settings for that game. You can make your own profiles and tweak settings by hand for each title.
@@ -337,9 +327,9 @@ A selection of popular profiles is already included, like the Proton profile tha
 - **Device modes:** Profiles for desktops, handhelds, HTPCs, and more
 - **Low overhead:** Uses very few system resources
 
----
-
 # Troubleshooting Proton {#troubleshooting-proton}
+
+Most Proton issues are diagnosed from logs, so start by capturing them.
 
 ## Capturing and Sharing Proton Logs {#capturing-and-sharing-proton-logs}
 

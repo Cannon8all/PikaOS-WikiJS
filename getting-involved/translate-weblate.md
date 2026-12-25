@@ -4,20 +4,18 @@
 
 PikaOS on Weblate to make the distribution accessible to speakers worldwide! Your translations directly impact user experience and grow our global community.
 
----
-
-## Why Contribute Translations? {#why-contribute-translations}
+# Why Contribute Translations? {#why-contribute-translations}
 
 - **Global Accessibility**: Remove language barriers for users worldwide
 - **Community Growth**: Welcome new users from different linguistic backgrounds
 - **Inclusivity**: Make PikaOS truly welcoming for everyone, everywhere
 - **Quality Improvement**: Native speakers catch nuances and cultural context
 
----
+# Quick Start Guide {#quick-start-guide}
 
-## Quick Start Guide {#quick-start-guide}
+Get started translating in a few minutes:
 
-### Step 1: Visit Weblate Project {#step-1-visit-weblate-project}
+# Step 1: Visit Weblate Project {#step-1-visit-weblate-project}
 
 Open our Weblate instance: [hosted.weblate.org/projects/pikaos](https://hosted.weblate.org/projects/pikaos/)
 
@@ -25,9 +23,7 @@ Open our Weblate instance: [hosted.weblate.org/projects/pikaos](https://hosted.w
 
 ![The PikaOS project components on Weblate](/weblate-components.png)
 
----
-
-### Step 2: Select Component Type {#step-2-select-component-type}
+# Step 2: Select Component Type {#step-2-select-component-type}
 
 Choose what you want to translate:
 
@@ -39,11 +35,10 @@ Choose what you want to translate:
 
 ![Selecting a component type, e.g. GUI Applications](/weblate-subcomponents.png)
 
----
-
-### Step 3: Choose Sub-component {#step-3-choose-sub-component}
+# Step 3: Choose Sub-component {#step-3-choose-sub-component}
 
 Select the specific application or documentation set. For example:
+
 - **PikaOS Welcome** — Main welcome application
 - **Device Manager** — Hardware configuration tool
 - **Wiki Documentation** — All wiki pages in your language
@@ -52,11 +47,10 @@ Select the specific application or documentation set. For example:
 
 ![Selecting a sub-component, e.g. Pika Device Manager](/weblate-subcomponents.png)
 
----
-
-### Step 4: Select Your Language {#step-4-select-your-language}
+# Step 4: Select Your Language {#step-4-select-your-language}
 
 **For New Languages:**
+
 1. Click "Add new translation" or "Start new translation"
 2. Choose your language from the dropdown
 3. Review project guidelines for that component
@@ -66,15 +60,14 @@ Select the specific application or documentation set. For example:
 ![Choosing the language](/weblate-start-new1.png)
 
 **For Existing Languages:**
+
 1. Browse the available languages list
 2. Click on a language with progress below 100%
 3. See untranslated strings ready for review
 
 ![Contributing to an existing language](/weblate-contribute-to-existing.png)
 
----
-
-### Step 5: Find Untranslated Strings {#step-5-find-untranslated-strings}
+# Step 5: Find Untranslated Strings {#step-5-find-untranslated-strings}
 
 Navigate to the **Untranslated** tab to see strings needing translation:
 
@@ -86,30 +79,31 @@ Navigate to the **Untranslated** tab to see strings needing translation:
 
 *Tip*: Start with strings marked as "high priority" or frequently used.
 
----
-
-### Step 6: Translate & Save {#step-6-translate--save}
+# Step 6: Translate & Save {#step-6-translate--save}
 
 **Translation Process:**
+
 1. Click on an untranslated string to open the editor
 2. Review context and source English text — the **Other languages** tab shows how English (source) and other translators rendered the string
 
    ![Looking up how other languages translated the string](/weblate-lookup-other-lang.png)
+
 3. Write your translation in the provided field
 4. Check for proper formatting (see Guidelines below)
 
 **Saving Options:**
+
 - **Save**: Submit without moving to next string
 - **Save and continue**: Submit and jump to next untranslated string
 - **Skip**: Move past this string for later
 
 ![Writing the translation and saving it](/weblate-save.png)
 
----
+# Translation Guidelines {#translation-guidelines}
 
-## Translation Guidelines {#translation-guidelines}
+Keep formatting intact so strings render correctly.
 
-### Preserving Formatting {#preserving-formatting}
+# Preserving Formatting {#preserving-formatting}
 
 Always maintain the original structure of strings:
 
@@ -120,9 +114,7 @@ Always maintain the original structure of strings:
 | **Spaces** | ` PikaOS Welcome` | ` Bienvenido de PikaOS` | `Bienvenido de PikaOS` |
 | **Symbols** | `⚠️ Warning!` | `⚠️ ¡Advertencia!` | `¡Cuidado! ⚠️` |
 
----
-
-### Common Pitfalls to Avoid {#common-pitfalls-to-avoid}
+# Common Pitfalls to Avoid {#common-pitfalls-to-avoid}
 
 - **Removing formatting markers**: Keep all brackets, code blocks, and symbols  
 - **Changing capitalization**: Match the original's capital style  
@@ -130,16 +122,17 @@ Always maintain the original structure of strings:
 - **Altering line breaks**: Keep multi-line strings intact  
 - **Translating variables**: Leave `{variable}` placeholders unchanged  
 
----
+# Translation Best Practices {#translation-best-practices}
 
-## Translation Best Practices {#translation-best-practices}
+Context prevents mistranslations; read these notes first.
 
-### Context Matters {#context-matters}
+# Context Matters {#context-matters}
+
 - **Read the full sentence**: Understand how the string is used
 - **Check screenshots**: Some components show preview images
 - **Review comments**: Translators may add helpful notes
 
-### Quality Checks {#quality-checks}
+# Quality Checks {#quality-checks}
 
 Before submitting:
 ✅ Read your translation aloud in the target language  
@@ -147,9 +140,7 @@ Before submitting:
 ✅ Ensure technical terms match existing translations  
 ✅ Check for proper punctuation (especially question marks!)  
 
----
-
-## Translation Review Process {#translation-review-process}
+# Translation Review Process {#translation-review-process}
 
 1. **Submit Translation**: Save your work to Weblate
 2. **Community Review**: Other translators review suggestions
@@ -159,9 +150,7 @@ Before submitting:
 
 **Typical timeline:** 1-7 days from submission to approval
 
----
-
-## Pro Tips for Translators {#pro-tips-for-translators}
+# Pro Tips for Translators {#pro-tips-for-translators}
 
 > 💡 **Tip:** Start with short strings (under 20 words) to build confidence before tackling longer documentation.
 
@@ -169,34 +158,33 @@ Before submitting:
 
 > 💡 **Tip:** Join language-specific teams or channels for peer support and terminology discussions.
 
----
-
-## Track Your Impact {#track-your-impact}
+# Track Your Impact {#track-your-impact}
 
 Monitor your contributions:
+
 - **Personal Stats**: View your contribution count on Weblate profile
 - **Language Progress**: See how much of the project is translated in your language
 - **Community Recognition**: Top contributors featured in release notes
 
 *Example:* If you've translated 500 strings for Spanish, your name appears as a top contributor!
 
----
+# Collaboration Features {#collaboration-features}
 
-## Collaboration Features {#collaboration-features}
+Weblate's collaboration tools keep translators in sync.
 
-### Discussion Threads {#discussion-threads}
+# Discussion Threads {#discussion-threads}
+
 - Ask questions about ambiguous strings
 - Discuss terminology choices with other translators
 - Get clarification from project maintainers
 
-### Translation Memory {#translation-memory}
+# Translation Memory {#translation-memory}
+
 - Reuse approved translations for similar strings
 - Maintain consistency across different components
 - Speed up your translation workflow
 
----
-
-## Troubleshooting {#troubleshooting}
+# Troubleshooting {#troubleshooting}
 
 | Issue | Solution |
 | :--- | :--- |

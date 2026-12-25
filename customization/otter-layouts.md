@@ -1,14 +1,14 @@
-Otter Shell is the default desktop shell for the PikaOS window-manager editions: Zoolander, Niri, Hyprland and Mango. As part of the system's desktop customization tools it ships with the Desktop Layout picker, which lets users instantly switch between complete interface styles without manually configuring bars, docks or extensions. This page documents every layout the picker offers.
+Otter Shell is the default desktop shell for the PikaOS window-manager editions: Zoolander, Niri, Hyprland and Mango.
+
+As part of the system's desktop customization tools it ships with the Desktop Layout picker, which lets users instantly switch between complete interface styles without manually configuring bars, docks or extensions. This page documents every layout the picker offers.
 
 ![Otter Shell Desktop Layout picker in the PikaOS settings](/screenshots/otter_layout_pika.png)
 
----
-
-## Purpose {#purpose}
+# Purpose {#purpose}
 
 PikaOS includes Otter Layouts to give users immediate control over how their desktop looks and behaves on window-manager editions. Whether someone prefers a single bar across the top, a classic taskbar along the bottom, or a dock down one side, the tool makes it possible with a single selection.
 
-### How It Works in PikaOS {#how-it-works-in-pikaos}
+## How It Works in PikaOS {#how-it-works-in-pikaos}
 
 The Desktop Layout picker is part of Otter Shell's settings. When a layout is selected, Otter Shell applies a curated arrangement of bars, docks and taskbars. These adjustments include:
 
@@ -18,7 +18,7 @@ The Desktop Layout picker is part of Otter Shell's settings. When a layout is se
 
 The change takes effect straight away — no logout or shell restart is required.
 
-### Available Layouts {#available-layouts}
+## Available Layouts {#available-layouts}
 
 The exact selection may vary by release, but the picker currently includes:
 
@@ -34,29 +34,25 @@ The exact selection may vary by release, but the picker currently includes:
 
 Each layout is preconfigured to provide a complete and polished experience.
 
----
+# Why PikaOS Includes It by Default {#why-pikaos-includes-it-by-default}
 
-## Why PikaOS Includes It by Default {#why-pikaos-includes-it-by-default}
-
-### Immediate Familiarity (Familiar Feel) {#immediate-familiarity-familiar-feel}
+## Immediate Familiarity (Familiar Feel) {#immediate-familiarity-familiar-feel}
 
 Users coming from Windows or macOS can choose a layout that feels natural right away, reducing the learning curve when switching to Linux.
 
-### Reduced Setup Time (Quick Start) {#reduced-setup-time-quick-start}
+## Reduced Setup Time (Quick Start) {#reduced-setup-time-quick-start}
 
 There is no need to manually configure bars or docks. Everything works out of the box.
 
-### Consistency and Reliability (Stable System) {#consistency-and-reliability-stable-system}
+## Consistency and Reliability (Stable System) {#consistency-and-reliability-stable-system}
 
 Layouts are tested and maintained as part of the PikaOS ecosystem, ensuring compatibility with system updates.
 
-### Customization Without Complexity (Safe Experimentation) {#customization-without-complexity-safe-experimentation}
+## Customization Without Complexity (Safe Experimentation) {#customization-without-complexity-safe-experimentation}
 
 Users can experiment freely without worrying about breaking their desktop configuration. Layouts provide safe experimentation.
 
----
-
-## Limitations and Important Notes {#limitations-and-important-notes}
+# Limitations and Important Notes {#limitations-and-important-notes}
 
 Before switching layouts, be aware of these notes:
 

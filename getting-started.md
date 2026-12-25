@@ -4,4 +4,3 @@ Browse the pages in this section.
 - [PikaOS Desktop Editions Guide](/getting-started/editions)
 - [Which PikaOS ISO Should I Download?](/getting-started/which-iso)
 - [PikaOS BIOS/UEFI Checklist Guide](/getting-started/bios-checklist)
-

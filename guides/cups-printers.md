@@ -4,23 +4,21 @@
 
 **Printers aren't working in PikaOS by default due to security considerations.** This guide explains how to install and configure the CUPS (Common Unix Printing System) printing stack.
 
----
-
-## Problem {#problem}
+# Problem {#problem}
 
 Your printer is not detected, or print jobs fail silently when attempting to print from applications.
 
 ![Printer settings showing the missing CUPS service](/no-cups-service.png)
 
-### Root Cause {#root-cause}
+# Root Cause {#root-cause}
 
 The **`CUPS Printer Stack`** is intentionally excluded from default PikaOS installations due to security concerns and minimal usage patterns in containerized environments. However, it's easily installable for users who need printing functionality.
 
----
+# Solution: Install CUPS Components {#solution-install-cups-components}
 
-## Solution: Install CUPS Components {#solution-install-cups-components}
+Install the CUPS components first; then add the printer by either method.
 
-### Option A: Graphical Interface (Recommended) {#option-a-graphical-interface-recommended}
+# Option A: Graphical Interface (Recommended) {#option-a-graphical-interface-recommended}
 
 Use your system settings application to add printers through the graphical interface:
 
@@ -32,7 +30,7 @@ Use your system settings application to add printers through the graphical inter
 
 > 💡 **Tip:** Most modern printers will be automatically detected and configured with appropriate drivers.
 
-### Option B: Command Line Installation {#option-b-command-line-installation}
+# Option B: Command Line Installation {#option-b-command-line-installation}
 
 For advanced users or server environments, install all required components via terminal:
 
@@ -41,14 +39,13 @@ pikman install cups cups-filters cups-pk-helper printer-driver-all
 ```
 
 **Components installed:**
+
 - cups - Core printing system daemon and tools
 - `cups-filters` - Filters for various document formats
 - `cups-pk-helper` - PolicyKit helper for privileged operations
 - `printer-driver-all` - Comprehensive driver collection for all printer brands
 
----
-
-## Post-Installation Steps {#post-installation-steps}
+# Post-Installation Steps {#post-installation-steps}
 
 After installing CUPS components:
 
@@ -56,7 +53,7 @@ After installing CUPS components:
 2. Open **Settings → Printers** to add your device
 3. Follow the detection wizard to complete setup
 
-### Verify Installation {#verify-installation}
+# Verify Installation {#verify-installation}
 
 Check that CUPS is running:
 
@@ -66,29 +63,32 @@ systemctl status cups
 
 Expected output should show `active (running)`.
 
----
+# Troubleshooting {#troubleshooting}
 
-## Troubleshooting {#troubleshooting}
+If the printer is still missing, these checks usually locate the problem.
 
-### Printer Still Not Detected? {#printer-still-not-detected}
+# Printer Still Not Detected? {#printer-still-not-detected}
 
 1. **Check USB/Network Connection:**
+
    ```bash
    lsusb  # For USB printers
    ip a   # Verify network connectivity for network printers
    ```
 
 2. **Restart CUPS Service:**
+
    ```bash
    sudo systemctl restart cups
    ```
 
 3. **Check Printer Queue Status:**
+
    ```bash
    lpstat -p
    ```
 
-### Print Jobs Stuck in Queue? {#print-jobs-stuck-in-queue}
+# Print Jobs Stuck in Queue? {#print-jobs-stuck-in-queue}
 
 Clear the print queue:
 

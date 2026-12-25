@@ -7,4 +7,3 @@ Browse the pages in this section.
 - [Kernel Manager — PikaOS System Utility](/system-basics/kernel-manager)
 - [PikaOS - pika-paste CLI Tool](/system-basics/pika-paste)
 - [PikaOS Device Manager — Hardware & Driver Management Tool](/system-basics/pikaos-device-manager)
-

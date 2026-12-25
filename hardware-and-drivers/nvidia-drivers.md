@@ -4,9 +4,7 @@
 
 PikaOS provides comprehensive support for NVIDIA GPUs through multiple driver profiles, making it easy to choose the right configuration for your needs.
 
----
-
-### Select Different NVIDIA Driver Versions {#select-different-nvidia-driver-versions}
+# Select Different NVIDIA Driver Versions {#select-different-nvidia-driver-versions}
 
 PikaOS provides a wide selection of NVIDIA drivers from version 550 onward, including:
 
@@ -15,11 +13,11 @@ PikaOS provides a wide selection of NVIDIA drivers from version 550 onward, incl
 
 This is ideal for users who need older versions for compatibility with specific applications or want to test the newest builds before they become stable.
 
----
+# Important Warnings {#important-warnings}
 
-## Important Warnings {#important-warnings}
+Read these warnings before installing or changing drivers.
 
-### Driver Version Compatibility {#driver-version-compatibility}
+# Driver Version Compatibility {#driver-version-compatibility}
 
 When selecting different NVIDIA driver versions, be aware of these considerations:
 

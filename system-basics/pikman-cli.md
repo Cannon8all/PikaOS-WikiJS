@@ -23,13 +23,11 @@ pikman remove firefox
 pikman upgrade
 ```
 
----
-
-## Usage {#usage}
+# Usage {#usage}
 
 Pikman follows a simple command structure: `pikman <command> [options] [arguments]`
 
-### Basic Commands {#basic-commands}
+# Basic Commands {#basic-commands}
 
 | Command      | Alias | Description                                                   |
 |:------------ |:-----:|:------------------------------------------------------------- |
@@ -43,9 +41,7 @@ Pikman follows a simple command structure: `pikman <command> [options] [argument
 | `upgrades`   | —     | List the available upgrades                                   |
 | `help, h`    | `h`   | Shows a list of commands or help for one command              |
 
----
-
-## Global Options {#global-options}
+# Global Options {#global-options}
 
 Use these flags to install packages from different distributions:
 
@@ -66,11 +62,11 @@ pikman --aur install youtube-music
 pikman --fedora install vim
 ```
 
----
+# Available Commands {#available-commands}
 
-## Available Commands {#available-commands}
+These are the commands you will reach for most often.
 
-### pikman install — Install Packages {#pikman-install--install-packages}
+# pikman install — Install Packages {#pikman-install--install-packages}
 
 Install one or more native PikaOS packages:
 
@@ -78,7 +74,7 @@ Install one or more native PikaOS packages:
 pikman install fish
 ```
 
-### pikman remove — Remove Packages {#pikman-remove--remove-packages}
+# pikman remove — Remove Packages {#pikman-remove--remove-packages}
 
 Remove an installed package:
 
@@ -88,7 +84,7 @@ pikman remove fish
 
 > ⚠️ **Warning:** Use `pikman purge` for a more thorough removal of an application and its dependencies.
 
-### pikman search — Find Packages {#pikman-search--find-packages}
+# pikman search — Find Packages {#pikman-search--find-packages}
 
 Search for available packages:
 
@@ -96,7 +92,7 @@ Search for available packages:
 pikman search fish
 ```
 
-### pikman show — Package Details {#pikman-show--package-details}
+# pikman show — Package Details {#pikman-show--package-details}
 
 Display detailed information about a package:
 
@@ -104,7 +100,7 @@ Display detailed information about a package:
 pikman show firefox
 ```
 
-### pikman upgrade — Upgrade System {#pikman-upgrade--upgrade-system}
+# pikman upgrade — Upgrade System {#pikman-upgrade--upgrade-system}
 
 Upgrade all installed packages to their latest versions:
 
@@ -112,9 +108,7 @@ Upgrade all installed packages to their latest versions:
 pikman upgrade
 ```
 
----
-
-## System Updates {#system-updates}
+# System Updates {#system-updates}
 
 For system-wide updates, use:
 
@@ -124,9 +118,7 @@ pikman update
 
 > 💡 **Best Practice:** Schedule regular updates to keep your system secure and up-to-date with the latest packages.
 
----
-
-## Native Application Management {#native-application-management}
+# Native Application Management {#native-application-management}
 
 Pikman can be used to search for, install, and remove native applications found in its optimized repository.
 
@@ -156,13 +148,11 @@ To remove a package, use the `remove` command:
 pikman remove fish
 ```
 
----
-
-## Container Management {#container-management}
+# Container Management {#container-management}
 
 Pikman allows you to install packages from other distributions using Global Options flags through an implementation of APX. This creates isolated containers for cross-distribution compatibility.
 
-### Creating Your First Container Package {#creating-your-first-container-package}
+# Creating Your First Container Package {#creating-your-first-container-package}
 
 Initialize the container you wish to install a package from:
 
@@ -174,7 +164,7 @@ Pikman will initialize a new container by downloading the appropriate files and 
 
 > 💡 **Tip:** Replace `--aur` with your preferred distribution flag (`--fedora`, `--debian`, etc.).
 
-### Installing Your First Container Package {#installing-your-first-container-package}
+# Installing Your First Container Package {#installing-your-first-container-package}
 
 Ensure you use the exact package name that your container's distribution uses:
 
@@ -184,7 +174,7 @@ pikman --aur install youtube-music
 
 > ⚠️ **Warning:** If the installation fails, verify the exact package name in your target distribution. An incorrect name will cause the installation to fail.
 
-### Exporting to Application Launcher {#exporting-to-application-launcher}
+# Exporting to Application Launcher {#exporting-to-application-launcher}
 
 Make container packages visible in your GUI application launcher:
 
@@ -192,7 +182,7 @@ Make container packages visible in your GUI application launcher:
 pikman --aur export youtube-music
 ```
 
-### Removing from Application Launcher {#removing-from-application-launcher}
+# Removing from Application Launcher {#removing-from-application-launcher}
 
 Remove a package from the launcher without uninstalling it:
 

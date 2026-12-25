@@ -4,28 +4,28 @@
 
 > ℹ️ **Overview:** This guide documents additional tools, meta-packages, and system enhancements included in PikaOS beyond the core installation. These additions provide specialized functionality for gaming, content creation, laptop hardware management, and advanced GPU configurations.
 
----
+# System Tools & Utilities {#system-tools--utilities}
 
-## System Tools & Utilities {#system-tools--utilities}
+PikaOS ships extra system tools beyond stock Debian; these cover the main ones.
 
-### NVIDIA Optimus Support {#nvidia-optimus-support}
+# NVIDIA Optimus Support {#nvidia-optimus-support}
 
 | Tool | Purpose | Usage Context |
 | :--- | :--- | :---: |
 | **`prime-run`** | CLI wrapper to enable Optimus for command-line applications | Run specific apps on dedicated GPU without full session switch |
 | **GPU Selector (KDE Plasma)** | GUI tool for selecting active GPU in multi-GPU systems | KDE Plasma desktop environments with hybrid graphics |
 
-### CPU Scheduler & Performance {#cpu-scheduler--performance}
+# CPU Scheduler & Performance {#cpu-scheduler--performance}
 
 - **scx** — Scalable Linux CPU scheduler included by default
 - **`ananicy-cpp`** — Automatic process priority tuning for better responsiveness
 - **PikaOS Kernel Manager** — GUI interface to change SCX schedulers and kernel parameters
 
----
+# Gaming & Multimedia Packages {#gaming--multimedia-packages}
 
-## Gaming & Multimedia Packages {#gaming--multimedia-packages}
+Meta-packages pull in gaming and multimedia stacks in one command.
 
-### Meta-Packages Available {#meta-packages-available}
+# Meta-Packages Available {#meta-packages-available}
 
 | Package | Contents | Use Case |
 | :--- | :--- | :---: |
@@ -33,17 +33,13 @@
 | **`pika-gaming-meta`** | pika-multimedia-meta, Wine Staging, Steam, Lutris, and more | Complete gaming suite installation |
 | **`pika-multimedia-meta`** | All codecs, GStreamer, VAAPI, VDPAU (64-bit & 32-bit) | Hardware-accelerated media playback across architectures |
 
----
-
-## Developer Tools & Repositories {#developer-tools--repositories}
+# Developer Tools & Repositories {#developer-tools--repositories}
 
 - **OBS GameCapture** — Enhanced screen recording for gaming content
 - **multiatium** — Multi-monitor AMD display management tools
 - **Vulkan Switcher Wrappers (AMD GPUs)** — Simplify Vulkan API selection for different games
 
----
-
-## Laptop Hardware Management {#laptop-hardware-management}
+# Laptop Hardware Management {#laptop-hardware-management}
 
 Device-specific packages for enhanced laptop functionality:
 
@@ -58,11 +54,11 @@ Device-specific packages for enhanced laptop functionality:
 
 > 💡 **Tip:** Most device-specific tools are auto-detected and installed via the PikaOS Device Manager during initial setup.
 
----
+# Legacy Compatibility Package {#legacy-compatibility-package}
 
-## Legacy Compatibility Package {#legacy-compatibility-package}
+Legacy compatibility packages keep older hardware and software working.
 
-### AMDGPU Backlight Blacklist (Optional) {#amdgpu-backlight-blacklist-optional}
+# AMDGPU Backlight Blacklist (Optional) {#amdgpu-backlight-blacklist-optional}
 
 | Feature | Details |
 | :--- | :---: |

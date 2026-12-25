@@ -4,9 +4,7 @@
 
 **Check that your downloaded ISO is complete and uncorrupted before writing it to USB.** This page covers getting the published checksum, generating the local one, and comparing the two. For why this matters, see [Why Verify the ISO?](/installation/prepare-usb#why-verify-the-iso).
 
----
-
-### Step 1: Get the MD5 or SHA-256 hash {#step-1-get-the-published-md5-checksum}
+# Step 1: Get the MD5 or SHA-256 hash {#step-1-get-the-published-md5-checksum}
 
 1. Go to the [official PikaOS download page](https://pika-os.com/#editions)
 2. Click the **MD5** or **SHA-256** link
@@ -16,9 +14,7 @@
 
 *Expected result:* A single line with the hash string — 32 characters for MD5, 64 characters for SHA-256
 
----
-
-### Step 2: Generate the MD5 or SHA-256 from your ISO {#step-2-generate-local-md5-hash}
+# Step 2: Generate the MD5 or SHA-256 from your ISO {#step-2-generate-local-md5-hash}
 
 Open your terminal application and navigate to your download folder, or the folder that has the downloaded PikaOS ISO:
 
@@ -46,9 +42,7 @@ sha256sum filename.iso
 a1b2c3d4e5f6789012345678901234  filename.iso
 ```
 
----
-
-### Step 3: Compare the checksums {#step-3-compare-checksums}
+# Step 3: Compare the checksums {#step-3-compare-checksums}
 
 Compare the string of characters from your terminal with the text obtained in Step 1.
 

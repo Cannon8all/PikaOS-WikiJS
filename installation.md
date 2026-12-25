@@ -6,5 +6,3 @@ Browse the pages in this section.
 - [Verify the PikaOS ISO](/installation/verify-iso)
 - [PikaOS Guided Installation Guide](/installation/guided-install)
 - [PikaOS Post-Installation Setup Guide](/installation/post-install)
-
-

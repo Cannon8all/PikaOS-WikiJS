@@ -6,9 +6,7 @@
 
 ![The PikaOS Device Manager main window](/pikaos-device-manager1.png)
 
----
-
-## One-Click Installs {#one-click-installs}
+# One-Click Installs {#one-click-installs}
 
 The Device Manager simplifies installing and switching between major graphics driver families:
 
@@ -21,13 +19,11 @@ The Device Manager simplifies installing and switching between major graphics dr
 
 ![Advanced Device Profiles — selecting a specific NVIDIA driver version](/pikaos-device-manager.png)
 
----
-
-## Control Device Drivers Easily {#control-device-drivers-easily}
+# Control Device Drivers Easily {#control-device-drivers-easily}
 
 Manage drivers for nearly any device on your system:
 
-### Driver Management Features {#driver-management-features}
+# Driver Management Features {#driver-management-features}
 
 | Action | Description | Use Case |
 | :--- | :---: | :--- |
@@ -38,13 +34,12 @@ Manage drivers for nearly any device on your system:
 
 > 💡 **Tip:** Use the enable/disable feature when troubleshooting unstable hardware. This is especially useful for problematic Wi-Fi cards or other peripheral devices that may cause boot issues.
 
----
-
-## Other Devices {#other-devices}
+# Other Devices {#other-devices}
 
 The left-hand menu lists all detected hardware with associated drivers, providing a comprehensive view of your system's components:
 
-### Supported Device Categories {#supported-device-categories}
+# Supported Device Categories {#supported-device-categories}
+
 - Graphics Cards (GPU)
 - Network Adapters (Wi-Fi/Ethernet)
 - Audio Devices
@@ -54,6 +49,7 @@ The left-hand menu lists all detected hardware with associated drivers, providin
 - And more...
 
 **Management Actions Available:**
+
 1. **Pause** — Temporarily disable a device driver
 2. **Activate** — Re-enable a disabled device
 3. **Inspect** — View detailed hardware and driver information

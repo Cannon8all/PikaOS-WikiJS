@@ -8,4 +8,3 @@ Browse the pages in this section.
 - [LACT - Fix Performance and Stuttering Issues](/common-faults/lact-stuttering)
 - [NVIDIA GTK GSK Renderer Crash Fix](/common-faults/nvidia-gtk-gsk-crash)
 - [Suspend/Wake Up Fix Guide](/common-faults/suspend-wake-fix)
-

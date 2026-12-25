@@ -1,8 +1,8 @@
 # Hyprland Otter Shell {#hyprland-otter-shell}
 
----
+Get Otter Shell running on Hyprland, from install to keybinds.
 
-## Install Otter-Shell {#install-otter-shell}
+# Install Otter-Shell {#install-otter-shell}
 
 Install the core shell.
 
@@ -10,11 +10,11 @@ Install the core shell.
 pikman i otter-shell
 ```
 
-### Backup Configuration {#backup-configuration}
+# Backup Configuration {#backup-configuration}
 
 > Before making changes, back up your existing configuration directory located at: `~/.config/hypr/`
 
-### Deactivate Default Modules {#deactivate-default-modules}
+# Deactivate Default Modules {#deactivate-default-modules}
 
 In `~/.config/hypr/exec.conf` remove or comment out the following lines to disable the default Pikabar/Noctalia-Shell shell components:
 
@@ -25,7 +25,7 @@ In `~/.config/hypr/exec.conf` remove or comment out the following lines to disab
 | `exec-once=swww-daemon` |
 | `exec-once=pikabar` |
 
-### Add the Otter-Shell Autostart Modules {#add-the-otter-shell-autostart-modules}
+# Add the Otter-Shell Autostart Modules {#add-the-otter-shell-autostart-modules}
 
 Add these lines to your `exec.conf` to ensure the Otter-Shell modules start at boot:
 
@@ -45,9 +45,7 @@ Add these lines to your `exec.conf` to ensure the Otter-Shell modules start at b
 | `exec-once=otter-transcribe` | Optional | Speech transcription (needs `otter-shell-extras`) |
 | `exec-once=otter-assist` | Optional | Local AI backend for Otter-Shell Assistant (`otter-shell-extras`) |
 
----
-
-## Configure Keybinds {#configure-keybinds}
+# Configure Keybinds {#configure-keybinds}
 
 Configure your primary navigation and session shortcuts. You can adjust these keys to suit your preference.
 
@@ -55,7 +53,7 @@ The following keybinds can be used as an example.
 
 **Edit** `~/.config/hypr/keybinds.conf`
 
-### Launcher {#launcher}
+# Launcher {#launcher}
 
 **Change**
 
@@ -69,7 +67,7 @@ bind=$mainMod,d,exec,pikabar-launcher
 bind=$mainMod, d, exec, pkill otter-launcher || otter-launcher
 ```
 
-### Logout {#logout}
+# Logout {#logout}
 
 **Add**
 
@@ -77,7 +75,7 @@ bind=$mainMod, d, exec, pkill otter-launcher || otter-launcher
 bind=CTRL ALT, Delete, exec, pkill otter-logout || otter-logout
 ```
 
-### Screenshot {#screenshot}
+# Screenshot {#screenshot}
 
 **Delete** all 5 lines at the bottom of the config from:
 
@@ -99,11 +97,11 @@ This keybind will use **Shift+PrtScn** and save screenshots to the Pictures fold
 bind = SHIFT, Print, exec, otter-screenshot --freeze --output ~/Pictures/screenshot.png
 ```
 
----
+# Notifications and OSD {#notifications-and-osd}
 
-## Notifications and OSD {#notifications-and-osd}
+On-screen feedback settings live here, including the lock-key indicators.
 
-### Capslock and Numlock {#capslock-and-numlock}
+# Capslock and Numlock {#capslock-and-numlock}
 
 **Add**
 
@@ -112,7 +110,7 @@ bindl = , Caps_Lock, exec, otter-osd caps-lock
 bindl = , Num_Lock, exec, otter-osd num-lock
 ```
 
-### Audio {#audio}
+# Audio {#audio}
 
 **Replace the current 3 XF86Audio keybinds**
 
@@ -122,7 +120,7 @@ bindle = , XF86AudioLowerVolume, exec, otter-osd volume-down 5
 bindl = , XF86AudioMute, exec, otter-osd volume-mute-toggle
 ```
 
-### Brightness {#brightness}
+# Brightness {#brightness}
 
 **Replace the current XF86MonBrightness keybinds**
 

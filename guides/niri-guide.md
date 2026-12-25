@@ -4,9 +4,7 @@
 
 Niri is a dynamic tiling Wayland compositor designed for simplicity and elegance. This comprehensive guide covers keybindings, configuration, installation, and customization options.
 
----
-
-## Default Keybindings {#default-keybindings}
+# Default Keybindings {#default-keybindings}
 
 | Key Combination | Action |
 | :--- | :--- |
@@ -19,11 +17,11 @@ Niri is a dynamic tiling Wayland compositor designed for simplicity and elegance
 
 > 💡 **Tip:** The full list of keybindings can be found near the bottom of `~/.config/niri/config.kdl`. Some helpful ones will also display on login.
 
----
+# Configuration Guide {#configuration-guide}
 
-## Configuration Guide {#configuration-guide}
+These input and output settings cover the common niri configurations.
 
-### Input Keymap Settings {#input-keymap-settings}
+# Input Keymap Settings {#input-keymap-settings}
 
 **To configure your keyboard layout, edit the following file:**
 
@@ -31,18 +29,19 @@ Niri is a dynamic tiling Wayland compositor designed for simplicity and elegance
 
 Change the `layout` setting from `us` to your preferred locale (e.g., `de`, `fr`, `es`).
 
-### Monitor Configuration {#monitor-configuration}
+# Monitor Configuration {#monitor-configuration}
 
 **Set your monitor resolutions, refresh rates, and scaling factors in:**
 
 `~/.config/niri/config.kdl`
 
 Common settings include:
+
 - Resolution (e.g., `1920x1080`)
 - Refresh rate (e.g., `60Hz`, `144Hz`)
 - Scale factor for high-DPI displays (`scale 1.5` or `scale 2`)
 
-### Pikabar Settings {#pikabar-settings}
+# Pikabar Settings {#pikabar-settings}
 
 **To change weather location or temperature units (imperial/Metric):**
 
@@ -51,36 +50,37 @@ Edit the configuration file:
 
 > 💡 **Tip:** Niri includes extensive customization options in its config file. Explore settings for wallpaper, animations, and behavior tweaks.
 
----
-
-## Modifying Pikabar Safely {#modifying-pikabar-safely}
+# Modifying Pikabar Safely {#modifying-pikabar-safely}
 
 Pikabar is designed to receive updates without requiring manual intervention. However, if you need deep customization, follow this safe approach:
 
-### Safe Customization Method {#safe-customization-method}
+# Safe Customization Method {#safe-customization-method}
 
 1. **Copy base configuration:**
+
    ```
 cp -r /usr/share/pikabar ~/.config/quickshell
 ```
 
 2. **Update Niri config** to use quickshell instead of pikabar:
+
    Edit `~/.config/niri/config.kdl` and replace the pikabar startup command with quickshell.
 
 3. **Customize your copy:**
+
    All modifications are now in `~/.config/quickshell` and won't be overwritten by updates.
 
 > ⚠️ **Warning:** Directly modifying files in `/usr/share/pikabar` will cause issues during system updates. Always use the user configuration directory instead.
 
----
-
-## Converting Existing Installation to Niri {#converting-existing-installation-to-niri}
+# Converting Existing Installation to Niri {#converting-existing-installation-to-niri}
 
 **Note:** Side-by-side installs are not officially supported by the PikaOS team. For the best experience, please use the dedicated **`Niri ISO`**.
 
-### Conversion Steps {#conversion-steps}
+# Conversion Steps {#conversion-steps}
 
-#### Step 1: Create Niri Configuration Directory {#step-1-create-niri-configuration-directory}
+Follow the conversion steps in order to move an existing setup to niri.
+
+## Step 1: Create Niri Configuration Directory {#step-1-create-niri-configuration-directory}
 
 If you don't already have a `~/.config/niri` folder, create one:
 
@@ -90,7 +90,7 @@ mkdir ~/.config/niri
 
 > 💡 **Tip:** You'll find Niri's config.kdl here after installation. This is where all your customizations will be stored.
 
-#### Step 2: Remove Conflicting Settings (If Using Hyprland) {#step-2-remove-conflicting-settings-if-using-hyprland}
+## Step 2: Remove Conflicting Settings (If Using Hyprland) {#step-2-remove-conflicting-settings-if-using-hyprland}
 
 **If you currently use Hyprland, uninstall its settings package to prevent conflicts:**
 
@@ -99,17 +99,17 @@ mkdir ~/.config/niri
 pikman remove pika-hyprland-settings
 ```
 
-#### Step 3: Install Niri Desktop Environment {#step-3-install-niri-desktop-environment}
+## Step 3: Install Niri Desktop Environment {#step-3-install-niri-desktop-environment}
 
 **Execute the following command from the terminal, depending on your GPU type:**
 
-##### Non-NVIDIA Users {#non-nvidia-users}
+### Non-NVIDIA Users {#non-nvidia-users}
 
 ```
 pikman update && pikman install pika-niri-desktop-minimal pika-niri-settings
 ```
 
-##### NVIDIA Users {#nvidia-users}
+### NVIDIA Users {#nvidia-users}
 
 ```
 pikman update && pikman install pika-niri-desktop-minimal pika-niri-settings-nvidia
@@ -117,18 +117,18 @@ pikman update && pikman install pika-niri-desktop-minimal pika-niri-settings-nvi
 
 > ⚠️ **Warning:** Ensure you select the correct package variant for your GPU to avoid display issues.
 
-#### Step 4: Select Niri at Login {#step-4-select-niri-at-login}
+## Step 4: Select Niri at Login {#step-4-select-niri-at-login}
 
 **On reboot, select Niri from the login screen:**
 
 - Look for a small **cog icon** at the bottom right (if prior install was GNOME)
 - Click it and choose **Niri** from the session list
 
----
+# Troubleshooting {#troubleshooting}
 
-## Troubleshooting {#troubleshooting}
+If niri does not start, these checks usually reveal why.
 
-### Niri Doesn't Start After Installation? {#niri-doesnt-start-after-installation}
+# Niri Doesn't Start After Installation? {#niri-doesnt-start-after-installation}
 
 Check for configuration errors:
 
@@ -140,9 +140,10 @@ niri --check-config ~/.config/niri/config.kdl
 journalctl -xe | grep niri
 ```
 
-### Display Issues on NVIDIA GPU? {#display-issues-on-nvidia-gpu}
+# Display Issues on NVIDIA GPU? {#display-issues-on-nvidia-gpu}
 
 Ensure you installed the correct NVIDIA variant:
+
 ```
 pikman install pika-niri-desktop-minimal pika-niri-settings-nvidia
 ```

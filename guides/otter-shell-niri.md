@@ -1,8 +1,8 @@
 # Niri Otter Shell {#niri-otter-shell}
 
----
+Get Otter Shell running on niri, from install to keybinds.
 
-## Install Otter-Shell {#install-otter-shell}
+# Install Otter-Shell {#install-otter-shell}
 
 - First, install the core shell.
 - Install wtype to handle toggling and ensure the On-Screen Display (OSD) functions correctly on Niri.
@@ -12,7 +12,7 @@ pikman i otter-shell
 pikman i wtype
 ```
 
-### Disable Hypridle Service {#disable-hypridle-service}
+# Disable Hypridle Service {#disable-hypridle-service}
 
 To prevent conflicts with Otter-Shell's power management, you must stop, disable, and mask the Hypridle service.
 
@@ -22,11 +22,11 @@ systemctl --user disable --now hypridle.service
 systemctl --user mask hypridle.service
 ```
 
-### Backup Configuration {#backup-configuration}
+# Backup Configuration {#backup-configuration}
 
 > Before making changes, back up your existing configuration file located at: ~/.config/niri/config.kdl
 
-### Deactivate Default Modules {#deactivate-default-modules}
+# Deactivate Default Modules {#deactivate-default-modules}
 
 Edit your ~/.config/niri/config.kdl and remove or comment out the following lines to disable the default Pikabar/Noctalia-Shell shell components:
 
@@ -37,9 +37,7 @@ Edit your ~/.config/niri/config.kdl and remove or comment out the following line
 | spawn-at-startup "/usr/bin/mate-polkit" |
 | spawn-at-startup "systemctl" "--user" "enable" "--now" "hypridle" |
 
----
-
-## Add the Otter-Shell Autostart Modules {#add-the-otter-shell-autostart-modules}
+# Add the Otter-Shell Autostart Modules {#add-the-otter-shell-autostart-modules}
 
 Add these lines to your config.kdl to ensure the Otter-Shell modules start at boot:
 
@@ -61,15 +59,13 @@ Autostart these for a working desktop:
 | spawn-at-startup otter-transcribe | Optional | Speech transcription (needs otter-shell-extras) |
 | spawn-at-startup otter-assist | Optional | Local AI backend for Otter-Shell Assistant (otter-shell-extras) |
 
----
-
-## Configure Keybinds {#configure-keybinds}
+# Configure Keybinds {#configure-keybinds}
 
 Configure your primary navigation and session shortcuts. You can adjust these keys to suit your preference.
 
 The following keybinds can be used as an example.
 
-### Launcher {#launcher}
+# Launcher {#launcher}
 
 > Adjust the Pikabar or noctalia app launcher with the new otter-launcher keybind
 
@@ -77,37 +73,35 @@ The following keybinds can be used as an example.
 Mod+D { spawn "sh" "-c" "pkill otter-launcher || otter-launcher"; }
 ```
 
-### `Otter-Logout` {#otter-logout}
+# `Otter-Logout` {#otter-logout}
 
 ```kdl
 Ctrl+Alt+Delete { spawn "otter-logout"; }
 ```
 
-### `Otter-Lock` {#otter-lock}
+# `Otter-Lock` {#otter-lock}
 
 ```kdl
 Mod+Alt+L allow-when-locked=true { spawn "sh" "-c" "otter-lock"; }
 ```
 
----
-
-## `Otter-OSD` {#otter-osd}
+# `Otter-OSD` {#otter-osd}
 
 Add the following keybinds to manage system indicators and media controls:
 
-### CapsLock {#capslock}
+# CapsLock {#capslock}
 
 ```kdl
 Caps_Lock allow-when-locked=true { spawn "sh" "-c" "otter-osd caps-lock && wtype -k Caps_Lock"; }
 ```
 
-### NumLock {#numlock}
+# NumLock {#numlock}
 
 ```kdl
 Num_Lock allow-when-locked=true { spawn "sh" "-c" "otter-osd num-lock && wtype -k Num_Lock"; }
 ```
 
-### Audio {#audio}
+# Audio {#audio}
 
 ```kdl
 XF86AudioRaiseVolume allow-when-locked=true { spawn "otter-osd" "volume-up" "5"; }
@@ -115,14 +109,14 @@ XF86AudioLowerVolume allow-when-locked=true { spawn "otter-osd" "volume-down" "5
 XF86AudioMute allow-when-locked=true { spawn "otter-osd" "volume-mute-toggle"; }
 ```
 
-### Brightness {#brightness}
+# Brightness {#brightness}
 
 ```kdl
 XF86MonBrightnessUp allow-when-locked=true { spawn "sh" "-c" "brightnessctl set +5% && otter-osd brightness-up"; }
 XF86MonBrightnessDown allow-when-locked=true { spawn "sh" "-c" "brightnessctl set 5%- && otter-osd brightness-down"; }
 ```
 
-### Mediakeys {#mediakeys}
+# Mediakeys {#mediakeys}
 
 ```kdl
 XF86AudioPlay allow-when-locked=true { spawn "playerctl" "play-pause"; }
@@ -131,9 +125,7 @@ XF86AudioPrev allow-when-locked=true { spawn "playerctl" "previous"; }
 XF86AudioStop allow-when-locked=true { spawn "playerctl" "stop"; }
 ```
 
----
-
-## Wallpaper and Background Blur {#wallpaper-and-background-blur}
+# Wallpaper and Background Blur {#wallpaper-and-background-blur}
 
 To ensure the wallpaper layer and overview blur render correctly, adjust the layer rule like this:
 

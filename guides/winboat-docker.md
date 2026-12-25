@@ -1,6 +1,8 @@
 # Winboat Docker {#winboat-docker}
 
-## Pre-Requisites
+Run Windows applications on Linux with Winboat and Docker.
+
+# Pre-Requisites
 
 - At least 4 GB of RAM
 - At least 2 CPU cores
@@ -8,7 +10,7 @@
 - Docker and Docker Compose
 - FreeRDP
 
-### How to enable virtualization in the BIOS
+# How to enable virtualization in the BIOS
 
 During startup, press the designated key for your motherboard brand to enter the BIOS (consult your motherboard manual if unsure):
 `Delete`, `F10`, `F1`, `F2`, etc.
@@ -37,22 +39,27 @@ During startup, press the designated key for your motherboard brand to enter the
 # Install and Setup Docker
 
 **Install Docker from the PikaOS Repository.**
+
 >`pikman i docker.io docker-compose`
 
 **Add your user to the "docker" group.**
+
 >`sudo groupadd docker`
 >`sudo usermod -aG docker $USER`
 
 **Enable the Docker service at boot.**
+
 >`sudo systemctl enable --now docker`
 
 # Install FreeRDP
 
 **Install Stable via Flatpak.**
+
 >`flatpak install com.freerdp.FreeRDP`
 
 **Install Experimental via Nightly FreeRDP Repository**
 Follow the FreeRDP instructions on how to add the repository and installation.
+
 >https://github.com/FreeRDP/FreeRDP/wiki/PreBuilds
 
 # Download and Install Winboat
@@ -61,12 +68,11 @@ Follow the FreeRDP instructions on how to add the repository and installation.
 
 <https://winboat.app/>
 
-## Install the package
+# Install the package
 
 **Run the installer (adapt the filename below to match your downloaded version):**
->`pikman i ~/Downloads/winboat-0.9.0-amd64.deb`
 
----
+>`pikman i ~/Downloads/winboat-0.9.0-amd64.deb`
 
 # Final Step: Reboot
 
@@ -77,11 +83,12 @@ Follow the FreeRDP instructions on how to add the repository and installation.
 
 > Please note that Docker and Winboat are configured to start automatically when your system boots.
 > Because Winboat runs a virtualized environment inside a background container, this autostart behavior can increase system boot times and consume notable CPU and RAM resources right after startup.
+
 {.is-warning}
 
 **If you experience performance degradation on lower-end systems, consider disabling the Docker service at boot or configuring Winboat to run only on demand.**
 
-## Disable Winboat Container Autostart (Application Level)
+# Disable Winboat Container Autostart (Application Level)
 
 **To prevent the Windows environment itself from launching automatically in the background when Docker starts, change the toggle inside the application settings:**
 
@@ -91,10 +98,12 @@ Follow the FreeRDP instructions on how to add the repository and installation.
 
 ![winboatautostart.png](/winboatauto.png)
 
-## Disable Docker Service Autostart
+# Disable Docker Service Autostart
 
 **To prevent Docker from running automatically when you boot your computer, run this command in your terminal:**
+
 >`sudo systemctl disable docker`
 
 *Note: After disabling autostart, you must manually start the Docker background service every time you want to use Winboat by running:*
+
 >`sudo systemctl start docker`

@@ -1,4 +1,4 @@
-## Modifications {#modifications}
+# Modifications {#modifications}
 
 - Debian console-data replaced with KBD (allows systemd-locale1 to be enabled)
 - systemd configured with KBD support, libxkbcommon, and locale1 fixed.

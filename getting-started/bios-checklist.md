@@ -4,9 +4,7 @@
 
 **Before installing PikaOS, verify your UEFI/BIOS settings to ensure a smooth installation experience.** This comprehensive checklist covers the essential firmware configurations required for proper booting and hardware compatibility.
 
----
-
-## Why Check BIOS Settings? {#why-check-bios-settings}
+# Why Check BIOS Settings? {#why-check-bios-settings}
 
 Proper BIOS configuration is critical for successful Linux installation:
 
@@ -17,11 +15,11 @@ Proper BIOS configuration is critical for successful Linux installation:
 
 > 💡 **Tip:** Take notes of your current BIOS settings before making changes. This allows you to revert if needed.
 
----
+# Pre-Installation Checklist {#pre-installation-checklist}
 
-## Pre-Installation Checklist {#pre-installation-checklist}
+Confirm these firmware settings before installing, so the installer boots and runs cleanly.
 
-### Required Settings Overview {#required-settings-overview}
+# Required Settings Overview {#required-settings-overview}
 
 | Setting | Recommended Value | Why This Matters |
 | :--- | :---: | :--- |
@@ -32,21 +30,20 @@ Proper BIOS configuration is critical for successful Linux installation:
 
 > ⚠️ **Warning:** Changing these settings may affect your existing operating system. Back up important data before proceeding.
 
----
+# Step-by-Step Verification Guide {#step-by-step-verification-guide}
 
-## Step-by-Step Verification Guide {#step-by-step-verification-guide}
+Work through the steps in order; each one verifies a single setting.
 
-### Step 1: Enter BIOS/UEFI Settings {#step-1-enter-biosuefi-settings}
+# Step 1: Enter BIOS/UEFI Settings {#step-1-enter-biosuefi-settings}
 
 **Access Methods:**
+
 - **Reboot your computer** and press the setup key repeatedly
 - Common keys: F2, Del, F10, Esc, or F12 (varies by manufacturer)
 
 *Expected result:* You'll see the BIOS/UEFI interface with various tabs.
 
----
-
-### Step 2: Disable Secure Boot {#step-2-disable-secure-boot}
+# Step 2: Disable Secure Boot {#step-2-disable-secure-boot}
 
 **Location varies by manufacturer:**
 
@@ -62,9 +59,7 @@ Proper BIOS configuration is critical for successful Linux installation:
 
 > 💡 **Tip:** If you can't find Secure Boot settings, check under "Security," "Boot," or "Authentication" tabs.
 
----
-
-### Step 3: Disable CSM/Legacy Support {#step-3-disable-csmlegacy-support}
+# Step 3: Disable CSM/Legacy Support {#step-3-disable-csmlegacy-support}
 
 **Location varies by manufacturer:**
 
@@ -80,9 +75,7 @@ Proper BIOS configuration is critical for successful Linux installation:
 
 > 💡 **Tip:** CSM may be labeled as "Legacy Support," "Boot Mode Compatibility," or similar.
 
----
-
-### Step 4: Verify SATA Operation Mode {#step-4-verify-sata-operation-mode}
+# Step 4: Verify SATA Operation Mode {#step-4-verify-sata-operation-mode}
 
 **Location varies by manufacturer:**
 
@@ -97,11 +90,10 @@ Proper BIOS configuration is critical for successful Linux installation:
 
 > ⚠️ **Warning:** Changing from RAID to AHCI may prevent Windows from booting on dual-boot systems. Ensure you have recovery media ready.
 
----
-
-### Step 5: Set Boot Priority {#step-5-set-boot-priority}
+# Step 5: Set Boot Priority {#step-5-set-boot-priority}
 
 **Access Boot Menu:**
+
 - Press F12, Esc, or dedicated boot menu key during startup
 - Select your USB drive from the list
 
@@ -109,25 +101,25 @@ Proper BIOS configuration is critical for successful Linux installation:
 
 > 💡 **Tip:** If you're unsure which key to press, watch for on-screen prompts during boot (e.g., "Press F12 for Boot Menu").
 
----
+# Advanced Settings (Optional) {#advanced-settings-optional}
 
-## Advanced Settings (Optional) {#advanced-settings-optional}
+These extra settings apply only to hybrid-graphics gaming laptops.
 
-### For Gaming Laptops with Hybrid Graphics {#for-gaming-laptops-with-hybrid-graphics}
+# For Gaming Laptops with Hybrid Graphics {#for-gaming-laptops-with-hybrid-graphics}
 
 | Setting | Recommended Value | Notes |
 | :--- | :---: | :--- |
 | **Hybrid Mode** | Disabled | Use dedicated GPU only during install |
 | **Discrete Graphics** | Enabled | Ensures NVIDIA/AMD card is primary |
 
-### For AMD Ryzen Systems {#for-amd-ryzen-systems}
+# For AMD Ryzen Systems {#for-amd-ryzen-systems}
 
 | Setting | Recommended Value | Notes |
 | :--- | :---: | :--- |
 | **SVM Mode** | Enabled | Required for virtualization features |
 | **Secure Boot Keys** | Clear All (if needed) | Only if you encounter key issues later |
 
-### For Intel Systems (11th Gen+) {#for-intel-systems-11th-gen}
+# For Intel Systems (11th Gen+) {#for-intel-systems-11th-gen}
 
 | Setting | Recommended Value | Notes |
 | :--- | :---: | :--- |
@@ -136,57 +128,55 @@ Proper BIOS configuration is critical for successful Linux installation:
 
 > 💡 **Tip:** These advanced settings are optional but recommended for optimal performance on specific hardware configurations.
 
----
+# Common Issues & Solutions {#common-issues--solutions}
 
-## Common Issues & Solutions {#common-issues--solutions}
+If the checklist above does not match your machine, check these common fixes first.
 
-### Issue: Can't Access BIOS/UEFI? {#issue-cant-access-biosuefi}
+# Issue: Can't Access BIOS/UEFI? {#issue-cant-access-biosuefi}
 
 **Solution:** Shut down completely (not restart), then power on while tapping setup key repeatedly. For Windows Fast Startup, hold Shift while clicking "Shut down" in Windows.
 
-### Issue: Secure Boot Won't Disable? {#issue-secure-boot-wont-disable}
+# Issue: Secure Boot Won't Disable? {#issue-secure-boot-wont-disable}
 
 **Solution:** Some systems require a password first or have locked settings. Check manufacturer documentation for unlocking procedures. Try clearing CMOS jumper if available.
 
-### Issue: USB Drive Not Detected? {#issue-usb-drive-not-detected}
+# Issue: USB Drive Not Detected? {#issue-usb-drive-not-detected}
 
 **Solution:** Ensure the ISO was written correctly using a supported tool — see [Prepare USB](/installation/prepare-usb). For boot-time problems such as "No bootable device" errors or black screens, see [Boot settings — Troubleshooting](/installation/boot-settings#troubleshooting-boot-issues).
 
-### Issue: Installation Hangs After Boot Menu Selection? {#issue-installation-hangs-after-boot-menu-selection}
+# Issue: Installation Hangs After Boot Menu Selection? {#issue-installation-hangs-after-boot-menu-selection}
 
 **Solution:** Re-check SATA mode (must be AHCI). Some systems need nomodeset kernel parameter added to boot options. See [Boot settings](/installation/boot-settings) for more details.
 
----
+# Manufacturer-Specific Notes {#manufacturer-specific-notes}
 
-## Manufacturer-Specific Notes {#manufacturer-specific-notes}
+Vendor firmware varies; the notes below cover the main manufacturers.
 
-#### ASUS Systems {#asus-systems}
+# ASUS Systems {#asus-systems}
 
 - May require disabling "Fast Boot" in BIOS
 - Some models need "Secure Boot Control" explicitly set to "Other OS"
 - Use F8 or F11 for boot menu access
 
-#### Dell Systems {#dell-systems}
+## Dell Systems {#dell-systems}
 
 - Press F12 multiple times immediately after power-on
 - Some business models have additional security settings that may block USB boot
 - Check "Boot Sequence" in BIOS for UEFI/Legacy options
 
-#### HP Systems {#hp-systems}
+## HP Systems {#hp-systems}
 
 - May require Esc key first, then F10 for BIOS
 - Some models have "Secure Boot" under Security tab
 - Try both F9 and F12 for boot menu access
 
-#### Lenovo Systems {#lenovo-systems}
+## Lenovo Systems {#lenovo-systems}
 
 - Novo button (physical button on side) provides direct boot menu
 - F2 or Enter to enter BIOS settings
 - May need to enable "Boot from USB" in Startup tab
 
----
-
-## After Installation: Re-enabling Secure Boot {#after-installation-re-enabling-secure-boot}
+# After Installation: Re-enabling Secure Boot {#after-installation-re-enabling-secure-boot}
 
 Once PikaOS is installed and configured with Secure Boot support:
 

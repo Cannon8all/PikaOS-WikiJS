@@ -1,7 +1,5 @@
 A collection of fixes for the most frequently reported PikaOS issues: failed updates, broken display managers, keyboard problems, and being locked out of a graphical session.
 
----
-
 # Using PikaOS Paste for Logs {#using-pikaos-paste-for-logs}
 
 When asking for help in the Discord, avoid pasting lengthy logs, terminal output, or command results directly into chat. This clutters the channel and makes issues harder to read and track.
@@ -10,29 +8,31 @@ When asking for help in the Discord, avoid pasting lengthy logs, terminal output
 
 [`paste.pika-os.com`](https://paste.pika-os.com/)
 
-### How to Use `PikaOS Paste` {#how-to-use-pikaos-paste}
+## How to Use `PikaOS Paste` {#how-to-use-pikaos-paste}
 
 1. **Copy your log output**  
+
    Copy the full output you want to share (e.g., result of `pikman upgrade`, a log file, or config file).
 
 2. **Paste and configure**  
+
    Go to [`paste.pika-os.com`](https://paste.pika-os.com/) and paste the content into the box:
+
    - Optionally select a language/syntax (log, bash, etc.)
    - Choose an expiry time
    - Add a password if you want it protected
 
 3. **Share the link**  
+
    Click **Create encrypted paste** and copy the generated link to post in your Discord channel, along with a short description of the problem.
 
 > 💡 **Tip:** This keeps channels readable and makes it easier for helpers to review full logs and diagnose issues faster.
-
----
 
 # 1. Access Terminal via TTY {#access-terminal-via-tty}
 
 **Linux provides virtual terminals (TTYs) separate from your graphical login screen.**
 
-### How to Access a TTY {#how-to-access-a-tty}
+## How to Access a TTY {#how-to-access-a-tty}
 
 - Press **Ctrl+Alt+F1** (or F1–F6) to switch to a TTY
 - Most function keys F1–F6 are mapped to a TTY; your graphical session usually lives on F7 (or F1, depending on setup)
@@ -40,13 +40,11 @@ When asking for help in the Discord, avoid pasting lengthy logs, terminal output
 
 You can now troubleshoot from the terminal.
 
----
-
 # 2. Troubleshooting Black Screen Boot {#troubleshooting-black-screen-boot}
 
 **Use this method when you can't get a graphical session and can't drop into a TTY.**
 
-### Option A: Boot Older Kernel {#option-a-boot-older-kernel}
+## Option A: Boot Older Kernel {#option-a-boot-older-kernel}
 
 1. At the **rEFInd bootloader**, press **Tab**
 2. Select an older kernel from the list
@@ -69,13 +67,11 @@ If neither option works, you can still reach your installed system by chrooting 
 
 [Chrooting from a Live ISO in PikaOS](/guides/chrooting-from-a-live-iso)
 
----
-
 # 3. Legacy NVIDIA Cards (10 Series and Earlier) {#legacy-nvidia-cards-10-series-and-earlier}
 
 **If you have bluescreen or greeter issues with older NVIDIA cards:**
 
-### If You Get a Bluescreen {#if-you-get-a-bluescreen}
+## If You Get a Bluescreen {#if-you-get-a-bluescreen}
 
 1. Press **Tab** in the rEFInd bootloader
 2. Launch into an older kernel
@@ -92,8 +88,6 @@ pikman i pika-nvidia-driver kernel-pika-kernel
 
 After logging back in, you can remove the faulty or unsupported kernel using the PikaOS Kernel Manager if needed.
 
----
-
 # 4. Greeter (Login Manager) Issues {#greeter-login-manager-issues}
 
 **If your greeter fails to start or behaves incorrectly:**
@@ -105,8 +99,6 @@ sudo dpkg-reconfigure otter-greeter
 ```
 
 Replace `otter-greeter` with the package name of whichever greeter/display manager you have installed and want to use.
-
----
 
 # 5. Keyboard Layout Problems {#keyboard-layout-problems}
 
@@ -120,13 +112,11 @@ pikman upgrade
 
 > ⚠️ **Note:** If you can't type at all (not even at login manager or in TTY), use [Troubleshooting Black Screen Boot](#troubleshooting-black-screen-boot) to get into a terminal first, then run the commands above.
 
----
-
 # 6. Keyboard Input Failure at Login Screen {#keyboard-input-failure-at-login-screen}
 
 **If your keyboard input isn't recognized specifically in `otter-greeter` (but works elsewhere):**
 
-### Step 1: Switch to TTY {#step-1-switch-to-tty}
+## Step 1: Switch to TTY {#step-1-switch-to-tty}
 
 Press **Ctrl+Alt+F1** to switch to a TTY.
 
@@ -152,8 +142,6 @@ Replace gb with your required keyboard layout code (e.g., us, de, fr).
 - Press **Ctrl+X** to exit nano
 - Reboot or restart the greeter service
 
----
-
 # 7. AMD GPU KWin Crashes (RX 7000/9000 Series) {#amd-gpu-kwin-crashes-rx-70009000-series}
 
 On some newer AMD graphics cards (such as Radeon RX 9070), KWin (Wayland) can repeatedly crash or fail to initialize, often accompanied by `Unsupported screen format RA24` errors in logs.
@@ -161,8 +149,6 @@ On some newer AMD graphics cards (such as Radeon RX 9070), KWin (Wayland) can re
 A temporary workaround (forcing a software cursor) is available until an upstream fix lands:
 
 [KWin Bug: Unsupported Screen Format RA24 (AMD GPUs)](/common-faults/kwin-ra24-freezing)
-
----
 
 # 8. Bluescreen on Boot {#bluescreen-on-boot}
 
@@ -172,8 +158,6 @@ A temporary workaround (forcing a software cursor) is available until an upstrea
 2. Select an older kernel or try safe mode
 
 If that fails, follow [Troubleshooting Black Screen Boot](#troubleshooting-black-screen-boot) to get terminal access for further troubleshooting.
-
----
 
 # 9. Reinstall rEFInd After a BIOS Update {#reinstall-refind-after-a-bios-update}
 
@@ -185,13 +169,11 @@ sudo refind-install
 
 > ℹ️ **Note:** If you can't boot into your installed system, chroot from a live ISO first: [Chrooting from a Live ISO](/guides/chrooting-from-a-live-iso)
 
----
-
 # 10. Restore supergfxctl to Default {#restore-supergfxctl-to-default}
 
 If `supergfxctl` was set to a mode your GPU does not support, the graphics stack may fail to start correctly. Restore it to the default hybrid mode:
 
-### Option 1: From a TTY {#option-1-from-a-tty}
+## Option 1: From a TTY {#option-1-from-a-tty}
 
 ```bash
 supergfxctl --mode Hybrid
@@ -204,8 +186,6 @@ sudo nano /etc/supergfxd.conf
 ```
 
 Set the mode to `Hybrid`, then save with **Ctrl+O** and exit with **Ctrl+X**.
-
----
 
 ## Additional Support {#additional-support}
 

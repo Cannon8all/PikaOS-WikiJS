@@ -5,6 +5,7 @@
 > 💡 **Overview:** The PikaOS Welcome App is a Rust-based GTK4 + Libadwaita application that streamlines the setup process for new users. It provides a curated, centralized experience to configure your desktop environment quickly—no terminal required (unless you prefer it).
 
 **Key Benefits:**
+
 - Never miss critical drivers or codecs
 - Install gaming tools and configure peripherals easily
 - No need to dig through documentation or wonder what you forgot
@@ -13,11 +14,11 @@
 
 ![The PikaOS Welcome app](/welcome.png)
 
----
+# Key Features {#key-features}
 
-## Key Features {#key-features}
+The welcome app collects the essential first-run setup in one place.
 
-### Setup Steps {#setup-steps}
+# Setup Steps {#setup-steps}
 
 Quickly install, configure, and maintain essential components:
 
@@ -33,28 +34,26 @@ Quickly install, configure, and maintain essential components:
 
 > 💡 **Tip:** Each task is designed to be completed in any order based on your needs. You can return to complete remaining steps later.
 
----
-
-## Recommended Additions {#recommended-additions}
+# Recommended Additions {#recommended-additions}
 
 Hand-picked tools and packages for gamers and creative professionals:
 
-### Gaming Essentials {#gaming-essentials}
+# Gaming Essentials {#gaming-essentials}
+
 | Package | Purpose |
 | :--- | :--- |
 | **PikaOS Game Utilities** | One-click install for Steam, Lutris, MangoHud, VKBasalt, Wine, Winetricks, and more |
 | **Game Utilities Extras** | Additional launchers: Heroic Games Launcher and Bottles |
 
-### Hardware Support {#hardware-support}
+# Hardware Support {#hardware-support}
+
 | Package | Purpose |
 | :--- | :--- |
 | **Device Configs for Controllers & VR Gear** | Udev rules for HID gamepads, VR devices, and specialty controllers |
 
 > 💡 **Tip:** These additions are optional but highly recommended for an optimal gaming experience.
 
----
-
-## Other Stuff {#other-stuff}
+# Other Stuff {#other-stuff}
 
 The Welcome App includes additional features to explore:
 

@@ -1,8 +1,8 @@
 # Suspend/Wake Up Fix Guide {#suspendwake-up-fix-guide}
 
----
+Fix suspend/resume problems that leave the machine dark or stuck after wake.
 
-## Problem {#problem}
+# Problem {#problem}
 
 Your system may experience issues when suspending or waking up, including:
 
@@ -10,9 +10,7 @@ Your system may experience issues when suspending or waking up, including:
 - **Failed resume** from suspend mode
 - **Hardware not responding** after waking (USB devices, network, etc.)
 
----
-
-## Root Cause {#root-cause}
+# Root Cause {#root-cause}
 
 This is typically caused by **PCI device power management conflicts**. Certain hardware components may prevent proper suspension or cause issues during wake-up due to:
 
@@ -20,11 +18,11 @@ This is typically caused by **PCI device power management conflicts**. Certain h
 - Device driver incompatibilities with suspend/resume cycles
 - BIOS/UEFI firmware limitations
 
----
+# Solutions {#solutions}
 
-## Solutions {#solutions}
+Try the solutions in order; the first that matches your hardware usually wins.
 
-### Solution 1: Check Arch Linux Community Thread {#solution-1-check-arch-linux-community-thread}
+# Solution 1: Check Arch Linux Community Thread {#solution-1-check-arch-linux-community-thread}
 
 Follow the detailed instructions in this **Arch Linux Forums** thread, particularly the solutions near the end:
 
@@ -32,9 +30,7 @@ Follow the detailed instructions in this **Arch Linux Forums** thread, particula
 
 This thread contains multiple community-suggested fixes for suspend/resume issues on various hardware configurations.
 
----
-
-### Solution 2: Prevent Immediate Wake from PCI Devices {#solution-2-prevent-immediate-wake-from-pci-devices}
+# Solution 2: Prevent Immediate Wake from PCI Devices {#solution-2-prevent-immediate-wake-from-pci-devices}
 
 If the first solution doesn't resolve your issue, try disabling wake triggers from specific PCI devices:
 
@@ -42,9 +38,7 @@ If the first solution doesn't resolve your issue, try disabling wake triggers fr
 
 This guide provides commands to identify and disable devices that may be preventing proper suspend behavior.
 
----
-
-### Solution 3: Common Fixes to Try {#solution-3-common-fixes-to-try}
+# Solution 3: Common Fixes to Try {#solution-3-common-fixes-to-try}
 
 Here are some general troubleshooting steps you can attempt:
 

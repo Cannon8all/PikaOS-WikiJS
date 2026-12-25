@@ -4,13 +4,12 @@
 
 **PikaOS is a modern Linux distribution built on Debian Sid, optimized for gaming, content creation, and daily use.** Get the latest drivers, kernel updates, and tools right out of the box.
 
----
-
-## Fast, Up-to-Date, and Rolling Release {#fast-up-to-date-and-rolling-release}
+# Fast, Up-to-Date, and Rolling Release {#fast-up-to-date-and-rolling-release}
 
 With the latest drivers, kernel, gaming stack, development tools, and content creation apps, PikaOS gets you to the good part faster.
 
 **Core Foundation:**
+
 - **Base:** Debian Sid + Deb Multimedia (Curated, patched, compiled together)
 - **Packages:** O3 · LTO · x86-64-v3 optimized across repositories
 - **Kernel:** Custom performance build with CachyOS patches and switchable SCX schedulers
@@ -20,50 +19,43 @@ With the latest drivers, kernel, gaming stack, development tools, and content cr
 
 > 💡 **Tip:** Need the details? Our wiki covers installs, drivers, tools, and troubleshooting comprehensively.
 
----
-
-## One Versatile System {#one-versatile-system}
+# One Versatile System {#one-versatile-system}
 
 **PikaOS isn't a gaming skin over a stock distro.** We maintain the kernel, graphics stack, repositories, and tools that make the whole machine easier to use.
 
----
-
-## Play Without the Setup Weekend {#play-without-the-setup-weekend}
+# Play Without the Setup Weekend {#play-without-the-setup-weekend}
 
 **Steam**, **Wine**, **Gamescope**, **MangoHud**, and support for controllers you forgot you owned. Latest Mesa (AMD®/INTEL®) and NVIDIA® graphics drivers arrive through a stack we maintain ourselves.
 
 **Key Gaming Features:**
+
 - **Out-of-box gaming:** Everything needed to play Windows games immediately
 - **Controller support:** Automatic detection and configuration for popular controllers
 - **Latest drivers:** Up-to-date Mesa and NVIDIA drivers via our maintained stack
 
----
-
-## Your GPU Has a Day Job Too {#your-gpu-has-a-day-job-too}
+# Your GPU Has a Day Job Too {#your-gpu-has-a-day-job-too}
 
 Our Blender package ships with **CUDA**, **OptiX**, **HIP**, **HIPRT**, and **OneAPI** support. We package full ROCm, CUDA, and OneAPI stacks for compute work, while our OBS package includes game capture and stream-key support.
 
 **Content Creation Capabilities:**
+
 - **Blender optimized:** Full acceleration support via **CUDA**, **OptiX**, and **HIP**
 - **Compute stacks:** Complete **ROCm**, **CUDA**, and **OneAPI** implementations
 - **Streaming ready:** OBS with game capture and stream-key integration
 
----
-
-## Control When You Want It GUIs When You Don't {#control-when-you-want-it-guis-when-you-dont}
+# Control When You Want It GUIs When You Don't {#control-when-you-want-it-guis-when-you-dont}
 
 Update **APT** and **Flatpak** with Pikman, switch kernels and schedulers, manage GPU drivers, or do it all from the CLI. The useful choices are exposed; the chores are not.
 
 **Flexible Management:**
+
 - **Package management:** **APT** and **Flatpak** via intuitive Pikman tool
 - **Kernel switching:** Choose your kernel version easily
 - **Scheduler selection:** Switch between SCX schedulers for optimal performance
 - **GPU driver management:** Full control over graphics drivers
 - **CLI access:** All power available through command line when desired
 
----
-
-## System Specifications Overview {#system-specifications-overview}
+# System Specifications Overview {#system-specifications-overview}
 
 | Component | Specification | Details |
 | :--- | :---: | :--- |
@@ -74,9 +66,7 @@ Update **APT** and **Flatpak** with Pikman, switch kernels and schedulers, manag
 | **Installation Options** | XFS · Btrfs · EXT4 | Flexible filesystem choices |
 | **Source Code** | Open source | Every package on Gitea repository |
 
----
-
-## Quick Start Checklist {#quick-start-checklist}
+# Quick Start Checklist {#quick-start-checklist}
 
 Before you begin, make sure you have:
 

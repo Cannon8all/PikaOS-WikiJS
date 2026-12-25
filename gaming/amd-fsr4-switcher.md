@@ -2,11 +2,7 @@
 
 > ⚠️ **Note:** FSR 4 support depends on your Proton version and game compatibility. Not all games support FSR 4, and the feature requires a compatible AMD GPU. Check [ProtonDB](https://www.protondb.com) for individual game compatibility.
 
----
-
----
-
-## Setup Steps {#setup-steps}
+# Setup Steps {#setup-steps}
 
 1. Close Steam completely
 2. Open ProtonPlus and install either:
@@ -28,9 +24,7 @@ fsr4_on %command%
 
 ![FSR version displayed in Monster Hunter Wilds](/fsr4.png)
 
----
-
-## Compatibility {#compatibility}
+# Compatibility {#compatibility}
 
 > 💡 **Important:** FSR 4 overrides require the game to already support FSR 3.1.
 

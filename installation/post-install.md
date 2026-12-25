@@ -4,11 +4,11 @@
 
 **Essential first steps after installing PikaOS.** This guide covers the initial boot experience, Welcome app configuration, system updates, and recommended setup procedures for a smooth start with your new system.
 
----
+# First Boot Experience {#first-boot-experience}
 
-## First Boot Experience {#first-boot-experience}
+The first boot sets the stage; a few immediate actions keep the system healthy.
 
-### Immediate Actions After Installation {#immediate-actions-after-installation}
+# Immediate Actions After Installation {#immediate-actions-after-installation}
 
 When installation completes and system prompts reboot:
 
@@ -19,13 +19,14 @@ When installation completes and system prompts reboot:
 
 > 💡 **Tip:** If you don't press Enter, system may attempt to boot from existing OS (if dual-booting) or show the rEFInd bootloader menu instead of starting PikaOS directly.
 
----
+# Desktop Loading & Welcome Wizard {#desktop-loading--welcome-wizard}
 
-## Desktop Loading & Welcome Wizard {#desktop-loading--welcome-wizard}
+Watch what happens while the desktop loads, then finish the welcome wizard.
 
-### First Boot Sequence {#first-boot-sequence}
+# First Boot Sequence {#first-boot-sequence}
 
 **Expected flow after pressing Enter:**
+
 1. System loads PikaOS desktop environment
 2. **First boot wizard appears automatically** — titled "Welcome to PikaOS"
 3. Click **"Let's Start"** button to begin setup steps
@@ -38,15 +39,13 @@ When installation completes and system prompts reboot:
 
 > 💡 **Tip:** Take your time through the wizard — it guides you through essential configuration steps tailored to your system and preferences.
 
----
-
-## Welcome App Overview {#welcome-app-overview}
+# Welcome App Overview {#welcome-app-overview}
 
 The Welcome app (Pika Hub) is PikaOS's central configuration interface, designed to help new users get started quickly while providing advanced options for experienced users.
 
 ![The PikaOS Welcome (Pika Hub) app after the final reboot](/welcome.jpg)
 
-### What the Welcome App Helps Configure {#what-the-welcome-app-helps-configure}
+# What the Welcome App Helps Configure {#what-the-welcome-app-helps-configure}
 
 | Feature | Description | Priority |
 | :--- | :--- | :---: |
@@ -58,11 +57,11 @@ The Welcome app (Pika Hub) is PikaOS's central configuration interface, designed
 
 > 💡 **Tip:** The Welcome app opens automatically after installation. If it doesn't appear, you can launch it from the application menu or by running `pika-welcome` in terminal.
 
----
+# Essential First Steps Checklist {#essential-first-steps-checklist}
 
-## Essential First Steps Checklist {#essential-first-steps-checklist}
+Knock these out in order of priority after your first boot.
 
-### Priority 1: System Updates (Critical) {#priority-1-system-updates-critical}
+# Priority 1: System Updates (Critical) {#priority-1-system-updates-critical}
 
 **Run system updates immediately after first boot:**
 
@@ -72,6 +71,7 @@ pikman upgrade
 ```
 
 **What this does:**
+
 - Installs latest security patches
 - Updates all installed applications
 - Ensures kernel is current version
@@ -79,9 +79,7 @@ pikman upgrade
 
 > ⚠️ **Warning:** Always update immediately after installation to ensure system stability and security. Outdated packages may have known vulnerabilities.
 
----
-
-### Priority 2: Install Recommended Applications {#priority-2-install-recommended-applications}
+# Priority 2: Install Recommended Applications {#priority-2-install-recommended-applications}
 
 **Use the Welcome app to install common applications:**
 
@@ -94,11 +92,11 @@ pikman upgrade
 
 > 💡 **Tip:** The Welcome app provides curated recommendations based on your desktop environment. Review suggestions before installing to avoid unnecessary bloat.
 
----
+# Final Reboot After Setup {#final-reboot-after-setup}
 
-## Final Reboot After Setup {#final-reboot-after-setup}
+A final reboot applies everything configured during setup.
 
-### When to Reboot {#when-to-reboot}
+# When to Reboot {#when-to-reboot}
 
 The Welcome wizard may instruct you to reboot in these scenarios:
 
@@ -109,11 +107,11 @@ The Welcome wizard may instruct you to reboot in these scenarios:
 | **System configuration modified** | Core settings changes take effect |
 | **Welcome wizard complete** | Final setup steps require fresh session |
 
----
+# What's Next: Exploring PikaOS {#whats-next-exploring-pikaos}
 
-## What's Next: Exploring PikaOS {#whats-next-exploring-pikaos}
+Once setup is done, these pages make good next reads.
 
-### Recommended Learning Path {#recommended-learning-path}
+# Recommended Learning Path {#recommended-learning-path}
 
 After completing initial setup, explore these topics in order:
 
@@ -130,11 +128,10 @@ After completing initial setup, explore these topics in order:
    * [**Gaming on PikaOS**](/gaming/gaming-on-pikaos) — Complete gaming configuration guide
    * [**Falcond**](/gaming/falcond) — Choose the right Proton version for games
 
----
-
-## Congratulations! {#congratulations}
+# Congratulations! {#congratulations}
 
 You've successfully completed the initial PikaOS setup. Your system is now ready for regular use with:
+
 - ✅ Latest updates and security patches installed
 - ✅ Properly configured desktop environment
 - ✅ Essential applications available

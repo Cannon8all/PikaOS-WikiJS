@@ -2,17 +2,17 @@
 
 ---
 
-GNOME Layouts is included by default in PikaOS as part of the system's desktop customization tools. It allows users to instantly switch between complete GNOME Shell interface styles without manually configuring extensions or modifying system settings. This integration supports the PikaOS goal of providing a flexible and user-friendly desktop experience from the moment the system is installed.
+GNOME Layouts is included by default in PikaOS as part of the system's desktop customization tools. It allows users to instantly switch between complete GNOME Shell interface styles without manually configuring extensions or modifying system settings.
+
+This integration supports the PikaOS goal of providing a flexible and user-friendly desktop experience from the moment the system is installed.
 
 ![GNOME Layouts in the PikaOS desktop settings](/screenshots/gnome_layout_pika.png)
 
----
-
-## Purpose {#purpose}
+# Purpose {#purpose}
 
 PikaOS includes GNOME Layouts to give users immediate control over how their desktop looks and behaves. Whether someone prefers a Windows-style workflow, a macOS-inspired layout, a Unity-like interface, or a traditional GNOME setup, the tool makes it possible with a single selection.
 
-### How It Works in PikaOS {#how-it-works-in-pikaos}
+# How It Works in PikaOS {#how-it-works-in-pikaos}
 
 GNOME Layouts is fully integrated into the PikaOS desktop environment. When a layout is selected, the system applies a curated set of GNOME Shell extensions and configuration changes. These adjustments include:
 
@@ -24,7 +24,7 @@ GNOME Layouts is fully integrated into the PikaOS desktop environment. When a la
 
 Most changes take effect after a shell reload or logout.
 
-### Available Layouts {#available-layouts}
+# Available Layouts {#available-layouts}
 
 The exact selection may vary by release, but PikaOS typically includes layouts inspired by:
 
@@ -36,29 +36,27 @@ The exact selection may vary by release, but PikaOS typically includes layouts i
 
 Each layout is preconfigured to provide a complete and polished experience.
 
----
+# Why PikaOS Includes It by Default {#why-pikaos-includes-it-by-default}
 
-## Why PikaOS Includes It by Default {#why-pikaos-includes-it-by-default}
+Three reasons make the built-in layouts worth keeping:
 
-### Immediate Familiarity (Familiar Feel) {#immediate-familiarity-familiar-feel}
+# Immediate Familiarity (Familiar Feel) {#immediate-familiarity-familiar-feel}
 
 Users coming from Windows or macOS can choose a layout that feels natural right away, reducing the learning curve when switching to Linux.
 
-### Reduced Setup Time (Quick Start) {#reduced-setup-time-quick-start}
+# Reduced Setup Time (Quick Start) {#reduced-setup-time-quick-start}
 
 There is no need to manually install or configure extensions. Everything works out of the box.
 
-### Consistency and Reliability (Stable System) {#consistency-and-reliability-stable-system}
+# Consistency and Reliability (Stable System) {#consistency-and-reliability-stable-system}
 
 Layouts are tested and maintained as part of the PikaOS ecosystem, ensuring compatibility with system updates.
 
-### Customization Without Complexity (Safe Experimentation) {#customization-without-complexity-safe-experimentation}
+# Customization Without Complexity (Safe Experimentation) {#customization-without-complexity-safe-experimentation}
 
 Users can experiment freely without worrying about breaking their desktop configuration. Layouts provide safe experimentation.
 
----
-
-## Limitations and Important Notes {#limitations-and-important-notes}
+# Limitations and Important Notes {#limitations-and-important-notes}
 
 Before switching layouts, be aware of these limitations:
 

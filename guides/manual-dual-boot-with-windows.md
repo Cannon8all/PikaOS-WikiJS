@@ -1,4 +1,4 @@
-# Dual Boot with Windows {#dual-boot-with-windows}
+# Manual Dual Boot with Windows {#manual-dual-boot-with-windows}
 
 ---
 

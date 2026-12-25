@@ -231,4 +231,4 @@ The PikaOS entry should point to `\EFI\refind\refind_x64.efi` or `\EFI\BOOT\BOOT
 
 * [**Anti-Cheat (EAC v2): Fortnite and Other EAC Games**](/gaming/anti-cheat) — Play Fortnite and other EAC games
 * [**Post-Install Setup**](/installation/post-install) — Initial system configuration guide
-* [**Dual Boot Windows**](/installation/dual-boot-windows) — Install PikaOS alongside Windows
+* [**Manual Dual Boot with Windows**](/guides/manual-dual-boot-with-windows) — Install PikaOS alongside Windows

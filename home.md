@@ -41,7 +41,7 @@ Read in order: overview → prepare USB → install → post-install.
 | [Verify the PikaOS ISO](/installation/verify-iso) | Check the download's MD5/SHA-256 checksum before writing it to USB |
 | [Guided Installation](/installation/guided-install) | Step-by-step automated partitioning and install |
 | [Post-Install Setup](/installation/post-install) | First steps after installation: updates, repositories, wizard |
-| [Dual Boot Windows](/installation/dual-boot-windows) | Install PikaOS alongside Windows |
+| [Manual Dual Boot with Windows](/guides/manual-dual-boot-with-windows) | Install PikaOS alongside Windows |
 
 ### System Basics {#system-basics}
 

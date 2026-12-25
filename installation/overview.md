@@ -25,7 +25,7 @@ Decide what you're installing and get the machine ready.
 - **[Preparing USB and Booting](/installation/prepare-usb-and-boot)** — write the ISO to a USB stick and boot from it
 - **[Guided Installation](/installation/guided-install)** — the automated, step-by-step install
 
-Installing next to Windows instead? Use the **[Dual Boot with Windows](/installation/dual-boot-windows)** guide for this phase.
+Installing next to Windows instead? Use the **[Manual Dual Boot with Windows](/guides/manual-dual-boot-with-windows)** guide for this phase.
 
 ---
 

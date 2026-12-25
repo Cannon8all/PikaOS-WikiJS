@@ -14,4 +14,5 @@ Browse the pages in this section.
 - [Noctalia Shell for Niri - Complete Guide](/guides/noctalia-niri)
 - [Otter-Shell for Niri - Complete Guide (Deprecated)](/guides/otter-shell-niri)
 - [Change the Dualsense Controller to not act as a mouse on desktop](/guides/dualsense-controller-fix)
+- [Manual Dual Boot with Windows](/guides/manual-dual-boot-with-windows)
 

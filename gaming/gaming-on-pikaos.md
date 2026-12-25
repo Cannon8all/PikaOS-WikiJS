@@ -66,7 +66,7 @@ Focuses on:
 
 Many of Proton-CachyOS's and Proton-GE's Wayland improvements originate here. Choose this if you want the latest Wayland development.
 
-### Which One Should I Pick? {#which-one-should-i-pick}
+## Which One Should I Pick? {#which-one-should-i-pick}
 
 | If You... | Try |
 | :--- | :---: |

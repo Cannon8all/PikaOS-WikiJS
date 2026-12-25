@@ -38,7 +38,7 @@ This driver package is officially required for the following legacy NVIDIA GPU s
 | :--- | :--- |
 | **TITAN Series (Volta)** | TITAN V |
 
-> ⚠️ **Important:** The NVIDIA legacy drivers are autodetected during the PikaOS installation process
+> ⚠️ **Important:** The NVIDIA legacy drivers are autodetected and installed during the PikaOS installation process
 
 ---
 

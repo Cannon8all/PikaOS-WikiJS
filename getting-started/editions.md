@@ -12,7 +12,7 @@ The desktop environment determines your graphical interface and workflow style. 
 
 ---
 
-## Zoolander - PikaOS Native Compositor {#zoolander---pikaos-native-compositor}
+# Zoolander - PikaOS Native Compositor {#zoolander---pikaos-native-compositor}
 
 **Best for:** Users who want the window manager developed in-house for PikaOS, configured entirely in Lua.
 
@@ -27,7 +27,7 @@ The desktop environment determines your graphical interface and workflow style. 
 
 ---
 
-## GNOME - Focused & Calm {#gnome---focused--calm}
+# GNOME - Focused & Calm {#gnome---focused--calm}
 
 **Best for:** Users who prefer simplicity and minimal configuration. Ideal for first-time Linux users.
 
@@ -42,7 +42,7 @@ The desktop environment determines your graphical interface and workflow style. 
 
 ---
 
-## KDE Plasma - Familiar & Flexible {#kde-plasma---familiar--flexible}
+# KDE Plasma - Familiar & Flexible {#kde-plasma---familiar--flexible}
 
 **Best for:** Windows users transitioning to Linux who want customization without complexity.
 
@@ -57,7 +57,7 @@ The desktop environment determines your graphical interface and workflow style. 
 
 ---
 
-## Hyprland - Polished Tiling {#hyprland---polished-tiling}
+# Hyprland - Polished Tiling {#hyprland---polished-tiling}
 
 **Best for:** Keyboard-first users who want modern aesthetics without manual configuration.
 
@@ -72,7 +72,7 @@ The desktop environment determines your graphical interface and workflow style. 
 
 ---
 
-## Niri - Scrollable Tiling {#niri---scrollable-tiling}
+# Niri - Scrollable Tiling {#niri---scrollable-tiling}
 
 **Best for:** Users who prefer unconventional workflows and smooth animations.
 
@@ -87,7 +87,7 @@ The desktop environment determines your graphical interface and workflow style. 
 
 ---
 
-## COSMIC - Modern Rust Desktop {#cosmic---modern-rust-desktop}
+# COSMIC - Modern Rust Desktop {#cosmic---modern-rust-desktop}
 
 **Best for:** Users who want innovation and a unique desktop experience built from the ground up.
 
@@ -104,6 +104,6 @@ The desktop environment determines your graphical interface and workflow style. 
 
 ## Converting Between Editions {#converting-between-editions}
 
-Side-by-side installs are not officially supported. To change desktops, install Zoolander with Otter Shell or KDE Plasma first, then open **Welcome** → **Setup** → **Switch desktop**: you see what will be installed before you agree, and the previous desktop stays available after a restart. See [Which ISO to Download](/getting-started/which-iso#pick-a-desktop-environment).
+To change desktops, install Zoolander with Otter Shell or KDE Plasma first, then open **Welcome** → **Setup** → **Switch desktop**: you see what will be installed before you agree, and the previous desktop stays available after a restart. See [Which ISO to Download](/getting-started/which-iso#pick-a-desktop-environment).
 
 > ⚠️ **Warning:** Swapping desktop packages by hand is technically possible, but it's unsupported and tends to leave conflicting configuration behind. Use the Switch desktop flow instead, and back up your data first.

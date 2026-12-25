@@ -1,7 +1,3 @@
-# Boot settings {#boot-settings}
-
----
-
 **Boot from your PikaOS USB drive and load the installer.** This guide covers accessing the boot menu, the PikaOS boot menu, MSI-specific requirements, and troubleshooting boot issues. If you haven't created your install media yet, start with [Prepare USB](/installation/prepare-usb).
 
 ---
@@ -89,11 +85,10 @@ The live environment takes a few minutes to load (5-15 minutes on slower hardwar
 
 ### MSI-Specific Boot Procedure {#msi-specific-boot-procedure}
 
-1. Access BIOS/UEFI settings during startup (press Del or F2)
-2. Navigate to **Advanced Mode** → **Boot settings**
-3. Enable **BOOTX64 Mode (MSI Compatibility Mode)**
-4. Save changes and reboot with USB inserted
-5. Select USB from boot menu when prompted
+1. Navigate to **Advanced Mode** → **Boot settings**
+2. Enable **BOOTX64 Mode (MSI Compatibility Mode)**
+3. Save changes and reboot with USB inserted
+4. Select USB from boot menu when prompted
 
 ![BOOTX64 Mode (MSI Compatibility Mode) in Advanced Boot Options](/partitioning-images/partitioning7.png)
 

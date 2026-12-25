@@ -42,7 +42,6 @@ Read in order: overview → prepare USB → install → post-install.
 | [Verify the PikaOS ISO](/installation/verify-iso) | Check the download's MD5/SHA-256 checksum before writing it to USB |
 | [Guided Installation](/installation/guided-install) | Step-by-step automated partitioning and install |
 | [Post-Install Setup](/installation/post-install) | First steps after installation: updates, repositories, wizard |
-| [Manual Dual Boot with Windows](/guides/manual-dual-boot-with-windows) | Install PikaOS alongside Windows |
 
 ### System Basics {#system-basics}
 
@@ -85,20 +84,21 @@ Read in order: overview → prepare USB → install → post-install.
 
 | Document | Description |
 |----------|-------------|
-| [3rd-Party Debian Repositories](/guides/3rd-party-debian-repos) | Safely add external repositories with valid codenames |
-| [Automount Disks](/guides/automount-disks) | Configure persistent automatic disk mounting |
-| [CUPS Printers](/guides/cups-printers) | Printer and scanner support |
 | [Secure Boot](/guides/secure-boot) | Enable Secure Boot with MOK enrollment |
-| [Snapper + Btrfs](/guides/snapper-btrfs) | Automatic snapshots and boot-entry rollback |
+| [Automount Disks](/guides/automount-disks) | Configure persistent automatic disk mounting |
 | [Chroot from a Live ISO](/guides/chrooting-from-a-live-iso) | Repair a broken system from a live environment |
-| [Winboat](/guides/winboat) | Run Windows applications in containers |
-| [Hyprland Guide](/guides/hyprland-guide) | Configure the Hyprland compositor and keybindings |
-| [Noctalia Shell (Hyprland)](/guides/noctalia-hyprland) | Noctalia shell setup for Hyprland |
-| [Otter-Shell (Hyprland)](/guides/otter-shell-hyprland) | Otter-Shell setup for Hyprland |
+| [Manual Dual Boot with Windows](/guides/manual-dual-boot-with-windows) | Install PikaOS alongside Windows |
 | [Niri Guide](/guides/niri-guide) | Configure the Niri compositor |
 | [Noctalia Shell (Niri)](/guides/noctalia-niri) | Noctalia shell setup for Niri |
 | [Otter-Shell (Niri)](/guides/otter-shell-niri) | Otter-Shell setup for Niri |
+| [Hyprland Guide](/guides/hyprland-guide) | Configure the Hyprland compositor and keybindings |
+| [Noctalia Shell (Hyprland)](/guides/noctalia-hyprland) | Noctalia shell setup for Hyprland |
+| [Otter-Shell (Hyprland)](/guides/otter-shell-hyprland) | Otter-Shell setup for Hyprland |
+| [Winboat Podman](/guides/winboat) | Run Windows applications in containers |
+| [CUPS Printers](/guides/cups-printers) | Printer and scanner support |
 | [DualSense Controller Fix](/guides/dualsense-controller-fix) | Stop the DualSense touchpad acting as a mouse |
+| [Snapper + Btrfs](/guides/snapper-btrfs) | Automatic snapshots and boot-entry rollback |
+| [3rd-Party Debian Repositories](/guides/3rd-party-debian-repos) | Safely add external repositories with valid codenames |
 
 ### Troubleshooting {#troubleshooting}
 

@@ -11,8 +11,6 @@ The installer opens on the Welcome screen: "Install PikaOS, or explore the live 
 - **Try live session** — boot into a full PikaOS desktop from the USB without touching your disks. Use this first if you want to check Wi-Fi, graphics or hardware compatibility.
 - **Begin installation** — start the guided installer right away.
 
-Either way you continue through the same pages; the live session is only a detour. The sidebar lists the whole flow — Welcome, Language, Keyboard, Time zone, Destination, Desktop, Layout, Software, Review, Install — and you create your account only after the first restart, so nothing you pick here writes personal data to disk.
-
 ![The PikaOS Installer Welcome screen with the Try live session and Begin installation buttons](/installer-images/installer-welcome.png)
 
 # Step 2: Language {#step-2-language}

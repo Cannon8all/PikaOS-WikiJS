@@ -116,7 +116,7 @@ PikaOS uses rEFInd as its bootloader. Set how the boot menu behaves:
 | **Always show** | The full rEFInd menu appears at every boot and waits for you. Dual-boot users usually want this so Windows stays reachable |
 | **Timed menu** | The menu appears with a countdown and auto-boots the default entry when the timeout expires. Set the countdown using the **Boot menu timeout (seconds)** stepper (− / +) |
 
-![The lower Destination options: Separate /home and LUKS, Swap, the rEFInd boot menu with a 20-second timeout, and BOOTX64 mode](/installer-images/installer-advanced.png)
+![The rEFInd boot menu with Always show, Timed menu and Boot immediately, the Boot menu timeout (seconds) stepper and the BOOTX64 mode (MSI compatibility) checkbox](/installer-images/installer-refind-menu.png)
 
 ### BOOTX64 Mode (MSI Compatibility) {#bootx64-mode-msi-compatibility}
 
@@ -177,10 +177,11 @@ The installer presents a summary of every choice:
 - [ ] Nvidia drivers are automatically detected, also for Nvidia Legacy cards
 
 
-When everything looks right, press the red **Erase and install** button. The installer then partitions the disk, copies files and shows progress (typically a few minutes); when it finishes, the system reboots into your new installation.
-
+> ⚠️ **Note:** Both ISOs work with NVIDIA cards. The installer detects the card and picks the driver: newer cards get the current open driver, older cards that need the 580 driver get it together with the LTS kernel. The live desktop on the Full ISO does the same. There is no separate Standard or NVIDIA ISO to choose.
 
 ![The Review your installation summary panel with the red Erase and install button](/installer-images/installer-review.png)
+
+When everything looks right, press the red **Erase and install** button. The installer then partitions the disk, copies files and shows progress (typically a few minutes); when it finishes, the system reboots into your new installation. **All data on this drive will be erased**
 
 
 # What's Next {#whats-next}

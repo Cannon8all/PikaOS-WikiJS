@@ -61,6 +61,18 @@ Pick the filesystem for the root partition. XFS is selected by default.
 | **EXT4** | ❌ | Traditional, stable, widely supported | Maximum compatibility, simplicity |
 | **BTRFS** | ❌ | Copy-on-write, built-in snapshots, compression | Users who want automatic backup and recovery features |
 
+
+## Home Directory {#home-directory}
+
+Choose whether your home directory lives on the same filesystem as the system or on its own partition:
+
+- **Same filesystem** (default) — root and `/home` share one partition; the simplest option and the right pick for most users
+- **Separate partition** — `/home` gets its own partition, keeping user data apart from the system files
+
+## Full-Disk Encryption (LUKS) {#full-disk-encryption-luks}
+
+Tick **Encrypt root and /home with LUKS** if you want full-disk encryption for root and home.
+
 ## Set Up Secure Boot {#set-up-secure-boot}
 
 Tick **Set up Secure Boot** on the Destination page to enroll the PikaOS Secure Boot key during installation.
@@ -73,16 +85,6 @@ The full Secure Boot flow, including what happens on the MOK Manager screen afte
 
 ![The Set up Secure Boot checkbox with its password fields and the Start in anti-cheat mode by default option](/installer-images/installer-secure-boot.png)
 
-## Home Directory {#home-directory}
-
-Choose whether your home directory lives on the same filesystem as the system or on its own partition:
-
-- **Same filesystem** (default) — root and `/home` share one partition; the simplest option and the right pick for most users
-- **Separate partition** — `/home` gets its own partition, keeping user data apart from the system files
-
-## Full-Disk Encryption (LUKS) {#full-disk-encryption-luks}
-
-Tick **Encrypt root and /home with LUKS** if you want full-disk encryption for root and home.
 
 ## Advanced Options {#advanced-options}
 
@@ -119,9 +121,11 @@ With **Timed menu**, set the countdown using the **Boot menu timeout (seconds)**
 
 ### BOOTX64 Mode (MSI Compatibility) {#bootx64-mode-msi-compatibility}
 
+If you have an **MSI motherboard**, tick the **BOOTX64 mode (MSI compatibility)** checkbox in the advanced options (see the screenshot above) and continue with the installation as normal.
+
+
 > ⚠️ **IMPORTANT for MSI motherboards:** MSI's UEFI implementation needs this setting or the system may fail to boot after installation ("No bootable device", despite correct BIOS settings).
 
-If you have an **MSI motherboard**, tick the **BOOTX64 mode (MSI compatibility)** checkbox in the advanced options (see the screenshot above) and continue with the installation as normal.
 
 # Step 6: Choose Your Desktop {#step-6-choose-your-desktop}
 
@@ -163,7 +167,7 @@ Pick the software you want installed alongside the system:
 
 # Step 9: Review Your Installation {#step-9-review-your-installation}
 
-The installer presents a summary of every choice — disk, language, keyboard, time zone, desktop, panels, window layout, browser, optional software, filesystem, home, encryption, swap, boot menu, BOOTX64 and Secure Boot — along with the note **Account creation: First Setup, after restarting**. The **NVIDIA** line is informational only — the GPU is detected automatically and PikaOS takes care of the driver, so there is nothing to pick here (see [NVIDIA Drivers](/hardware-and-drivers/nvidia-drivers) and [NVIDIA 580 Legacy Setup](/hardware-and-drivers/nvidia-580-legacy-setup)). Verify it before committing:
+The installer presents a summary of every choice:
 
 - [ ] Correct disk selected (double-check capacity and name)
 - [ ] Partitioning mode matches your plan (erase disk / alongside / manual)
@@ -171,12 +175,14 @@ The installer presents a summary of every choice — disk, language, keyboard, t
 - [ ] Home directory setup as desired
 - [ ] Swap, rEFInd and BOOTX64 settings match your machine
 - [ ] Desktop, layout and software choices as intended
+- [ ] Nvidia drivers are automatically detected, also for Nvidia Legacy cards
+
 
 When everything looks right, press the red **Erase and install** button. The installer then partitions the disk, copies files and shows progress (typically a few minutes); when it finishes, the system reboots into your new installation.
 
+
 ![The Review your installation summary panel with the red Erase and install button](/installer-images/installer-review.png)
 
-> ⚠️ **Warning:** Once you proceed, **all data on the selected drives will be erased**. There is no way back — check the summary carefully.
 
 # What's Next {#whats-next}
 

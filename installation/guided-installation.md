@@ -1,3 +1,13 @@
+---
+title: Guided Installation
+description: 
+published: true
+date: 2026-12-27T21:47:09.464Z
+tags: 
+editor: markdown
+dateCreated: 2026-12-27T18:30:13.236Z
+---
+
 # Guided Installation {#guided-installation}
 
 **Complete walkthrough of the PikaOS installer, step by step.** From the first Welcome screen to the final review, this guide covers every page of the installer: partitioning, Secure Boot, swap, the rEFInd boot menu, your desktop choice, layout and software selection.
@@ -23,7 +33,7 @@ Select your physical keyboard layout and variant (for example `English (US)`, or
 
 # Step 4: Timezone {#step-4-timezone}
 
-Search for a nearby city to set your local time. Searching by city is more reliable than picking a region — the result is your UTC offset and whether daylight saving applies.
+Search for a nearby city to set your local time. Searching by city is more reliable than picking a region, the result is your UTC offset and whether daylight saving applies.
 
 # Step 5: Destination {#step-5-destination}
 

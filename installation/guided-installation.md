@@ -21,19 +21,13 @@ Either way you continue through the same pages; the live session is only a detou
 
 Pick your language and region. This sets the installer's interface language, the keyboard conventions used in later steps, and the system locale for your installed system.
 
-*📷 Screenshot placeholder: language screen — to be provided*
-
 # Step 3: Keyboard {#step-3-keyboard}
 
 Select your physical keyboard layout and variant (for example `English (US)`, or a layout such as `Belgian (comma)` or `German`). The installer usually detects the layout automatically — verify it matches your physical keyboard, and test it in the provided test field if offered. Getting this right here matters: everything you type later, including passwords, uses this layout.
 
-*📷 Screenshot placeholder: keyboard screen — to be provided*
-
 # Step 4: Timezone {#step-4-timezone}
 
 Search for a nearby city to set your local time. Searching by city is more reliable than picking a region — the result is your UTC offset and whether daylight saving applies.
-
-*📷 Screenshot placeholder: timezone screen — to be provided*
 
 # Step 5: Destination {#step-5-destination}
 
@@ -173,7 +167,7 @@ Everything chosen here is installed during the setup phase. You can add or remov
 
 # Step 9: Review Your Installation {#step-9-review-your-installation}
 
-The installer presents a summary of every choice — disk, language, keyboard, time zone, desktop, panels, window layout, browser, optional software, filesystem, home, encryption, swap, boot menu, BOOTX64 and Secure Boot — along with the note **Account creation: First Setup, after restarting**. Verify it before committing:
+The installer presents a summary of every choice — disk, language, keyboard, time zone, desktop, panels, window layout, browser, optional software, filesystem, home, encryption, swap, boot menu, BOOTX64 and Secure Boot — along with the note **Account creation: First Setup, after restarting**. The **NVIDIA** line is informational only — the GPU is detected automatically and PikaOS takes care of the driver, so there is nothing to pick here (see [NVIDIA Drivers](/hardware-and-drivers/nvidia-drivers) and [NVIDIA 580 Legacy Setup](/hardware-and-drivers/nvidia-580-legacy-setup)). Verify it before committing:
 
 - [ ] Correct disk selected (double-check capacity and name)
 - [ ] Partitioning mode matches your plan (erase disk / alongside / manual)

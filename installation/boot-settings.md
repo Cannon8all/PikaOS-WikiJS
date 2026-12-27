@@ -78,7 +78,7 @@ The live environment takes a few minutes to load (5-15 minutes on slower hardwar
 1. Navigate to **Advanced Mode** → **Boot settings**
 2. Enable **BOOTX64 Mode (MSI Compatibility Mode)**
 
-![BOOTX64 Mode (MSI Compatibility Mode) in Advanced Boot Options](/partitioning-images/partitioning7.png)
+![rEFInd boot menu options with the BOOTX64 mode (MSI compatibility) checkbox](/installer-images/installer-refind-menu.png)
 
 > 💡 **Tip:** This setting is specifically required for MSI hardware to properly recognize UEFI boot loaders. Without it, you may see "No bootable device" errors even with correct BIOS configuration.
 

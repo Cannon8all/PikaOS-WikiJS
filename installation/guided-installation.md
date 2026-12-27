@@ -72,6 +72,8 @@ Choose whether your home directory lives on the same filesystem as the system or
 
 Tick **Encrypt root and /home with LUKS** if you want full-disk encryption for root and home.
 
+![The Encrypt root and /home with LUKS checkbox with the encryption passphrase and confirm encryption passphrase fields](/installer-images/installer-luks.png)
+
 ## Set Up Secure Boot {#set-up-secure-boot}
 
 Tick **Set up Secure Boot** on the Destination page to enroll the PikaOS Secure Boot key during installation.

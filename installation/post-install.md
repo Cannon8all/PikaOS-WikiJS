@@ -55,6 +55,18 @@ The "PikaOS First Setup" wizard walks you through eight steps. The screens below
 
 ![The PikaOS First Setup System Updates step, step 4 of 8](/post-install-images/post-install-updates.png)
 
+**Step 5: Drivers for your hardware** — install drivers for your graphics card and other devices; pick from the compatible driver packages, and check for updates to refresh the list.
+
+![The PikaOS First Setup Drivers step, step 5 of 8](/post-install-images/post-install-drivers.png)
+
+**Step 6: Media codecs** — install additional video playback and encoding packages; if everything is already installed, the page says so.
+
+![The PikaOS First Setup Media codecs step, step 6 of 8](/post-install-images/post-install-codecs.png)
+
+**Step 7: Ready for gaming** — add PikaOS gaming tools, launchers, and compatibility packages.
+
+![The PikaOS First Setup Ready for gaming step, step 7 of 8](/post-install-images/post-install-gaming.png)
+
 ## Welcome App Overview {#welcome-app-overview}
 
 The Welcome app (Pika Hub) is PikaOS's central configuration interface, designed to help new users get started quickly while providing advanced options for experienced users.

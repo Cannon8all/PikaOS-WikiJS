@@ -47,7 +47,6 @@ Pick the target disk in the **Choose an option** dropdown (hit **Refresh** if th
 
 ![The PikaOS Installer Destination page showing Erase disk, Install alongside and Manual partitioning, the root filesystem choice, Set up Secure Boot and Advanced options](/installer-images/installer-destination.png)
 
-![The Destination page with /dev/vda selected, showing its existing EFI, PikaOS and PikaRoot partitions](/installer-images/installer-destination-selected.png)
 
 > ⚠️ **Warning:** Double-check you've selected the correct drive! Installing to the wrong disk will erase all data on that device permanently.
 

@@ -87,7 +87,7 @@ The full Secure Boot flow, including what happens on the MOK Manager screen afte
 ![The Set up Secure Boot checkbox with its password fields and the Start in anti-cheat mode by default option](/installer-images/installer-secure-boot.png)
 
 
-## Advanced Options {#advanced-options}
+## Advanced Options / MSI BOOTX64 {#advanced-options}
 
 Click **"Advanced Options"** to fine-tune swap, the boot menu and boot compatibility before installation begins.
 

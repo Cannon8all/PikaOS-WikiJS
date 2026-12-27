@@ -181,7 +181,7 @@ The installer presents a summary of every choice:
 
 ![The Review your installation summary panel with the red Erase and install button](/installer-images/installer-review.png)
 
-When everything looks right, press the red **Erase and install** button. The installer then partitions the disk, copies files and shows progress (typically a few minutes); when it finishes, the system reboots into your new installation. **All data on this drive will be erased**
+> ⚠️ **Warning:** When everything looks right, press the red **Erase and install** button. The installer then partitions the disk, copies files and shows progress (typically a few minutes); when it finishes, the system reboots into your new installation. **All data on this drive will be erased**
 
 
 # What's Next {#whats-next}

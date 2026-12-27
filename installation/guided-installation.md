@@ -112,11 +112,9 @@ PikaOS uses rEFInd as its bootloader. Set how the boot menu behaves:
 
 | Option | Behavior |
 | :--- | :--- |
-| **Boot immediately** | No menu; the default entry boots straight away |
-| **Always show** | The full rEFInd menu appears at every boot and waits for you |
-| **Timed menu** | The menu appears with a countdown and auto-boots the default entry when the timeout expires |
-
-With **Timed menu**, set the countdown using the **Boot menu timeout (seconds)** stepper (− / +). Dual-boot users usually want **Always show** so Windows stays reachable; single-boot users can pick **Boot immediately** for the fastest startup.
+| **Boot immediately** | No menu; the default entry boots straight away. Single-boot users can pick this for the fastest startup |
+| **Always show** | The full rEFInd menu appears at every boot and waits for you. Dual-boot users usually want this so Windows stays reachable |
+| **Timed menu** | The menu appears with a countdown and auto-boots the default entry when the timeout expires. Set the countdown using the **Boot menu timeout (seconds)** stepper (− / +) |
 
 ![The lower Destination options: Separate /home and LUKS, Swap, the rEFInd boot menu with a 20-second timeout, and BOOTX64 mode](/installer-images/installer-advanced.png)
 

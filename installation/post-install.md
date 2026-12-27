@@ -39,6 +39,22 @@ Watch what happens while the desktop loads, then finish the welcome wizard.
 
 > 💡 **Tip:** Take your time through the wizard — it guides you through essential configuration steps tailored to your system and preferences.
 
+## First Setup Wizard Steps {#first-setup-wizard-steps}
+
+The "PikaOS First Setup" wizard walks you through eight steps. The screens below show what to expect on each one.
+
+**Step 2: Internet** — your network connection is active; you can check for updates in the next steps, or continue without a connection and update later.
+
+![The PikaOS First Setup Internet step, step 2 of 8](/post-install-images/post-install-internet.png)
+
+**Step 3: Create your account** — choose the name and password you will use to sign in and approve system changes; the hostname defaults to `pikaos`.
+
+![The PikaOS First Setup Create your account step, step 3 of 8](/post-install-images/post-install-account.png)
+
+**Step 4: System Updates** — review available updates and install them here, or continue and update later.
+
+![The PikaOS First Setup System Updates step, step 4 of 8](/post-install-images/post-install-updates.png)
+
 ## Welcome App Overview {#welcome-app-overview}
 
 The Welcome app (Pika Hub) is PikaOS's central configuration interface, designed to help new users get started quickly while providing advanced options for experienced users.

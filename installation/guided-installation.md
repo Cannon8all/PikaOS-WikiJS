@@ -3,8 +3,6 @@
 **Complete walkthrough of the PikaOS installer, step by step.** From the first Welcome screen to the final review, this guide covers every page of the installer: partitioning, Secure Boot, swap, the rEFInd boot menu, your desktop choice, layout and software selection.
 
 > ⚠️ **BACKUP WARNING:** Before installing, it is your responsibility to back up all data. The installation erases all data on the selected drives and cannot be undone.
->
-> **Ensure you have backed up any important files before proceeding.** Data loss during installation is permanent and irreversible.
 
 # Step 1: Welcome {#step-1-welcome}
 

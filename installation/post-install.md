@@ -67,6 +67,10 @@ The "PikaOS First Setup" wizard walks you through eight steps. The screens below
 
 ![The PikaOS First Setup Ready for gaming step, step 7 of 8](/post-install-images/post-install-gaming.png)
 
+**Step 8: You're all set** — restart to finish setup; you can manage drivers and optional software later in Welcome.
+
+![The PikaOS First Setup You're all set step, step 8 of 8](/post-install-images/post-install-finish.png)
+
 ## Welcome App Overview {#welcome-app-overview}
 
 The Welcome app (Pika Hub) is PikaOS's central configuration interface, designed to help new users get started quickly while providing advanced options for experienced users.

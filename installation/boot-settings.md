@@ -67,7 +67,7 @@ You'll see the PikaOS boot menu with bird logo featuring:
 
 ## Step 4: Installer Loads {#step-4-installer-loads}
 
-The live environment takes a few minutes to load (5-15 minutes on slower hardware — don't interrupt the process). When the welcome screen appears, continue with the [Guided Installation](/installation/guided-install) guide.
+The live environment takes a few minutes to load (5-15 minutes on slower hardware — don't interrupt the process). When the welcome screen appears, continue with the [Guided Installation](/installation/guided-installation) guide.
 
 # Important Information for MSI Systems {#important-information-for-msi-systems}
 

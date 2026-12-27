@@ -1,3 +1,13 @@
+---
+title: Prepare USB
+description: 
+published: true
+date: 2026-12-27T21:56:09.490Z
+tags: 
+editor: markdown
+dateCreated: 2026-12-25T01:26:01.421Z
+---
+
 # Prepare USB {#prepare-usb}
 
 ---
@@ -22,7 +32,7 @@ For the full walkthrough, see [Verify the PikaOS ISO](/installation/verify-iso).
 
 | Item                                  | Status | Notes                                 |
 |:------------------------------------- |:------:|:------------------------------------- |
-| **Correct PikaOS edition downloaded** | ☐      | Zoolander, GNOME, KDE, Hyprland, Niri, or COSMIC |
+| **Correct PikaOS edition downloaded** | ☐      | Full ISO or Minimal ISO |
 | **USB drive ≥8GB capacity**         | ☐      | USB 3.0+ recommended for speed      |
 | **BIOS Secure Boot disabled**         | ☐      | Required for initial installation     |
 | **Important data backed up**          | ☐      | USB will be completely erased       |

@@ -43,13 +43,9 @@ Choose how the installer lays out the disk:
 | **Install alongside** | Shrinks an existing system (typically Windows) and installs PikaOS in the free space, keeping both | Dual-boot users who want a guided split |
 | **Manual partitioning** | Manual control over every partition and mount point | Advanced users, custom configurations |
 
-> 💡 **Tip:** For a typical installation select **Erase disk** — the top option. It provides the best balance of automation and customization. Installing next to Windows by hand instead? Follow the [Manual Dual Boot with Windows](/guides/manual-dual-boot-with-windows) guide.
-
 Pick the target disk in the **Choose an option** dropdown (hit **Refresh** if the list looks stale). The disk list shows device, type (NVMe/SATA SSD/HDD), capacity and used space.
 
 ![The PikaOS Installer Destination page showing Erase disk, Install alongside and Manual partitioning, the root filesystem choice, Set up Secure Boot and Advanced options](/installer-images/installer-destination.png)
-
-With a disk selected, the installer lists what is currently on it — partitions, sizes and filesystems — so you can double-check the target before it is overwritten.
 
 ![The Destination page with /dev/vda selected, showing its existing EFI, PikaOS and PikaRoot partitions](/installer-images/installer-destination-selected.png)
 
@@ -83,6 +79,8 @@ Choose whether your home directory lives on the same filesystem as the system or
 
 - **Same filesystem** (default) — root and `/home` share one partition; the simplest option and the right pick for most users
 - **Separate partition** — `/home` gets its own partition, keeping user data apart from the system files
+
+## Full-Disk Encryption (LUKS) {#full-disk-encryption-luks}
 
 Tick **Encrypt root and /home with LUKS** if you want full-disk encryption for root and home.
 
@@ -136,21 +134,19 @@ Pick the desktop environment you install first. The installer offers two:
 
 Once PikaOS is installed you can add other desktop environments or window managers — **GNOME, COSMIC, Hyprland, Niri or Mango** — in the [PikaOS Welcome app](/system-basics/pika-welcome) via **Welcome → Setup → Switch desktop**. They all run on the same PikaOS base and update with the rest of the system; the old desktop stays installed in case you want it back. The full comparison is on the [Desktop Editions](/getting-started/editions) page.
 
-> 💡 **Tip:** New to Linux? Start with one of these two. The tiling options offer the most customization but have a steeper learning curve.
-
 ![The Choose your desktop page with the Zoolander and KDE Plasma cards](/installer-images/installer-desktop.png)
 
 # Step 7: Choose Your Layout {#step-7-choose-your-layout}
 
-Pick where your panels sit and how new windows are arranged. The installer lists the layouts under **Panels** — Otter (default), Classic, Eleven, GNOME 2, PineApple, Unity and Vertical — the same set as the [Otter Layouts](/customization/otter-layouts) page, so you choose a complete interface style (top bar, bottom taskbar, dock on one side, and so on) instead of configuring panels by hand.
+Pick where your panels sit and how new windows are arranged. The installer lists the layouts under **Panels**: Otter (default), Classic, Eleven, GNOME 2, PineApple, Unity and Vertical. This is the same set as the [Otter Layouts](/customization/otter-layouts) page, so you choose a complete interface style (top bar, bottom taskbar, dock on one side, and so on) instead of configuring panels by hand.
 
-You can change both later — in the layout picker or in the **Zoolander Settings** menu.
+You can change both later in the layout picker or in the **Zoolander Settings** menu.
 
-The change takes effect straight away — no logout or restart required.
+The change takes effect straight away, with no logout or restart required.
 
 ![The Choose your layout page with the Panels section: Otter, Classic, Eleven, GNOME 2, PineApple, Unity and Vertical](/installer-images/installer-layout.png)
 
-Below the panels, the **Windows** section chooses how new windows are arranged: Dwindle (default), Master, Grid, Monocle, Spiral, Scrolling, Floating, Canvas, Side Shelves, Islands, Lanes, Accordion, Workbench, Pairs and Anchors. Each pick shows a one-line behaviour note — Dwindle, for instance, splits the focused tile in two for every new window.
+Below the panels, the **Windows** section chooses how new windows are arranged: Dwindle (default), Master, Grid, Monocle, Spiral, Scrolling, Floating, Canvas, Side Shelves, Islands, Lanes, Accordion, Workbench, Pairs and Anchors. Each pick shows a one-line behaviour note. Dwindle, for instance, splits the focused tile in two for every new window.
 
 ![The Windows section of the layout page: Dwindle, Master, Grid, Monocle, Spiral, Scrolling, Floating, Canvas, Side Shelves, Islands, Lanes, Accordion, Workbench, Pairs and Anchors](/installer-images/installer-layout-windows.png)
 
@@ -161,7 +157,7 @@ Pick the software you want installed alongside the system:
 - **Web browser** — pick **Chromium** (default), **Firefox**, or **Skip for now** if you would rather install a browser yourself later.
 - **Optional software** — toggle the ready-made stacks you want: **Gaming** (launchers, Wine and gaming tools) and **Office** (documents, spreadsheets and presentations).
 
-Everything chosen here is installed during the setup phase. You can add or remove anything later from the [Welcome app](/system-basics/pika-welcome) or the terminal — see [Additions to Debian](/advanced-and-internals/additions) for the full list of meta packages.
+> 💡 **Tip:** Everything chosen here is installed during the setup phase. You can add or remove anything later from the [Welcome app](/system-basics/pika-welcome) or the terminal; see [Additions to Debian](/advanced-and-internals/additions) for the full list of meta packages.
 
 ![The Choose your software page with the browser choice and the Gaming and Office toggles](/installer-images/installer-software.png)
 
@@ -176,11 +172,11 @@ The installer presents a summary of every choice — disk, language, keyboard, t
 - [ ] Swap, rEFInd and BOOTX64 settings match your machine
 - [ ] Desktop, layout and software choices as intended
 
-> ⚠️ **Warning:** Once you proceed, **all data on the selected drives will be erased**. There is no way back — check the summary carefully.
-
 When everything looks right, press the red **Erase and install** button. The installer then partitions the disk, copies files and shows progress (typically a few minutes); when it finishes, the system reboots into your new installation.
 
 ![The Review your installation summary panel with the red Erase and install button](/installer-images/installer-review.png)
+
+> ⚠️ **Warning:** Once you proceed, **all data on the selected drives will be erased**. There is no way back — check the summary carefully.
 
 # What's Next {#whats-next}
 

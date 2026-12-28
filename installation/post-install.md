@@ -43,6 +43,10 @@ Watch what happens while the desktop loads, then finish the welcome wizard.
 
 The "PikaOS First Setup" wizard walks you through eight steps. The screens below show what to expect on each one.
 
+**Step 1: Welcome** — the wizard opens on the "Welcome to PikaOS" overview with the remaining tasks listed; open the next step, or skip for now and come back later.
+
+![The PikaOS welcome wizard overview, step 1 of 8](/post-install-images/post-install-welcome.png)
+
 **Step 2: Internet** — your network connection is active; you can check for updates in the next steps, or continue without a connection and update later.
 
 ![The PikaOS First Setup Internet step, step 2 of 8](/post-install-images/post-install-internet.png)

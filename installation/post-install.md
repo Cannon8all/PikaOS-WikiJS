@@ -43,35 +43,53 @@ Watch what happens while the desktop loads, then finish the welcome wizard.
 
 The "PikaOS First Setup" wizard walks you through eight steps. The screens below show what to expect on each one.
 
-**Step 1: Welcome** — the wizard opens on the "Welcome to PikaOS" overview with the remaining tasks listed; open the next step, or skip for now and come back later.
+## Step 1: Welcome {#step-1-welcome}
+
+The wizard opens on the "Welcome to PikaOS" overview with the remaining tasks listed. Open the next step to continue, or skip for now and come back later — the same settings stay available in the Welcome app (Pika Hub), so nothing is lost by deferring.
 
 ![The PikaOS welcome wizard overview, step 1 of 8](/post-install-images/post-install-welcome.png)
 
-**Step 2: Internet** — your network connection is active; you can check for updates in the next steps, or continue without a connection and update later.
+## Step 2: Internet {#step-2-internet}
+
+Your network connection is active; you can check for updates in the next steps, or continue without a connection and update later. If you defer, run `pikman upgrade` soon after first boot — a fresh install should get its security patches and current kernel immediately.
 
 ![The PikaOS First Setup Internet step, step 2 of 8](/post-install-images/post-install-internet.png)
 
-**Step 3: Create your account** — choose the name and password you will use to sign in and approve system changes; the hostname defaults to `pikaos`.
+## Step 3: Create your account {#step-3-create-your-account}
+
+Choose the name and password you will use to sign in and approve system changes; the hostname defaults to `pikaos`.
 
 ![The PikaOS First Setup Create your account step, step 3 of 8](/post-install-images/post-install-account.png)
 
-**Step 4: System Updates** — review available updates and install them here, or continue and update later.
+## Step 4: System Updates {#step-4-system-updates}
+
+Review available updates and install them here, or continue and update later. Updating now installs the latest security patches, updates all installed applications, ensures the kernel is current, and fixes any installation-time issues.
+
+> ⚠️ **Warning:** Always update promptly after installation — outdated packages may have known vulnerabilities. You can also update later with `pikman upgrade`, or from the Welcome app, which lists System Updates as a critical task.
 
 ![The PikaOS First Setup System Updates step, step 4 of 8](/post-install-images/post-install-updates.png)
 
-**Step 5: Drivers for your hardware** — install drivers for your graphics card and other devices; pick from the compatible driver packages, and check for updates to refresh the list.
+## Step 5: Drivers for your hardware {#step-5-drivers-for-your-hardware}
+
+Install drivers for your graphics card and other devices; pick from the compatible driver packages, and check for updates to refresh the list. Changing graphics drivers may require a reboot, because proprietary NVIDIA/AMD drivers need to be reloaded — see [NVIDIA Drivers Setup](/hardware-and-drivers/nvidia-drivers) for full configuration.
 
 ![The PikaOS First Setup Drivers step, step 5 of 8](/post-install-images/post-install-drivers.png)
 
-**Step 6: Media codecs** — install additional video playback and encoding packages; if everything is already installed, the page says so.
+## Step 6: Media codecs {#step-6-media-codecs}
+
+Install additional video playback and encoding packages; if everything is already installed, the page says so. The codecs complement the media apps you can add later in the Welcome app (VLC, MPV, Audacity).
 
 ![The PikaOS First Setup Media codecs step, step 6 of 8](/post-install-images/post-install-codecs.png)
 
-**Step 7: Ready for gaming** — add PikaOS gaming tools, launchers, and compatibility packages.
+## Step 7: Ready for gaming {#step-7-ready-for-gaming}
+
+Add PikaOS gaming tools, launchers, and compatibility packages. Once setup is done, see the [Gaming Guide](/gaming/gaming-on-pikaos) and [Falcond](/gaming/falcond) to choose the right Proton version for your games.
 
 ![The PikaOS First Setup Ready for gaming step, step 7 of 8](/post-install-images/post-install-gaming.png)
 
-**Step 8: You're all set** — restart to finish setup; you can manage drivers and optional software later in Welcome.
+## Step 8: You're all set {#step-8-youre-all-set}
+
+Restart to finish setup. The wizard may instruct a reboot if the kernel was updated, graphics drivers changed, or system configuration was modified — final setup steps require a fresh session. After the reboot you can manage drivers and optional software later in the Welcome app.
 
 ![The PikaOS First Setup You're all set step, step 8 of 8](/post-install-images/post-install-finish.png)
 

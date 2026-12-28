@@ -62,7 +62,7 @@ Review available updates and install them here, or continue and update later. Up
 - Select the drivers that your device needs
 - Press **Install changes**
 
-Install drivers for your graphics card and other devices; pick from the compatible driver packages, and check for updates to refresh the list. The installer has already automatically installed the correct Nvidia driver or if needed the Nvidia Legacy driver.
+The installer already detects your GPU and installs the right driver at install time: newer NVIDIA cards get the current driver, while older cards get the [NVIDIA 580 legacy driver](/hardware-and-drivers/nvidia-580-legacy-setup) together with the LTS kernel. In this step you can refresh the list, install drivers for any other hardware, and review what is already in place. To switch NVIDIA driver versions later, see [NVIDIA Drivers](/hardware-and-drivers/nvidia-drivers); the Welcome app's [Driver Manager](/system-basics/pika-welcome) can install proprietary NVIDIA drivers and CPU microcode with one click.
 ![The PikaOS First Setup Drivers step, step 5 of 8](/post-install-images/post-install-drivers.png)
 
 ## Step 6: Media codecs {#step-6-media-codecs}

@@ -79,8 +79,15 @@ Shell docs, gesture references, and launcher shortcuts are also a click away fro
 
 The **Addons** section installs curated software bundles so a single entry point pulls in everything a use case needs:
 
-- **Office suite:** LibreOffice for documents and spreadsheets
+- **Install media codecs:** video playback and encoding packages for the apps you use
+- **Controller and VR udev rules:** device rules so gamepads, VR headsets, and specialty controllers work out of the box
+- **Microsoft Tryetype fonts:** Microsoft fonts for documents that need them
+- **Kdenlive video editor:** KDE non-linear video editor plus helpers
+- **Krita painter:** professional free painting program
+- **Blender:** free 3D creation suite
+- **OBS Studio:** recording and live streaming
 - **Fracture:** a native Vulkan FPS and aim trainer (~1 GB), handy for warming up or testing performance
+- **Office suite:** LibreOffice for documents and spreadsheets
 - Gaming tools and compatibility packages are covered during first-run setup (see the [Post-Install Guide](/installation/post-install)) and the [Gaming Guide](/gaming/gaming-on-pikaos)
 
 <img src="/system-basics/pika-welcome-addons.png" alt="The PikaOS Welcome Addons page with the Office suite and gaming options" width="827" style="margin-top:16px">

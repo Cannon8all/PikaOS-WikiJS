@@ -85,7 +85,7 @@ The **Addons** section installs curated software bundles so a single entry point
 
 - **Install media codecs:** video playback and encoding packages for the apps you use
 - **Controller and VR udev rules:** device rules so gamepads, VR headsets, and specialty controllers work out of the box
-- **Microsoft Tryetype fonts:** Microsoft fonts for documents that need them
+- **Microsoft TrueType fonts:** Microsoft fonts for documents that need them
 - **Kdenlive video editor:** KDE non-linear video editor plus helpers
 - **Krita painter:** professional free painting program
 - **Blender:** free 3D creation suite

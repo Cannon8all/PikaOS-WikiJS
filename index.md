@@ -18,16 +18,16 @@ dateCreated: 2026-12-12T18:59:01.200Z
 PikaOS ships just two ISO versions: the **Full ISO** and the **Minimal ISO**. There is no separate Standard or NVIDIA ISO, and the desktop environment is chosen by the installer.
 
 <div style="display:flex; flex-wrap:wrap; gap:12px;">
-  <a href="https://pika-os.com/#editions" style="flex:1 1 240px; display:block; padding:16px; border:1px solid #3a4049; border-radius:10px; background:#262a31; text-decoration:none; color:#e8eaed;">
-    <div style="font-weight:700; margin:6px 0 4px;">Full ISO</div>
-    <div style="font-size:13px; color:#9aa4b0;">Browsers, office suite, gaming apps, and NVIDIA drivers included</div>
-    <div style="font-size:12px; color:#ffde34; margin-top:8px;">Download →</div>
-  </a>
-  <a href="https://pika-os.com/#editions" style="flex:1 1 240px; display:block; padding:16px; border:1px solid #3a4049; border-radius:10px; background:#262a31; text-decoration:none; color:#e8eaed;">
-    <div style="font-weight:700; margin:6px 0 4px;">Minimal ISO</div>
-    <div style="font-size:13px; color:#9aa4b0;">Bare base system; desktops and apps are downloaded during install</div>
-    <div style="font-size:12px; color:#ffde34; margin-top:8px;">Download →</div>
-  </a>
+<a href="https://pika-os.com/#editions" style="flex:1 1 240px; display:block; padding:16px; border:1px solid #3a4049; border-radius:10px; background:#262a31; text-decoration:none; color:#e8eaed;">
+<div style="font-weight:700; margin:6px 0 4px;">Full ISO</div>
+<div style="font-size:13px; color:#9aa4b0;">Browsers, office suite, gaming apps, and NVIDIA drivers included</div>
+<div style="font-size:12px; color:#ffde34; margin-top:8px;">Download →</div>
+</a>
+<a href="https://pika-os.com/#editions" style="flex:1 1 240px; display:block; padding:16px; border:1px solid #3a4049; border-radius:10px; background:#262a31; text-decoration:none; color:#e8eaed;">
+<div style="font-weight:700; margin:6px 0 4px;">Minimal ISO</div>
+<div style="font-size:13px; color:#9aa4b0;">Bare base system; desktops and apps are downloaded during install</div>
+<div style="font-size:12px; color:#ffde34; margin-top:8px;">Download →</div>
+</a>
 </div>
 
 The iso detects your GPU and picks the driver, and older NVIDIA cards get the 580 driver with the LTS kernel. See [Which ISO to Download](/getting-started/which-iso) and the [Editions Guide](/getting-started/editions) to choose.
@@ -37,7 +37,7 @@ The iso detects your GPU and picks the driver, and older NVIDIA cards get the 58
 ## Documentation
 
 <details open>
-<summary><strong>🚀 Getting Started</strong> (4 pages)</summary>
+<summary><strong>Getting Started</strong> (4 pages)</summary>
 
 - [Introduction](/getting-started/intro): What PikaOS is, core specifications, and quick-start checklist
 - [Editions Guide](/getting-started/editions): Choose Zoolander, GNOME, KDE, Hyprland, Niri, or COSMIC
@@ -47,7 +47,7 @@ The iso detects your GPU and picks the driver, and older NVIDIA cards get the 58
 </details>
 
 <details open>
-<summary><strong>💿 Installation</strong> (6 pages)</summary>
+<summary><strong>Installation</strong> (6 pages)</summary>
 
 Read in order: overview → prepare USB → install → post-install.
 
@@ -61,7 +61,7 @@ Read in order: overview → prepare USB → install → post-install.
 </details>
 
 <details open>
-<summary><strong>🧰 System Basics</strong> (7 pages)</summary>
+<summary><strong>System Basics</strong> (7 pages)</summary>
 
 - [Pikman CLI](/system-basics/pikman-cli): Command-line package management (APT + Flatpak)
 - [Pikman GUI](/system-basics/pikman-gui): Graphical software and update manager
@@ -74,7 +74,7 @@ Read in order: overview → prepare USB → install → post-install.
 </details>
 
 <details open>
-<summary><strong>🖥️ Hardware & Drivers</strong> (3 pages)</summary>
+<summary><strong>Hardware & Drivers</strong> (3 pages)</summary>
 
 - [NVIDIA Drivers](/hardware-and-drivers/nvidia-drivers): Install and configure NVIDIA graphics
 - [Intel/AMD Drivers](/hardware-and-drivers/intel-amd-drivers): Open-source driver setup and profiles
@@ -83,7 +83,7 @@ Read in order: overview → prepare USB → install → post-install.
 </details>
 
 <details open>
-<summary><strong>🎮 Gaming</strong> (6 pages)</summary>
+<summary><strong>Gaming</strong> (6 pages)</summary>
 
 - [Gaming on PikaOS](/gaming/gaming-on-pikaos): Complete gaming overview: Proton versions, launch commands, Gamescope
 - [Anti-Cheat (EAC v2): Fortnite and Other EAC Games](/gaming/anti-cheat): Play Fortnite and other EAC games
@@ -95,7 +95,7 @@ Read in order: overview → prepare USB → install → post-install.
 </details>
 
 <details open>
-<summary><strong>🎨 Customization</strong> (2 pages)</summary>
+<summary><strong>Customization</strong> (2 pages)</summary>
 
 - [GNOME Layouts](/customization/gnome-layouts): Switch between Windows, macOS, Unity, and GNOME layouts
 - [Otter Layouts](/customization/otter-layouts): Switch between Otter, Classic, Eleven, GNOME 2, PineApple, Unity, and Vertical layouts
@@ -103,7 +103,7 @@ Read in order: overview → prepare USB → install → post-install.
 </details>
 
 <details open>
-<summary><strong>🧭 Guides</strong> (16 pages)</summary>
+<summary><strong>Guides</strong> (16 pages)</summary>
 
 - [Secure Boot](/guides/secure-boot): Enable Secure Boot with MOK enrollment
 - [Automount Disks](/guides/automount-disks): Configure persistent automatic disk mounting
@@ -125,7 +125,7 @@ Read in order: overview → prepare USB → install → post-install.
 </details>
 
 <details open>
-<summary><strong>🛠️ Troubleshooting</strong> (8 pages)</summary>
+<summary><strong>Troubleshooting</strong> (8 pages)</summary>
 
 Start with the common steps page — it covers terminal access, boot failures and bluescreens, greeter issues, keyboard problems, legacy NVIDIA cards, and supergfxctl/rEFInd recovery.
 
@@ -141,7 +141,7 @@ Start with the common steps page — it covers terminal access, boot failures an
 </details>
 
 <details open>
-<summary><strong>⚙️ Advanced & Internals</strong> (4 pages)</summary>
+<summary><strong>Advanced & Internals</strong> (4 pages)</summary>
 
 - [What PikaOS Changes from Debian](/advanced-and-internals/what-pikaos-changes-from-debian): System modifications overview
 - [Default Configuration](/advanced-and-internals/default-configuration): Default system settings reference
@@ -151,7 +151,7 @@ Start with the common steps page — it covers terminal access, boot failures an
 </details>
 
 <details open>
-<summary><strong>🤝 Contributing & Community</strong> (4 pages)</summary>
+<summary><strong>Contributing & Community</strong> (4 pages)</summary>
 
 - [Getting Involved](/getting-involved/overview): All ways to participate: development, design, docs, community
 - [Documentation Guidelines](/getting-involved/documentation-guidelines): Writing standards for wiki contributors

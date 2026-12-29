@@ -76,12 +76,22 @@ Desktops that were not on the ISO are fetched and installed through this same fl
 
 ## Switching Shells for Your Window Manager {#switching-shells-for-your-window-manager}
 
-Hyprland and Niri are window managers that pair with different **shells**, the layered experience on top. From the Welcome page you can pick between **Otter**, **Noctalia**, and **Dank Material Shell** with **Switch desktop shell**. Each pairing has its own guide:
+Hyprland and Niri are bare window managers: they move and tile your windows, but the look and feel around them comes from a **shell**, the layered experience on top. Welcome lets you swap that shell at any time with **Switch desktop shell** on the Welcome page.
 
-- [Otter Shell + Hyprland](/guides/otter-shell-hyprland) and [Otter Shell + Niri](/guides/otter-shell-niri)
-- [Noctalia + Hyprland](/guides/noctalia-hyprland) and [Noctalia + Niri](/guides/noctalia-niri)
+The shells you can pick from:
 
-Shell docs, gestures, and launcher shortcuts are a click away from the Welcome page.
+- **Otter Shell:** the PikaOS shell with layouts, keybinds, and its own companion app
+- **Noctalia Shell:** a polished shell with quick settings and widgets
+- **Dank Material Shell:** a Material Design take on the desktop
+
+Switching does not touch your window manager setup, so you can try each one and go back whenever you like. Setup guides for the popular pairings:
+
+- [Otter Shell on Hyprland](/guides/otter-shell-hyprland)
+- [Otter Shell on Niri](/guides/otter-shell-niri)
+- [Noctalia Shell on Hyprland](/guides/noctalia-hyprland)
+- [Noctalia Shell on Niri](/guides/noctalia-niri)
+
+Shell docs, gesture references, and launcher shortcuts are also a click away from the Welcome page under **Otter Shell docs** and **Shell tips**.
 
 ## Gaming and Office Metapackages {#gaming-and-office-metapackages}
 

@@ -4,9 +4,9 @@
 
 > 💡 **PikaOS Welcome:** Updates, drivers, extra apps and help in one place once PikaOS is installed.
 
-The Welcome app (Pika Hub) is the first thing you meet after installation — and the place you come back to whenever you want to tune your system. It is a Rust-based GTK4 + Libadwaita application that streamlines setup for new users while still offering the advanced knobs experienced users want. No terminal required (unless you prefer it).
+The Welcome app (Pika Hub) is the first thing you meet after installation, and the place you come back to whenever you want to tune your system. It streamlines setup for new users while still offering the advanced knobs experienced users want. No terminal required (unless you prefer it).
 
-![The PikaOS Welcome app](/system-basics/pika-welcome-sky.png)
+![The PikaOS Welcome app](/system-basics/pika-welcome-clean.png)
 
 **Key benefits:**
 
@@ -36,21 +36,21 @@ The features most users reach for first.
 
 ## Secure Boot and Anti-Cheat {#secure-boot-and-anti-cheat}
 
-Welcome can set up **Secure Boot** and the **anti-cheat boot mode** for you from Setup → **Secure Boot**. This is the easy path to playing **Easy Anti-Cheat (EAC v2)** games like Fortnite — the signing and boot configuration that used to be manual is handled with a few clicks.
+Welcome can set up **Secure Boot** and the **anti-cheat boot mode** for you from Setup → **Secure Boot**. This is the easy path to playing **Easy Anti-Cheat (EAC v2)** games like Fortnite: the signing and boot configuration that used to be manual is handled with a few clicks.
 
 ![The PikaOS Welcome Setup page with Secure Boot and Switch desktop options](/system-basics/pika-welcome-setup.png)
 
-For the full background — TPM 2.0 requirements, enrolling keys manually, and troubleshooting — see [Secure Boot](/guides/secure-boot) and [Anti-Cheat (EAC v2)](/gaming/anti-cheat).
+For the full background on TPM 2.0 requirements, enrolling keys manually, and troubleshooting, see [Secure Boot](/guides/secure-boot) and [Anti-Cheat (EAC v2)](/gaming/anti-cheat).
 
-## Switching Desktops — and Keeping the Old One {#switching-desktops--and-keeping-the-old-one}
+## Switching Desktops, and Keeping the Old One {#switching-desktops-and-keeping-the-old-one}
 
 Open Welcome, go to **Setup** and choose **Switch desktop**. You see what will be installed before you agree to it. The new desktop starts after a restart, and the old one stays installed in case you want it back.
 
-From the Setup page you can switch between GNOME, KDE Plasma, COSMIC, Zoolander, Hyprland, Niri, and MangOWM. Desktops that were not on the ISO are fetched and installed through this same flow — see [Which ISO to Download](/getting-started/which-iso) and the [Editions Guide](/getting-started/editions) for what each desktop brings.
+From the Setup page you can switch between GNOME, KDE Plasma, COSMIC, Zoolander, Hyprland, Niri, and MangOWM. Desktops that were not on the ISO are fetched and installed through this same flow. See [Which ISO to Download](/getting-started/which-iso) and the [Editions Guide](/getting-started/editions) for what each desktop brings.
 
 ## Switching Shells for Your Window Manager {#switching-shells-for-your-window-manager}
 
-Hyprland and Niri are window managers that pair with different **shells** — the layered experience on top. From the Welcome page you can pick between **Otter**, **Noctalia**, and **Dank Material Shell** with **Switch desktop shell**. Each pairing has its own guide:
+Hyprland and Niri are window managers that pair with different **shells**, the layered experience on top. From the Welcome page you can pick between **Otter**, **Noctalia**, and **Dank Material Shell** with **Switch desktop shell**. Each pairing has its own guide:
 
 - [Otter Shell + Hyprland](/guides/otter-shell-hyprland) and [Otter Shell + Niri](/guides/otter-shell-niri)
 - [Noctalia + Hyprland](/guides/noctalia-hyprland) and [Noctalia + Niri](/guides/noctalia-niri)
@@ -61,8 +61,8 @@ Shell docs, gestures, and launcher shortcuts are a click away from the Welcome p
 
 The **Addons** section installs curated software bundles so a single entry point pulls in everything a use case needs:
 
-- **Office suite** — LibreOffice for documents and spreadsheets
-- **Fracture** — a native Vulkan FPS and aim trainer (~1 GB), handy for warming up or testing performance
+- **Office suite:** LibreOffice for documents and spreadsheets
+- **Fracture:** a native Vulkan FPS and aim trainer (~1 GB), handy for warming up or testing performance
 - Gaming tools and compatibility packages are covered during first-run setup (see the [Post-Install Guide](/installation/post-install)) and the [Gaming Guide](/gaming/gaming-on-pikaos)
 
 ## Additional Software: Krita, OBS, Blender, and More {#additional-software-krita-obs-blender-and-more}
@@ -78,14 +78,14 @@ Also in **Addons**, pick the creative and utility apps you want:
 | **OBS Studio** | Recording and live streaming |
 | **Kdenlive video editor** | KDE non-linear video editor plus helpers |
 
-Everything installs from the same list — no repository hunting.
+Everything installs from the same list, with no repository hunting.
 
 ## Getting Help and Reporting Issues {#getting-help-and-reporting-issues}
 
 The **Troubleshoot** section turns your system state into something you can share:
 
-- **Report a problem** — checks this computer and gets you a link to show whoever helps you, so support starts from real data instead of guesswork
-- **PikaOS wiki** — known issues and their solutions, searchable from the app
+- **Report a problem:** checks this computer and gets you a link to show whoever helps you, so support starts from real data instead of guesswork
+- **PikaOS wiki:** known issues and their solutions, searchable from the app
 
 ![The PikaOS Welcome Troubleshoot page](/system-basics/pika-welcome-troubleshoot.png)
 
@@ -99,12 +99,12 @@ The Setup section collects the essential maintenance in one place:
 | :--- | :--- |
 | **Update my system** | Update applications and system packages |
 | **Setup printer support** | Install CUPS and printer drivers |
-| **Open Driver Manager** | Drivers for graphics and other devices — see [NVIDIA Drivers](/hardware-and-drivers/nvidia-drivers) and [Device Manager](/system-basics/pikaos-device-manager) |
-| **Open Kernel Manager** | Switch kernel versions and SCX schedulers — see [Kernel Manager](/system-basics/kernel-manager) |
+| **Open Driver Manager** | Drivers for graphics and other devices; see [NVIDIA Drivers](/hardware-and-drivers/nvidia-drivers) and [Device Manager](/system-basics/pikaos-device-manager) |
+| **Open Kernel Manager** | Switch kernel versions and SCX schedulers; see [Kernel Manager](/system-basics/kernel-manager) |
 | **Secure Boot** | Set up Secure Boot and the anti-cheat boot mode |
 | **Switch desktop** | Change desktop environments with a preview of what gets installed |
 
-> 💡 **Tip:** Each task is independent — complete them in any order, or come back later. Nothing expires.
+> 💡 **Tip:** Each task is independent. Complete them in any order, or come back later. Nothing expires.
 
 # Recommended Additions {#recommended-additions}
 

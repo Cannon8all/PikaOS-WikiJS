@@ -17,7 +17,7 @@ The Welcome app (Pika Hub) is the first thing you meet after installation, and t
 
 > ℹ️ **Info:** The Welcome app opens automatically at startup for new users. Disable this with the `Show on startup` toggle at the bottom of the window.
 
-The app is organized into six sections:
+## The app is organized into six sections {#the-app-is-organized-into-six-sections}
 
 <div style="display:flex; flex-direction:column; gap:0.6em;">
   <div style="display:flex; gap:1em; align-items:baseline;">

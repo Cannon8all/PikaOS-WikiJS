@@ -2,7 +2,7 @@
 title: Pika Welcome
 description: 
 published: true
-date: 2026-12-29T03:57:59.996Z
+date: 2026-12-29T04:10:33.479Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-12T20:11:49.956Z
@@ -35,7 +35,8 @@ The features most users reach for first.
 
 # Secure Boot and Anti-Cheat {#secure-boot-and-anti-cheat}
 
-Welcome can set up **Secure Boot** and the **anti-cheat boot mode** for you from Setup → **Secure Boot**. This is the easy path to playing **Easy Anti-Cheat (EAC v2)** games like Fortnite: the signing and boot configuration that used to be manual is handled with a few clicks.
+Welcome can set up **Secure Boot** and the **anti-cheat boot mode** for you from Setup → **Secure Boot**. 
+This is the easy path to playing **Easy Anti-Cheat (EAC v2)** games like Fortnite: the signing and boot configuration that used to be manual is handled with a few clicks.
 
 <img src="/system-basics/pika-welcome-setup.png" alt="The PikaOS Welcome Setup page with Secure Boot and Switch desktop options" width="827" style="margin-top:16px">
 
@@ -43,7 +44,8 @@ For the full background on TPM 2.0 requirements, enrolling keys manually, and tr
 
 # Switching Desktops, and Keeping the Old One {#switching-desktops-and-keeping-the-old-one}
 
-Open Welcome, go to **Setup** and choose **Switch desktop**. You see what will be installed before you agree to it. The new desktop starts after a restart, and the old one stays installed in case you want it back.
+Open Welcome, go to **Setup** and choose **Switch desktop**. You see what will be installed before you agree to it. 
+The new desktop starts after a restart, and the old one stays installed in case you want it back.
 
 From the Setup page you can switch between:
 
@@ -55,15 +57,17 @@ From the Setup page you can switch between:
 - Niri
 - Mango
 
-Desktops that were not on the ISO are fetched and installed through this same flow. See [Which ISO to Download](/getting-started/which-iso) and the [Editions Guide](/getting-started/editions) for what each desktop brings.
-
 <img src="/system-basics/pika-welcome-setup.png" alt="The PikaOS Welcome Setup page with the Switch desktop option" width="827" style="margin-top:16px">
 
+Desktops that were not on the ISO are fetched and installed through this same flow. See the [Editions Guide](/getting-started/editions) for what each desktop brings.
+
+
 # Switching Shells for Your Window Manager {#switching-shells-for-your-window-manager}
+Open Welcome, go to **Welcome** and choose **Switch desktop shell**.
 
 Hyprland and Niri are bare window managers: they move and tile your windows, but the look and feel around them comes from a **shell**, the layered experience on top. Welcome lets you swap that shell at any time with **Switch desktop shell** on the Welcome page.
 
-The shells you can pick from:
+The shells you can pick from are:
 
 - **Otter Shell:** the PikaOS shell with layouts, keybinds, and its own companion app
 - **Noctalia Shell:** a polished shell with quick settings and widgets
@@ -88,7 +92,7 @@ The **Addons** section installs curated software bundles so a single entry point
 - **OBS Studio:** recording and live streaming
 - **Fracture:** a native Vulkan FPS and aim trainer (~1 GB), handy for warming up or testing performance
 - **Office suite:** LibreOffice for documents and spreadsheets
-- Gaming tools and compatibility packages are covered during first-run setup (see the [Post-Install Guide](/installation/post-install)) and the [Gaming Guide](/gaming/gaming-on-pikaos)
+
 
 <img src="/system-basics/pika-welcome-addons.png" alt="The PikaOS Welcome Addons page with the Office suite and gaming options" width="827" style="margin-top:16px">
 

@@ -23,3 +23,4 @@ Enable HDR in games for vulkan driver that don't support wayland HDR color manag
 # Do i need this if i have an AMD/Intel GPU?
 
 No.
+<!-- wiki-sync -->

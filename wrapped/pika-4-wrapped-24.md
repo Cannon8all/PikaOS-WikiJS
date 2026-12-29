@@ -63,3 +63,4 @@ dateCreated: 2026-12-29T05:00:00.000Z
 *Want to support PikaOS? Consider donating at: [https://ko-fi.com/pikaos](https://ko-fi.com/pikaos)*
 
 *We are also looking for Wiki editors, if you are interested please speak to Cosmo or Ferreo on Discord*
+<!-- wiki-sync -->

@@ -133,3 +133,4 @@ Ensure that everything listed is accurate and then select the red (Confirm & Ins
 ![partitioning8.png](/partitioning-images/partitioning8.png)
 
 Continue to the next section of the installation wiki
+<!-- wiki-sync -->

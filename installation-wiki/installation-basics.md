@@ -83,3 +83,4 @@ Reboot when the wizard instructs you to.
 Your installation is now complete.
 
 After the final reboot, you will be greeted by the Pika Hub application, which will guide you through the next steps of using your new system.
+<!-- wiki-sync -->

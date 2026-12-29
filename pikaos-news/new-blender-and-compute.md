@@ -19,3 +19,4 @@ dateCreated: 2026-12-29T05:00:00.000Z
 - Synced and patched CUDA from nvidia offical repository (main driver is still a custom package)
 
 - Synced intel oneAPI
+<!-- wiki-sync -->

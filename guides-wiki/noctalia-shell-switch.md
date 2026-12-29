@@ -179,3 +179,4 @@ Check out the official Noctalia Wiki for additional window appearance and blur c
 https://docs.noctalia.dev/noctalia/compositor-settings/hyprland/
 
 Restart your session to see the changes.
+<!-- wiki-sync -->

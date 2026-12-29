@@ -154,3 +154,5 @@ Start with the common steps page — it covers terminal access, boot failures an
 - **Source code & packages:** [git.pika-os.com](https://git.pika-os.com)
 - **Report a wiki problem:** [Feedback & Support](/getting-involved/feedback)
 
+
+Archived snapshot of the pre-style-3 table index.

@@ -14,8 +14,8 @@ With the latest drivers, kernel, gaming stack, development tools, and content cr
 - **Packages:** O3 · LTO · x86-64-v3 optimized across repositories
 - **Kernel:** Custom performance build with CachyOS patches and switchable SCX schedulers
 - **Graphics:** Latest Mesa, NVIDIA, and full compute stacks (**ROCm**, **CUDA**, **OneAPI**)
-- **Installation:** XFS · Btrfs · EXT4 — your choice
-- **Source:** Open source — every package and tool on our Gitea
+- **Installation:** XFS, Btrfs or EXT4, your choice
+- **Source:** Open source: every package and tool on our Gitea
 
 > 💡 **Tip:** Need the details? Our wiki covers installs, drivers, tools, and troubleshooting comprehensively.
 
@@ -71,9 +71,9 @@ Update **APT** and **Flatpak** with Pikman, switch kernels and schedulers, manag
 Before you begin, make sure you have:
 
 1. ✅ **Downloaded the ISO:** Grab the latest PikaOS image from [pika-os.com](https://pika-os.com/#editions)
-2. ✅ **Verified the checksum:** Confirm the download isn't corrupted — see [Verify the PikaOS ISO](/installation/verify-iso)
+2. ✅ **Verified the checksum:** Confirm the download isn't corrupted, see [Verify the PikaOS ISO](/installation/verify-iso)
 3. ✅ **Created installation media:** USB drive, 8 GB minimum
-4. ✅ **Checked your firmware:** Secure Boot, CSM and SATA settings — see the [BIOS Checklist](/getting-started/bios-checklist)
+4. ✅ **Checked your firmware:** Secure Boot, CSM and SATA settings, see the [BIOS Checklist](/getting-started/bios-checklist)
 5. ✅ **Backed up your data:** The installer erases the target drive
 
 > 💡 **Tip:** A few minutes in the BIOS checklist now saves a failed install later.

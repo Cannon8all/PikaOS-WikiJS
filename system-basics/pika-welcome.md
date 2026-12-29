@@ -17,6 +17,17 @@ The Welcome app (Pika Hub) is the first thing you meet after installation, and t
 
 > ℹ️ **Info:** The Welcome app opens automatically at startup for new users. Disable this with the `Show on startup` toggle at the bottom of the window.
 
+The app is organized into six sections:
+
+| Section | What it does |
+| :--- | :--- |
+| **Welcome** | Overview and quick links: shell docs, tips, desktop shell switching, issue reporting |
+| **Setup** | Updates, drivers, printer support, Secure Boot, kernel manager, desktop switching |
+| **Addons** | Optional application bundles: creative tools, games, office suite |
+| **Look** | Appearance and shell customization |
+| **Troubleshoot** | Report a problem, browse known issues |
+| **Community / Contribute** | Ways to get help and participate in PikaOS |
+
 # Highlights {#highlights}
 
 The features most users reach for first.

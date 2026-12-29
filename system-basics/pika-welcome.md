@@ -57,6 +57,8 @@ From the Setup page you can switch between:
 
 Desktops that were not on the ISO are fetched and installed through this same flow. See [Which ISO to Download](/getting-started/which-iso) and the [Editions Guide](/getting-started/editions) for what each desktop brings.
 
+<img src="/system-basics/pika-welcome-setup.png" alt="The PikaOS Welcome Setup page with the Switch desktop option" width="827" style="margin-top:16px">
+
 # Switching Shells for Your Window Manager {#switching-shells-for-your-window-manager}
 
 Hyprland and Niri are bare window managers: they move and tile your windows, but the look and feel around them comes from a **shell**, the layered experience on top. Welcome lets you swap that shell at any time with **Switch desktop shell** on the Welcome page.
@@ -70,6 +72,8 @@ The shells you can pick from:
 Switching does not touch your window manager setup, so you can try each one and go back whenever you like.
 
 Shell docs, gesture references, and launcher shortcuts are also a click away from the Welcome page under **Otter Shell docs** and **Shell tips**.
+
+<img src="/system-basics/pika-welcome-clean.png" alt="The PikaOS Welcome page with the Switch desktop shell option" width="827" style="margin-top:16px">
 
 # Gaming and Office Metapackages {#gaming-and-office-metapackages}
 

@@ -84,12 +84,7 @@ The shells you can pick from:
 - **Noctalia Shell:** a polished shell with quick settings and widgets
 - **Dank Material Shell:** a Material Design take on the desktop
 
-Switching does not touch your window manager setup, so you can try each one and go back whenever you like. Setup guides for the popular pairings:
-
-- [Otter Shell on Hyprland](/guides/otter-shell-hyprland)
-- [Otter Shell on Niri](/guides/otter-shell-niri)
-- [Noctalia Shell on Hyprland](/guides/noctalia-hyprland)
-- [Noctalia Shell on Niri](/guides/noctalia-niri)
+Switching does not touch your window manager setup, so you can try each one and go back whenever you like.
 
 Shell docs, gesture references, and launcher shortcuts are also a click away from the Welcome page under **Otter Shell docs** and **Shell tips**.
 

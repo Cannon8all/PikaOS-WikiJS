@@ -2,7 +2,7 @@
 title: Pika Welcome
 description: 
 published: true
-date: 2026-12-29T03:51:25.225Z
+date: 2026-12-29T03:57:28.030Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-12T20:11:49.956Z
@@ -102,36 +102,3 @@ The Welcome page and the **Community / Contribute** sections connect you with th
 - The [Discord community](https://discord.gg/Ky4tUXkMZE) for chatting with other users
 - [Getting Involved](/getting-involved/overview) if you want to contribute development, design, or documentation
 
-# Setup Tasks {#setup-tasks}
-
-The Setup section collects the essential maintenance in one place:
-
-| Task | Description |
-| :--- | :--- |
-| **Update my system** | Update applications and system packages |
-| **Setup printer support** | Install CUPS and printer drivers |
-| **Open Driver Manager** | Drivers for graphics and other devices; see [NVIDIA Drivers](/hardware-and-drivers/nvidia-drivers) and [Device Manager](/system-basics/pikaos-device-manager) |
-| **Open Kernel Manager** | Switch kernel versions and SCX schedulers; see [Kernel Manager](/system-basics/kernel-manager) |
-| **Secure Boot** | Set up Secure Boot and the anti-cheat boot mode |
-| **Switch desktop** | Change desktop environments with a preview of what gets installed |
-
-> 💡 **Tip:** Each task is independent. Complete them in any order, or come back later. Nothing expires.
-
-# Recommended Additions {#recommended-additions}
-
-Hand-picked tools and packages for gamers and creative professionals:
-
-## Gaming Essentials {#gaming-essentials}
-
-| Package | Purpose |
-| :--- | :--- |
-| **PikaOS Game Utilities** | One-click install for Steam, Lutris, MangoHud, VKBasalt, Wine, Winetricks, and more |
-| **Game Utilities Extras** | Additional launchers: Heroic Games Launcher and Bottles |
-
-## Hardware Support {#hardware-support}
-
-| Package | Purpose |
-| :--- | :--- |
-| **Device Configs for Controllers & VR Gear** | Udev rules for HID gamepads, VR devices, and specialty controllers |
-
-> 💡 **Tip:** These additions are optional but highly recommended for an optimal gaming experience.

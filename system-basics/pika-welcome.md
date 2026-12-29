@@ -2,7 +2,7 @@
 title: Pika Welcome
 description: 
 published: true
-date: 2026-12-29T03:57:28.030Z
+date: 2026-12-29T03:57:59.996Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-12T20:11:49.956Z
@@ -14,7 +14,7 @@ dateCreated: 2026-12-12T20:11:49.956Z
 
 > 💡 **PikaOS Welcome:** Updates, drivers, extra apps and help in one place once PikaOS is installed.
 
-The Welcome app (Pika Hub) is the first thing you meet after installation, and the place you come back to whenever you want to tune your system. It streamlines setup for new users while still offering the advanced knobs experienced users want. No terminal required (unless you prefer it).
+The Welcome app is the first thing you meet after installation, and the place you come back to whenever you want to tune your system. It streamlines setup for new users while still offering the advanced knobs experienced users want. No terminal required (unless you prefer it).
 
 **Key benefits:**
 

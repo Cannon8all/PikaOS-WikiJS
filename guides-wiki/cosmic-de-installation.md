@@ -1,6 +1,6 @@
 ---
-title: System76 Cosmic DE Installation guide
-description: Status of Cosmic on PikaOS
+title: "System76 Cosmic DE Installation guide"
+description: "Status of Cosmic on PikaOS"
 published: true
 date: 2026-12-29T05:00:00.000Z
 tags:

@@ -1,6 +1,6 @@
 ---
-title: What Makes PikaOS Different?
-description: PikaOS isn’t just another Linux distro — it’s built for speed, simplicity, and flexibility, with a growing set
+title: "What Makes PikaOS Different?"
+description: "PikaOS isn’t just another Linux distro — it’s built for speed, simplicity, and flexibility, with a growing set"
 published: true
 date: 2026-12-29T05:00:00.000Z
 tags:

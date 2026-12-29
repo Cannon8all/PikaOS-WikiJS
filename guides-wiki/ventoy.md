@@ -1,6 +1,6 @@
 ---
-title: Ventoy 🤝 PikaOS
-description: Yeah it should work.
+title: "Ventoy 🤝 PikaOS"
+description: "Yeah it should work."
 published: true
 date: 2026-12-29T05:00:00.000Z
 tags:

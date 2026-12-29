@@ -1,6 +1,6 @@
 ---
-title: Automatic Partitioning Advanced Options
-description: This guide walks you through automatic partitioning with advanced options for your PikaOS installation.
+title: "Automatic Partitioning Advanced Options"
+description: "This guide walks you through automatic partitioning with advanced options for your PikaOS installation."
 published: true
 date: 2026-12-29T05:00:00.000Z
 tags:

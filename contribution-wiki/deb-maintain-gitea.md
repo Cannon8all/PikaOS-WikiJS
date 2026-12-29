@@ -1,6 +1,6 @@
 ---
-title: Maintaining DEB Packages on Gitea
-description: ## Getting the build template
+title: "Maintaining DEB Packages on Gitea"
+description: "## Getting the build template"
 published: true
 date: 2026-12-29T05:00:00.000Z
 tags:

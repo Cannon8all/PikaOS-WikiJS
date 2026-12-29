@@ -1,6 +1,6 @@
 ---
-title: GTK3 Themes don't stick in GNOME
-description: The GTK3 Theme I set keeps random changing reseting.
+title: "GTK3 Themes don't stick in GNOME"
+description: "The GTK3 Theme I set keeps random changing reseting."
 published: true
 date: 2026-12-29T05:00:00.000Z
 tags:

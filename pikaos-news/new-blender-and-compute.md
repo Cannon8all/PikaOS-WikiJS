@@ -1,6 +1,6 @@
 ---
-title: PikaOS new Blender and Compute
-description: ## To make this build work we:
+title: "PikaOS new Blender and Compute"
+description: "## To make this build work we:"
 published: true
 date: 2026-12-29T05:00:00.000Z
 tags:

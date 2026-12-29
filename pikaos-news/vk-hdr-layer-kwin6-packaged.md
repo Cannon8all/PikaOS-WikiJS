@@ -1,6 +1,6 @@
 ---
-title: [19/02/2026]: vk-hdr-layer-kwin6 Packaged!
-description: PikaOS maintainers have added a package for [https://github.com/Zamundaaa/VK_hdr_layer](https://github.com/Zam
+title: "[19/02/2026]: vk-hdr-layer-kwin6 Packaged!"
+description: "PikaOS maintainers have added a package for [https://github.com/Zamundaaa/VK_hdr_layer](https://github.com/Zam"
 published: true
 date: 2026-12-29T05:00:00.000Z
 tags:

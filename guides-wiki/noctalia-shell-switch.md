@@ -1,6 +1,6 @@
 ---
-title: Noctalia-Shell V5 installation guide for Hyprland
-description: Optionally before editing configuration files backup your previous configuration located in:
+title: "Noctalia-Shell V5 installation guide for Hyprland"
+description: "Optionally before editing configuration files backup your previous configuration located in:"
 published: true
 date: 2026-12-29T05:00:00.000Z
 tags:

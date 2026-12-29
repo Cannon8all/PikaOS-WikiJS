@@ -1,6 +1,6 @@
 ---
-title: Adding Documentation and Wiki entries
-description: We currently have no need for wiki contributors but this could change in the future, the best way to stay in t
+title: "Adding Documentation and Wiki entries"
+description: "We currently have no need for wiki contributors but this could change in the future, the best way to stay in t"
 published: true
 date: 2026-12-29T05:00:00.000Z
 tags:

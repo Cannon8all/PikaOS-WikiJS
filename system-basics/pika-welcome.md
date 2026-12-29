@@ -1,38 +1,110 @@
-# PikaOS Welcome — First-Boot Setup Assistant {#pikaos-welcome--first-boot-setup-assistant}
+# PikaOS Welcome {#pikaos-welcome}
 
 ---
 
-> 💡 **Overview:** The PikaOS Welcome App is a Rust-based GTK4 + Libadwaita application that streamlines the setup process for new users. It provides a curated, centralized experience to configure your desktop environment quickly—no terminal required (unless you prefer it).
+> 💡 **PikaOS Welcome:** Updates, drivers, extra apps and help in one place once PikaOS is installed.
 
-**Key Benefits:**
+The Welcome app (Pika Hub) is the first thing you meet after installation — and the place you come back to whenever you want to tune your system. It is a Rust-based GTK4 + Libadwaita application that streamlines setup for new users while still offering the advanced knobs experienced users want. No terminal required (unless you prefer it).
 
-- Never miss critical drivers or codecs
-- Install gaming tools and configure peripherals easily
-- No need to dig through documentation or wonder what you forgot
+![The PikaOS Welcome app](/system-basics/pika-welcome-sky.png)
 
-> ⚙️ **Default Behavior:** The Welcome App opens automatically at each startup for new users. Disable this by unchecking the `Show on startup` box in the top-left corner of the window.
+**Key benefits:**
 
-![The PikaOS Welcome app](/welcome.png)
+- Never miss critical drivers, codecs, or updates
+- Switch desktops, shells, and kernels without hunting through documentation
+- Install gaming and office stacks with one click
+- Get help and report issues without leaving the app
 
-# Key Features {#key-features}
+> ⚙️ **Default behavior:** The Welcome app opens automatically at startup for new users. Disable this with the `Show on startup` toggle at the bottom of the window.
 
-The welcome app collects the essential first-run setup in one place.
+## The Sidebar {#the-sidebar}
 
-## Setup Steps {#setup-steps}
+The app is organized into six sections:
 
-Quickly install, configure, and maintain essential components:
+| Section | What it does |
+| :--- | :--- |
+| **Welcome** | Overview and quick links: shell docs, tips, desktop shell switching, issue reporting |
+| **Setup** | Updates, drivers, printer support, Secure Boot, kernel manager, desktop switching |
+| **Addons** | Optional application bundles: creative tools, games, office suite |
+| **Look** | Appearance and shell customization |
+| **Troubleshoot** | Report a problem, browse known issues |
+| **Community / Contribute** | Ways to get help and participate in PikaOS |
+
+# Highlights {#highlights}
+
+The features most users reach for first.
+
+## Secure Boot and Anti-Cheat {#secure-boot-and-anti-cheat}
+
+Welcome can set up **Secure Boot** and the **anti-cheat boot mode** for you from Setup → **Secure Boot**. This is the easy path to playing **Easy Anti-Cheat (EAC v2)** games like Fortnite — the signing and boot configuration that used to be manual is handled with a few clicks.
+
+![The PikaOS Welcome Setup page with Secure Boot and Switch desktop options](/system-basics/pika-welcome-setup.png)
+
+For the full background — TPM 2.0 requirements, enrolling keys manually, and troubleshooting — see [Secure Boot](/guides/secure-boot) and [Anti-Cheat (EAC v2)](/gaming/anti-cheat).
+
+## Switching Desktops — and Keeping the Old One {#switching-desktops--and-keeping-the-old-one}
+
+Open Welcome, go to **Setup** and choose **Switch desktop**. You see what will be installed before you agree to it. The new desktop starts after a restart, and the old one stays installed in case you want it back.
+
+From the Setup page you can switch between GNOME, KDE Plasma, COSMIC, Zoolander, Hyprland, Niri, and MangOWM. Desktops that were not on the ISO are fetched and installed through this same flow — see [Which ISO to Download](/getting-started/which-iso) and the [Editions Guide](/getting-started/editions) for what each desktop brings.
+
+## Switching Shells for Your Window Manager {#switching-shells-for-your-window-manager}
+
+Hyprland and Niri are window managers that pair with different **shells** — the layered experience on top. From the Welcome page you can pick between **Otter**, **Noctalia**, and **Dank Material Shell** with **Switch desktop shell**. Each pairing has its own guide:
+
+- [Otter Shell + Hyprland](/guides/otter-shell-hyprland) and [Otter Shell + Niri](/guides/otter-shell-niri)
+- [Noctalia + Hyprland](/guides/noctalia-hyprland) and [Noctalia + Niri](/guides/noctalia-niri)
+
+Shell docs, gestures, and launcher shortcuts are a click away from the Welcome page.
+
+## Gaming and Office Metapackages {#gaming-and-office-metapackages}
+
+The **Addons** section installs curated software bundles so a single entry point pulls in everything a use case needs:
+
+- **Office suite** — LibreOffice for documents and spreadsheets
+- **Fracture** — a native Vulkan FPS and aim trainer (~1 GB), handy for warming up or testing performance
+- Gaming tools and compatibility packages are covered during first-run setup (see the [Post-Install Guide](/installation/post-install)) and the [Gaming Guide](/gaming/gaming-on-pikaos)
+
+## Additional Software: Krita, OBS, Blender, and More {#additional-software-krita-obs-blender-and-more}
+
+Also in **Addons**, pick the creative and utility apps you want:
+
+![The PikaOS Welcome Addons page with creative and utility apps](/system-basics/pika-welcome-addons.png)
+
+| App | What it is |
+| :--- | :--- |
+| **Krita painter** | Professional free painting program |
+| **Blender 3D suite** | Free 3D creation suite |
+| **OBS Studio** | Recording and live streaming |
+| **Kdenlive video editor** | KDE non-linear video editor plus helpers |
+
+Everything installs from the same list — no repository hunting.
+
+## Getting Help and Reporting Issues {#getting-help-and-reporting-issues}
+
+The **Troubleshoot** section turns your system state into something you can share:
+
+- **Report a problem** — checks this computer and gets you a link to show whoever helps you, so support starts from real data instead of guesswork
+- **PikaOS wiki** — known issues and their solutions, searchable from the app
+
+![The PikaOS Welcome Troubleshoot page](/system-basics/pika-welcome-troubleshoot.png)
+
+Beyond that, the Welcome page and the **Community / Contribute** sections link the ways to interact with PikaOS: the Git forge for issues and merge requests, the [Discord community](https://discord.gg/Ky4tUXkMZE), and [Getting Involved](/getting-involved/overview) if you want to contribute development, design, or documentation.
+
+# Setup Tasks {#setup-tasks}
+
+The Setup section collects the essential maintenance in one place:
 
 | Task | Description |
 | :--- | :--- |
-| **Update My System** | Launches the pikman Update Manager to update all installed packages |
-| **Install Patented Media Codecs and Libraries** | Adds FFMPEG, VA-API, and more for out-of-box video/audio playback |
-| **Setup Printer Support** | Installs CUPS and printer drivers (excluded by default for security) |
-| **Open Driver Manager** | Install proprietary NVIDIA drivers, CPU microcode, and more with one click |
-| **Open Kernel Manager** | Switch between kernel versions and schedulers for performance tuning |
-| **Software Manager Access** | Launch the PikaOS Software Manager to explore and install packages |
-| **Install WebApps** | Run web apps (Spotify, Discord, etc.) as native windows using your browser |
+| **Update my system** | Update applications and system packages |
+| **Setup printer support** | Install CUPS and printer drivers |
+| **Open Driver Manager** | Drivers for graphics and other devices — see [NVIDIA Drivers](/hardware-and-drivers/nvidia-drivers) and [Device Manager](/system-basics/pikaos-device-manager) |
+| **Open Kernel Manager** | Switch kernel versions and SCX schedulers — see [Kernel Manager](/system-basics/kernel-manager) |
+| **Secure Boot** | Set up Secure Boot and the anti-cheat boot mode |
+| **Switch desktop** | Change desktop environments with a preview of what gets installed |
 
-> 💡 **Tip:** Each task is designed to be completed in any order based on your needs. You can return to complete remaining steps later.
+> 💡 **Tip:** Each task is independent — complete them in any order, or come back later. Nothing expires.
 
 # Recommended Additions {#recommended-additions}
 
@@ -52,13 +124,3 @@ Hand-picked tools and packages for gamers and creative professionals:
 | **Device Configs for Controllers & VR Gear** | Udev rules for HID gamepads, VR devices, and specialty controllers |
 
 > 💡 **Tip:** These additions are optional but highly recommended for an optimal gaming experience.
-
-# Other Stuff {#other-stuff}
-
-The Welcome App includes additional features to explore:
-
-- Custom configuration options
-- Advanced setup tools
-- Quick access to system utilities
-
-> ℹ️ **Info:** The Welcome App is designed to be intuitive and user-friendly. All major setup tasks are accessible through the graphical interface.

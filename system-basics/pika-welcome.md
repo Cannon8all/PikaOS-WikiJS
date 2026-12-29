@@ -102,13 +102,6 @@ Also in **Addons**, pick the creative and utility apps you want:
 
 <img src="/system-basics/pika-welcome-addons.png" alt="The PikaOS Welcome Addons page with creative and utility apps" width="827" style="margin-top:16px">
 
-| App | What it is |
-| :--- | :--- |
-| **Krita painter** | Professional free painting program |
-| **Blender 3D suite** | Free 3D creation suite |
-| **OBS Studio** | Recording and live streaming |
-| **Kdenlive video editor** | KDE non-linear video editor plus helpers |
-
 Everything installs from the same list, with no repository hunting.
 
 ## Getting Help and Reporting Issues {#getting-help-and-reporting-issues}

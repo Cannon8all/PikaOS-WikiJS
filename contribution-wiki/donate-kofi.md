@@ -1,3 +1,13 @@
+---
+title: Donating To our Ko-fi
+description: Ko-fi Donations help us fund PikaOS including it's
+published: true
+date: 2026-12-29T05:00:00.000Z
+tags:
+editor: markdown
+dateCreated: 2026-12-29T05:00:00.000Z
+---
+
 # How does this help us?
 
 Ko-fi Donations help us fund PikaOS including it's

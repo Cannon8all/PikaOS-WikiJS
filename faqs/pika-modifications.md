@@ -1,3 +1,13 @@
+---
+title: PikaOS Modifications Over Debian
+description: ## Base Repository (Nest)
+published: true
+date: 2026-12-29T05:00:00.000Z
+tags:
+editor: markdown
+dateCreated: 2026-12-29T05:00:00.000Z
+---
+
 # Repositories
 
 ## Base Repository (Nest)

@@ -1,3 +1,13 @@
+---
+title: Ventoy 🤝 PikaOS
+description: Yeah it should work.
+published: true
+date: 2026-12-29T05:00:00.000Z
+tags:
+editor: markdown
+dateCreated: 2026-12-29T05:00:00.000Z
+---
+
 # Answer
 
 Yeah it should work.

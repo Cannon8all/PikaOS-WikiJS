@@ -1,3 +1,13 @@
+---
+title: How to Verify ISO Integrity Using MD5 or SHA-256
+description: - Go to the official PikaOS download page.
+published: true
+date: 2026-12-29T05:00:00.000Z
+tags:
+editor: markdown
+dateCreated: 2026-12-29T05:00:00.000Z
+---
+
 ## Step 1: Get the MD5 or SHA-256 hash
 
 - Go to the official PikaOS download page.

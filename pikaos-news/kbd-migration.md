@@ -1,3 +1,13 @@
+---
+title: KBD Migration
+description: PikaOS has migrated from Debian's console-data to KBD
+published: true
+date: 2026-12-29T05:00:00.000Z
+tags:
+editor: markdown
+dateCreated: 2026-12-29T05:00:00.000Z
+---
+
 # What's going on?
 
 PikaOS has migrated from Debian's console-data to KBD

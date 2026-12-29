@@ -1,3 +1,13 @@
+---
+title: Базова інструкція з налаштування
+description: This guide begins after you have downloaded one of the ISO files from the main page.
+published: true
+date: 2026-12-29T05:00:00.000Z
+tags:
+editor: markdown
+dateCreated: 2026-12-29T05:00:00.000Z
+---
+
 # Getting Started
 
 This guide begins after you have downloaded one of the ISO files from the main page.

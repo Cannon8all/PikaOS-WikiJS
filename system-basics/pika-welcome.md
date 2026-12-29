@@ -6,7 +6,7 @@
 
 The Welcome app (Pika Hub) is the first thing you meet after installation, and the place you come back to whenever you want to tune your system. It streamlines setup for new users while still offering the advanced knobs experienced users want. No terminal required (unless you prefer it).
 
-<img src="/system-basics/pika-welcome-clean.png" alt="The PikaOS Welcome app" width="827">
+<img src="/system-basics/pika-welcome-clean.png" alt="The PikaOS Welcome app" width="827" style="margin-top:16px">
 
 **Key benefits:**
 
@@ -38,7 +38,7 @@ The features most users reach for first.
 
 Welcome can set up **Secure Boot** and the **anti-cheat boot mode** for you from Setup → **Secure Boot**. This is the easy path to playing **Easy Anti-Cheat (EAC v2)** games like Fortnite: the signing and boot configuration that used to be manual is handled with a few clicks.
 
-<img src="/system-basics/pika-welcome-setup.png" alt="The PikaOS Welcome Setup page with Secure Boot and Switch desktop options" width="827">
+<img src="/system-basics/pika-welcome-setup.png" alt="The PikaOS Welcome Setup page with Secure Boot and Switch desktop options" width="827" style="margin-top:16px">
 
 For the full background on TPM 2.0 requirements, enrolling keys manually, and troubleshooting, see [Secure Boot](/guides/secure-boot) and [Anti-Cheat (EAC v2)](/gaming/anti-cheat).
 
@@ -69,7 +69,7 @@ The **Addons** section installs curated software bundles so a single entry point
 
 Also in **Addons**, pick the creative and utility apps you want:
 
-<img src="/system-basics/pika-welcome-addons.png" alt="The PikaOS Welcome Addons page with creative and utility apps" width="827">
+<img src="/system-basics/pika-welcome-addons.png" alt="The PikaOS Welcome Addons page with creative and utility apps" width="827" style="margin-top:16px">
 
 | App | What it is |
 | :--- | :--- |
@@ -87,7 +87,7 @@ The **Troubleshoot** section turns your system state into something you can shar
 - **Report a problem:** checks this computer and gets you a link to show whoever helps you, so support starts from real data instead of guesswork
 - **PikaOS wiki:** known issues and their solutions, searchable from the app
 
-<img src="/system-basics/pika-welcome-troubleshoot.png" alt="The PikaOS Welcome Troubleshoot page" width="827">
+<img src="/system-basics/pika-welcome-troubleshoot.png" alt="The PikaOS Welcome Troubleshoot page" width="827" style="margin-top:16px">
 
 Beyond that, the Welcome page and the **Community / Contribute** sections link the ways to interact with PikaOS: the Git forge for issues and merge requests, the [Discord community](https://discord.gg/Ky4tUXkMZE), and [Getting Involved](/getting-involved/overview) if you want to contribute development, design, or documentation.
 

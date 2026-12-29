@@ -15,7 +15,7 @@ The Welcome app (Pika Hub) is the first thing you meet after installation, and t
 - Install gaming and office stacks with one click
 - Get help and report issues without leaving the app
 
-> ⚙️ **Default behavior:** The Welcome app opens automatically at startup for new users. Disable this with the `Show on startup` toggle at the bottom of the window.
+> ℹ️ **Info:** The Welcome app opens automatically at startup for new users. Disable this with the `Show on startup` toggle at the bottom of the window.
 
 ## The Sidebar {#the-sidebar}
 

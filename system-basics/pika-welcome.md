@@ -2,7 +2,7 @@
 title: Pika Welcome
 description: 
 published: true
-date: 2026-12-29T04:10:33.479Z
+date: 2026-12-29T04:28:38.410Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-12T20:11:49.956Z
@@ -43,11 +43,11 @@ This is the easy path to playing **Easy Anti-Cheat (EAC v2)** games like Fortnit
 For the full background on TPM 2.0 requirements, enrolling keys manually, and troubleshooting, see [Secure Boot](/guides/secure-boot) and [Anti-Cheat (EAC v2)](/gaming/anti-cheat).
 
 # Switching Desktops, and Keeping the Old One {#switching-desktops-and-keeping-the-old-one}
-
 Open Welcome, go to **Setup** and choose **Switch desktop**. You see what will be installed before you agree to it. 
-The new desktop starts after a restart, and the old one stays installed in case you want it back.
 
-From the Setup page you can switch between:
+Desktops that were not on the ISO are fetched and installed through this same flow. See the [Editions Guide](/getting-started/editions) for what each desktop brings.
+
+## You can switch between:
 
 - GNOME
 - KDE Plasma
@@ -57,9 +57,8 @@ From the Setup page you can switch between:
 - Niri
 - Mango
 
+The new desktop starts after a restart, and the old one stays installed in case you want it back.
 <img src="/system-basics/pika-welcome-setup.png" alt="The PikaOS Welcome Setup page with the Switch desktop option" width="827" style="margin-top:16px">
-
-Desktops that were not on the ISO are fetched and installed through this same flow. See the [Editions Guide](/getting-started/editions) for what each desktop brings.
 
 
 # Switching Shells for Your Window Manager {#switching-shells-for-your-window-manager}
@@ -67,7 +66,7 @@ Open Welcome, go to **Welcome** and choose **Switch desktop shell**.
 
 Hyprland and Niri are bare window managers: they move and tile your windows, but the look and feel around them comes from a **shell**, the layered experience on top. Welcome lets you swap that shell at any time with **Switch desktop shell** on the Welcome page.
 
-The shells you can pick from are:
+## The shells you can pick from are:
 
 - **Otter Shell:** the PikaOS shell with layouts, keybinds, and its own companion app
 - **Noctalia Shell:** a polished shell with quick settings and widgets
@@ -108,12 +107,12 @@ Everything installs from the same list, with no repository hunting.
 
 The **Troubleshoot** section turns your system state into something you can share:
 
-<img src="/system-basics/pika-welcome-troubleshoot.png" alt="The PikaOS Welcome Troubleshoot page" width="827" style="margin-top:16px">
-
 - **Report a problem:** checks this computer and gets you a link to show whoever helps you, so support starts from real data instead of guesswork
 - **PikaOS wiki:** known issues and their solutions, searchable from the app
+<img src="/system-basics/pika-welcome-troubleshoot.png" alt="The PikaOS Welcome Troubleshoot page" width="827" style="margin-top:16px">
 
-The Welcome page and the **Community / Contribute** sections connect you with the PikaOS community:
+
+**The Welcome page** and the **Community / Contribute** have additional sections to connect you with the PikaOS community:
 
 - The Git forge, where you can report issues and open merge requests
 - The [Discord community](https://discord.gg/Ky4tUXkMZE) for chatting with other users

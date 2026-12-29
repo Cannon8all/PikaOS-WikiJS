@@ -6,14 +6,14 @@
 
 The Welcome app (Pika Hub) is the first thing you meet after installation, and the place you come back to whenever you want to tune your system. It streamlines setup for new users while still offering the advanced knobs experienced users want. No terminal required (unless you prefer it).
 
-<img src="/system-basics/pika-welcome-clean.png" alt="The PikaOS Welcome app" width="827" style="margin-top:16px">
-
 **Key benefits:**
 
 - Never miss critical drivers, codecs, or updates
 - Switch desktops, shells, and kernels without hunting through documentation
 - Install gaming and office stacks with one click
 - Get help and report issues without leaving the app
+
+<img src="/system-basics/pika-welcome-clean.png" alt="The PikaOS Welcome app" width="827" style="margin-top:16px">
 
 > ℹ️ **Info:** The Welcome app opens automatically at startup for new users. Disable this with the `Show on startup` toggle at the bottom of the window.
 

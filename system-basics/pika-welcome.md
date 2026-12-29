@@ -19,14 +19,32 @@ The Welcome app (Pika Hub) is the first thing you meet after installation, and t
 
 The app is organized into six sections:
 
-| Section | What it does |
-| :--- | :--- |
-| **Welcome** | Overview and quick links: shell docs, tips, desktop shell switching, issue reporting |
-| **Setup** | Updates, drivers, printer support, Secure Boot, kernel manager, desktop switching |
-| **Addons** | Optional application bundles: creative tools, games, office suite |
-| **Look** | Appearance and shell customization |
-| **Troubleshoot** | Report a problem, browse known issues |
-| **Community / Contribute** | Ways to get help and participate in PikaOS |
+<div style="display:flex; flex-direction:column; gap:0.6em;">
+  <div style="display:flex; gap:1em; align-items:baseline;">
+    <strong style="min-width:11em;">Welcome</strong>
+    <span>Overview and quick links: shell docs, tips, desktop shell switching, issue reporting.</span>
+  </div>
+  <div style="display:flex; gap:1em; align-items:baseline;">
+    <strong style="min-width:11em;">Setup</strong>
+    <span>Updates, drivers, printer support, Secure Boot, kernel manager, desktop switching.</span>
+  </div>
+  <div style="display:flex; gap:1em; align-items:baseline;">
+    <strong style="min-width:11em;">Addons</strong>
+    <span>Optional application bundles: creative tools, games, office suite.</span>
+  </div>
+  <div style="display:flex; gap:1em; align-items:baseline;">
+    <strong style="min-width:11em;">Look</strong>
+    <span>Appearance and shell customization.</span>
+  </div>
+  <div style="display:flex; gap:1em; align-items:baseline;">
+    <strong style="min-width:11em;">Troubleshoot</strong>
+    <span>Report a problem, browse known issues.</span>
+  </div>
+  <div style="display:flex; gap:1em; align-items:baseline;">
+    <strong style="min-width:11em;">Community / Contribute</strong>
+    <span>Ways to get help and participate in PikaOS.</span>
+  </div>
+</div>
 
 # Highlights {#highlights}
 

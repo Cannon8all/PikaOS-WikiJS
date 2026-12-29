@@ -1,3 +1,13 @@
+---
+title: Pika Welcome
+description: 
+published: true
+date: 2026-12-29T03:51:25.225Z
+tags: 
+editor: markdown
+dateCreated: 2026-12-12T20:11:49.956Z
+---
+
 # PikaOS Welcome {#pikaos-welcome}
 
 ---
@@ -17,40 +27,13 @@ The Welcome app (Pika Hub) is the first thing you meet after installation, and t
 
 > ℹ️ **Info:** The Welcome app opens automatically at startup for new users. Disable this with the `Show on startup` toggle at the bottom of the window.
 
-## The app is organized into six sections {#the-app-is-organized-into-six-sections}
 
-<div style="display:flex; flex-direction:column; gap:0.6em;">
-  <div style="display:flex; gap:1em; align-items:baseline;">
-    <strong style="min-width:11em;">Welcome</strong>
-    <span>Overview and quick links: shell docs, tips, desktop shell switching, issue reporting.</span>
-  </div>
-  <div style="display:flex; gap:1em; align-items:baseline;">
-    <strong style="min-width:11em;">Setup</strong>
-    <span>Updates, drivers, printer support, Secure Boot, kernel manager, desktop switching.</span>
-  </div>
-  <div style="display:flex; gap:1em; align-items:baseline;">
-    <strong style="min-width:11em;">Addons</strong>
-    <span>Optional application bundles: creative tools, games, office suite.</span>
-  </div>
-  <div style="display:flex; gap:1em; align-items:baseline;">
-    <strong style="min-width:11em;">Look</strong>
-    <span>Appearance and shell customization.</span>
-  </div>
-  <div style="display:flex; gap:1em; align-items:baseline;">
-    <strong style="min-width:11em;">Troubleshoot</strong>
-    <span>Report a problem, browse known issues.</span>
-  </div>
-  <div style="display:flex; gap:1em; align-items:baseline;">
-    <strong style="min-width:11em;">Community / Contribute</strong>
-    <span>Ways to get help and participate in PikaOS.</span>
-  </div>
-</div>
 
 # Highlights {#highlights}
 
 The features most users reach for first.
 
-## Secure Boot and Anti-Cheat {#secure-boot-and-anti-cheat}
+# Secure Boot and Anti-Cheat {#secure-boot-and-anti-cheat}
 
 Welcome can set up **Secure Boot** and the **anti-cheat boot mode** for you from Setup → **Secure Boot**. This is the easy path to playing **Easy Anti-Cheat (EAC v2)** games like Fortnite: the signing and boot configuration that used to be manual is handled with a few clicks.
 
@@ -58,7 +41,7 @@ Welcome can set up **Secure Boot** and the **anti-cheat boot mode** for you from
 
 For the full background on TPM 2.0 requirements, enrolling keys manually, and troubleshooting, see [Secure Boot](/guides/secure-boot) and [Anti-Cheat (EAC v2)](/gaming/anti-cheat).
 
-## Switching Desktops, and Keeping the Old One {#switching-desktops-and-keeping-the-old-one}
+# Switching Desktops, and Keeping the Old One {#switching-desktops-and-keeping-the-old-one}
 
 Open Welcome, go to **Setup** and choose **Switch desktop**. You see what will be installed before you agree to it. The new desktop starts after a restart, and the old one stays installed in case you want it back.
 
@@ -74,7 +57,7 @@ From the Setup page you can switch between:
 
 Desktops that were not on the ISO are fetched and installed through this same flow. See [Which ISO to Download](/getting-started/which-iso) and the [Editions Guide](/getting-started/editions) for what each desktop brings.
 
-## Switching Shells for Your Window Manager {#switching-shells-for-your-window-manager}
+# Switching Shells for Your Window Manager {#switching-shells-for-your-window-manager}
 
 Hyprland and Niri are bare window managers: they move and tile your windows, but the look and feel around them comes from a **shell**, the layered experience on top. Welcome lets you swap that shell at any time with **Switch desktop shell** on the Welcome page.
 
@@ -88,7 +71,7 @@ Switching does not touch your window manager setup, so you can try each one and 
 
 Shell docs, gesture references, and launcher shortcuts are also a click away from the Welcome page under **Otter Shell docs** and **Shell tips**.
 
-## Gaming and Office Metapackages {#gaming-and-office-metapackages}
+# Gaming and Office Metapackages {#gaming-and-office-metapackages}
 
 The **Addons** section installs curated software bundles so a single entry point pulls in everything a use case needs:
 
@@ -96,7 +79,7 @@ The **Addons** section installs curated software bundles so a single entry point
 - **Fracture:** a native Vulkan FPS and aim trainer (~1 GB), handy for warming up or testing performance
 - Gaming tools and compatibility packages are covered during first-run setup (see the [Post-Install Guide](/installation/post-install)) and the [Gaming Guide](/gaming/gaming-on-pikaos)
 
-## Additional Software: Krita, OBS, Blender, and More {#additional-software-krita-obs-blender-and-more}
+# Additional Software: Krita, OBS, Blender, and More {#additional-software-krita-obs-blender-and-more}
 
 Also in **Addons**, pick the creative and utility apps you want:
 
@@ -104,7 +87,7 @@ Also in **Addons**, pick the creative and utility apps you want:
 
 Everything installs from the same list, with no repository hunting.
 
-## Getting Help and Reporting Issues {#getting-help-and-reporting-issues}
+# Getting Help and Reporting Issues {#getting-help-and-reporting-issues}
 
 The **Troubleshoot** section turns your system state into something you can share:
 
@@ -113,7 +96,7 @@ The **Troubleshoot** section turns your system state into something you can shar
 - **Report a problem:** checks this computer and gets you a link to show whoever helps you, so support starts from real data instead of guesswork
 - **PikaOS wiki:** known issues and their solutions, searchable from the app
 
-Beyond that, the Welcome page and the **Community / Contribute** sections connect you with the PikaOS community:
+The Welcome page and the **Community / Contribute** sections connect you with the PikaOS community:
 
 - The Git forge, where you can report issues and open merge requests
 - The [Discord community](https://discord.gg/Ky4tUXkMZE) for chatting with other users

@@ -1,21 +1,17 @@
 ---
-title: "Index"
-description: "Index of all PikaOS documentation pages, grouped by topic."
-isPublished: true
-date: 2026-12-29T06:44:00.000Z
-tags:
+title: Index
+description: Index of all PikaOS documentation pages, grouped by topic.
+published: true
+date: 2026-12-29T05:52:01.625Z
+tags: 
 editor: markdown
-dateCreated: 2026-12-29T06:44:00.000Z
+dateCreated: 2026-12-12T18:59:01.200Z
 ---
-
 
 # PikaOS Documentation {#pikaos-documentation}
 
 **PikaOS is a rolling-release Linux distribution built on Debian Sid, optimized for gaming, content creation, and daily use.** It ships an x86-64-v3/O3/LTO-optimized package repository, a custom performance kernel with CachyOS patches and switchable SCX schedulers, and a self-maintained graphics stack (latest Mesa, NVIDIA, ROCm, CUDA, OneAPI) so Windows games run out of the box.
 
-New to PikaOS? Start with the [Introduction](/getting-started/intro), then follow the [Installation](#installation) section in order. Every page below is listed exactly once, grouped by topic.
-
----
 
 ## Get PikaOS
 

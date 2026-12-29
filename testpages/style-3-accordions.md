@@ -39,7 +39,7 @@ The iso detects your GPU and picks the driver, and older NVIDIA cards get the 58
 
 </details>
 
-<details>
+<details open>
 <summary><strong>💿 Installation</strong> (6 pages)</summary>
 
 Read in order: overview → prepare USB → install → post-install.
@@ -53,7 +53,7 @@ Read in order: overview → prepare USB → install → post-install.
 
 </details>
 
-<details>
+<details open>
 <summary><strong>🧰 System Basics</strong> (7 pages)</summary>
 
 - [Pikman CLI](/system-basics/pikman-cli): Command-line package management (APT + Flatpak)
@@ -66,7 +66,7 @@ Read in order: overview → prepare USB → install → post-install.
 
 </details>
 
-<details>
+<details open>
 <summary><strong>🖥️ Hardware & Drivers</strong> (3 pages)</summary>
 
 - [NVIDIA Drivers](/hardware-and-drivers/nvidia-drivers): Install and configure NVIDIA graphics
@@ -75,7 +75,7 @@ Read in order: overview → prepare USB → install → post-install.
 
 </details>
 
-<details>
+<details open>
 <summary><strong>🎮 Gaming</strong> (6 pages)</summary>
 
 - [Gaming on PikaOS](/gaming/gaming-on-pikaos): Complete gaming overview: Proton versions, launch commands, Gamescope
@@ -87,7 +87,7 @@ Read in order: overview → prepare USB → install → post-install.
 
 </details>
 
-<details>
+<details open>
 <summary><strong>🎨 Customization</strong> (2 pages)</summary>
 
 - [GNOME Layouts](/customization/gnome-layouts): Switch between Windows, macOS, Unity, and GNOME layouts
@@ -95,7 +95,7 @@ Read in order: overview → prepare USB → install → post-install.
 
 </details>
 
-<details>
+<details open>
 <summary><strong>🧭 Guides</strong> (16 pages)</summary>
 
 - [Secure Boot](/guides/secure-boot): Enable Secure Boot with MOK enrollment
@@ -117,7 +117,7 @@ Read in order: overview → prepare USB → install → post-install.
 
 </details>
 
-<details>
+<details open>
 <summary><strong>🛠️ Troubleshooting</strong> (8 pages)</summary>
 
 Start with the common steps page — it covers terminal access, boot failures and bluescreens, greeter issues, keyboard problems, legacy NVIDIA cards, and supergfxctl/rEFInd recovery.
@@ -133,7 +133,7 @@ Start with the common steps page — it covers terminal access, boot failures an
 
 </details>
 
-<details>
+<details open>
 <summary><strong>⚙️ Advanced & Internals</strong> (4 pages)</summary>
 
 - [What PikaOS Changes from Debian](/advanced-and-internals/what-pikaos-changes-from-debian): System modifications overview
@@ -143,7 +143,7 @@ Start with the common steps page — it covers terminal access, boot failures an
 
 </details>
 
-<details>
+<details open>
 <summary><strong>🤝 Contributing & Community</strong> (4 pages)</summary>
 
 - [Getting Involved](/getting-involved/overview): All ways to participate: development, design, docs, community

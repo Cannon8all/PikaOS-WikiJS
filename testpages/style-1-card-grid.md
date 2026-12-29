@@ -21,15 +21,15 @@ New to PikaOS? Start with the [Introduction](/getting-started/intro), then follo
 PikaOS ships just two ISO versions: the **Full ISO** and the **Minimal ISO**. There is no separate Standard or NVIDIA ISO, and the desktop environment is chosen by the installer.
 
 <div style="display:flex; flex-wrap:wrap; gap:12px;">
-  <a href="https://pika-os.com/#editions" style="flex:1 1 240px; display:block; padding:16px; border:1px solid #dde4e6; border-radius:10px; background:#fbfcfd; text-decoration:none; color:#1f2d33;">
+  <a href="https://pika-os.com/#editions" style="flex:1 1 240px; display:block; padding:16px; border:1px solid #3a4049; border-radius:10px; background:#262a31; text-decoration:none; color:#e8eaed;">
     <div style="font-weight:700; margin:6px 0 4px;">Full ISO</div>
-    <div style="font-size:13px; color:#5b6b71;">Browsers, office suite, gaming apps, and NVIDIA drivers included</div>
-    <div style="font-size:12px; color:#2C6E7F; margin-top:8px;">Download →</div>
+    <div style="font-size:13px; color:#9aa4b0;">Browsers, office suite, gaming apps, and NVIDIA drivers included</div>
+    <div style="font-size:12px; color:#ffde34; margin-top:8px;">Download →</div>
   </a>
-  <a href="https://pika-os.com/#editions" style="flex:1 1 240px; display:block; padding:16px; border:1px solid #dde4e6; border-radius:10px; background:#fbfcfd; text-decoration:none; color:#1f2d33;">
+  <a href="https://pika-os.com/#editions" style="flex:1 1 240px; display:block; padding:16px; border:1px solid #3a4049; border-radius:10px; background:#262a31; text-decoration:none; color:#e8eaed;">
     <div style="font-weight:700; margin:6px 0 4px;">Minimal ISO</div>
-    <div style="font-size:13px; color:#5b6b71;">Bare base system; desktops and apps are downloaded during install</div>
-    <div style="font-size:12px; color:#2C6E7F; margin-top:8px;">Download →</div>
+    <div style="font-size:13px; color:#9aa4b0;">Bare base system; desktops and apps are downloaded during install</div>
+    <div style="font-size:12px; color:#ffde34; margin-top:8px;">Download →</div>
   </a>
 </div>
 
@@ -40,7 +40,7 @@ The iso detects your GPU and picks the driver, and older NVIDIA cards get the 58
 ## Documentation
 
 <div style="display:flex; flex-wrap:wrap; gap:12px;">
-  <div style="flex:1 1 300px; padding:16px; border:1px solid #dde4e6; border-radius:10px; background:#fbfcfd;">
+  <div style="flex:1 1 300px; padding:16px; border:1px solid #3a4049; border-radius:10px; background:#262a31;">
     <div style="font-size:24px;">🚀</div>
     <div style="font-weight:700; margin:6px 0 4px;">Getting Started (4 pages)</div>
     <ul style="margin:0; padding-left:18px; font-size:13px;">
@@ -50,10 +50,10 @@ The iso detects your GPU and picks the driver, and older NVIDIA cards get the 58
       <li style="margin-bottom:4px;"><a href="/getting-started/bios-checklist"><strong>BIOS Checklist</strong></a>: Prepare firmware before install: Secure Boot, CSM, SATA mode</li>
     </ul>
   </div>
-  <div style="flex:1 1 300px; padding:16px; border:1px solid #dde4e6; border-radius:10px; background:#fbfcfd;">
+  <div style="flex:1 1 300px; padding:16px; border:1px solid #3a4049; border-radius:10px; background:#262a31;">
     <div style="font-size:24px;">💿</div>
     <div style="font-weight:700; margin:6px 0 4px;">Installation (6 pages)</div>
-    <div style="font-size:12px; color:#5b6b71; margin-bottom:6px;">Read in order: overview → prepare USB → install → post-install.</div>
+    <div style="font-size:12px; color:#9aa4b0; margin-bottom:6px;">Read in order: overview → prepare USB → install → post-install.</div>
     <ul style="margin:0; padding-left:18px; font-size:13px;">
       <li style="margin-bottom:4px;"><a href="/installation/overview"><strong>Installation Overview</strong></a>: What you need before installing, phase-by-phase summary</li>
       <li style="margin-bottom:4px;"><a href="/installation/prepare-usb"><strong>Prepare USB</strong></a>: Verify checksum, write ISO to USB</li>
@@ -63,7 +63,7 @@ The iso detects your GPU and picks the driver, and older NVIDIA cards get the 58
       <li style="margin-bottom:4px;"><a href="/installation/post-install"><strong>Post-Install Setup</strong></a>: First steps after installation: updates, repositories, wizard</li>
     </ul>
   </div>
-  <div style="flex:1 1 300px; padding:16px; border:1px solid #dde4e6; border-radius:10px; background:#fbfcfd;">
+  <div style="flex:1 1 300px; padding:16px; border:1px solid #3a4049; border-radius:10px; background:#262a31;">
     <div style="font-size:24px;">🧰</div>
     <div style="font-weight:700; margin:6px 0 4px;">System Basics (7 pages)</div>
     <ul style="margin:0; padding-left:18px; font-size:13px;">
@@ -76,7 +76,7 @@ The iso detects your GPU and picks the driver, and older NVIDIA cards get the 58
       <li style="margin-bottom:4px;"><a href="/system-basics/pikaos-device-manager"><strong>Device Manager</strong></a>: Hardware detection and one-click driver management</li>
     </ul>
   </div>
-  <div style="flex:1 1 300px; padding:16px; border:1px solid #dde4e6; border-radius:10px; background:#fbfcfd;">
+  <div style="flex:1 1 300px; padding:16px; border:1px solid #3a4049; border-radius:10px; background:#262a31;">
     <div style="font-size:24px;">🖥️</div>
     <div style="font-weight:700; margin:6px 0 4px;">Hardware & Drivers (3 pages)</div>
     <ul style="margin:0; padding-left:18px; font-size:13px;">
@@ -85,7 +85,7 @@ The iso detects your GPU and picks the driver, and older NVIDIA cards get the 58
       <li style="margin-bottom:4px;"><a href="/hardware-and-drivers/nvidia-580-legacy-setup"><strong>NVIDIA 580 Legacy Setup</strong></a>: Legacy GPU support (GTX 580 and similar)</li>
     </ul>
   </div>
-  <div style="flex:1 1 300px; padding:16px; border:1px solid #dde4e6; border-radius:10px; background:#fbfcfd;">
+  <div style="flex:1 1 300px; padding:16px; border:1px solid #3a4049; border-radius:10px; background:#262a31;">
     <div style="font-size:24px;">🎮</div>
     <div style="font-weight:700; margin:6px 0 4px;">Gaming (6 pages)</div>
     <ul style="margin:0; padding-left:18px; font-size:13px;">
@@ -97,7 +97,7 @@ The iso detects your GPU and picks the driver, and older NVIDIA cards get the 58
       <li style="margin-bottom:4px;"><a href="/gaming/amd-fsr4-switcher"><strong>AMD FSR4 Switcher</strong></a>: Enable FSR4 upscaling on AMD GPUs</li>
     </ul>
   </div>
-  <div style="flex:1 1 300px; padding:16px; border:1px solid #dde4e6; border-radius:10px; background:#fbfcfd;">
+  <div style="flex:1 1 300px; padding:16px; border:1px solid #3a4049; border-radius:10px; background:#262a31;">
     <div style="font-size:24px;">🎨</div>
     <div style="font-weight:700; margin:6px 0 4px;">Customization (2 pages)</div>
     <ul style="margin:0; padding-left:18px; font-size:13px;">
@@ -105,7 +105,7 @@ The iso detects your GPU and picks the driver, and older NVIDIA cards get the 58
       <li style="margin-bottom:4px;"><a href="/customization/otter-layouts"><strong>Otter Layouts</strong></a>: Switch between Otter, Classic, Eleven, GNOME 2, PineApple, Unity, and Vertical layouts</li>
     </ul>
   </div>
-  <div style="flex:1 1 300px; padding:16px; border:1px solid #dde4e6; border-radius:10px; background:#fbfcfd;">
+  <div style="flex:1 1 300px; padding:16px; border:1px solid #3a4049; border-radius:10px; background:#262a31;">
     <div style="font-size:24px;">🧭</div>
     <div style="font-weight:700; margin:6px 0 4px;">Guides (16 pages)</div>
     <ul style="margin:0; padding-left:18px; font-size:13px;">
@@ -127,10 +127,10 @@ The iso detects your GPU and picks the driver, and older NVIDIA cards get the 58
       <li style="margin-bottom:4px;"><a href="/guides/3rd-party-debian-repos"><strong>3rd-Party Debian Repositories</strong></a>: Safely add external repositories with valid codenames</li>
     </ul>
   </div>
-  <div style="flex:1 1 300px; padding:16px; border:1px solid #dde4e6; border-radius:10px; background:#fbfcfd;">
+  <div style="flex:1 1 300px; padding:16px; border:1px solid #3a4049; border-radius:10px; background:#262a31;">
     <div style="font-size:24px;">🛠️</div>
     <div style="font-weight:700; margin:6px 0 4px;">Troubleshooting (8 pages)</div>
-    <div style="font-size:12px; color:#5b6b71; margin-bottom:6px;">Start with the common steps page — it covers terminal access, boot failures and bluescreens, greeter issues, keyboard problems, legacy NVIDIA cards, and supergfxctl/rEFInd recovery.</div>
+    <div style="font-size:12px; color:#9aa4b0; margin-bottom:6px;">Start with the common steps page — it covers terminal access, boot failures and bluescreens, greeter issues, keyboard problems, legacy NVIDIA cards, and supergfxctl/rEFInd recovery.</div>
     <ul style="margin:0; padding-left:18px; font-size:13px;">
       <li style="margin-bottom:4px;"><a href="/common-faults/common-troubleshooting-steps"><strong>Common Troubleshooting Steps</strong></a>: Fixes for failed updates, broken display managers, keyboard problems, and graphical lockouts</li>
       <li style="margin-bottom:4px;"><a href="/common-faults/blender-title-bars"><strong>Blender Title Bars</strong></a>: Wayland title bar fix for GNOME</li>
@@ -142,7 +142,7 @@ The iso detects your GPU and picks the driver, and older NVIDIA cards get the 58
       <li style="margin-bottom:4px;"><a href="/common-faults/suspend-wake-fix"><strong>Suspend/Wake Fix</strong></a>: Resume-from-sleep issues</li>
     </ul>
   </div>
-  <div style="flex:1 1 300px; padding:16px; border:1px solid #dde4e6; border-radius:10px; background:#fbfcfd;">
+  <div style="flex:1 1 300px; padding:16px; border:1px solid #3a4049; border-radius:10px; background:#262a31;">
     <div style="font-size:24px;">⚙️</div>
     <div style="font-weight:700; margin:6px 0 4px;">Advanced & Internals (4 pages)</div>
     <ul style="margin:0; padding-left:18px; font-size:13px;">
@@ -152,7 +152,7 @@ The iso detects your GPU and picks the driver, and older NVIDIA cards get the 58
       <li style="margin-bottom:4px;"><a href="/advanced-and-internals/additions"><strong>Additions to Debian</strong></a>: Additional packages, tools, and repositories</li>
     </ul>
   </div>
-  <div style="flex:1 1 300px; padding:16px; border:1px solid #dde4e6; border-radius:10px; background:#fbfcfd;">
+  <div style="flex:1 1 300px; padding:16px; border:1px solid #3a4049; border-radius:10px; background:#262a31;">
     <div style="font-size:24px;">🤝</div>
     <div style="font-weight:700; margin:6px 0 4px;">Contributing & Community (4 pages)</div>
     <ul style="margin:0; padding-left:18px; font-size:13px;">

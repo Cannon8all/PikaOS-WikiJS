@@ -83,6 +83,8 @@ The **Addons** section installs curated software bundles so a single entry point
 - **Fracture:** a native Vulkan FPS and aim trainer (~1 GB), handy for warming up or testing performance
 - Gaming tools and compatibility packages are covered during first-run setup (see the [Post-Install Guide](/installation/post-install)) and the [Gaming Guide](/gaming/gaming-on-pikaos)
 
+<img src="/system-basics/pika-welcome-addons.png" alt="The PikaOS Welcome Addons page with the Office suite and gaming options" width="827" style="margin-top:16px">
+
 # Additional Software: Krita, OBS, Blender, and More {#additional-software-krita-obs-blender-and-more}
 
 Also in **Addons**, pick the creative and utility apps you want:

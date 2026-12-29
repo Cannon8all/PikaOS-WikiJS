@@ -113,7 +113,11 @@ The **Troubleshoot** section turns your system state into something you can shar
 
 <img src="/system-basics/pika-welcome-troubleshoot.png" alt="The PikaOS Welcome Troubleshoot page" width="827" style="margin-top:16px">
 
-Beyond that, the Welcome page and the **Community / Contribute** sections link the ways to interact with PikaOS: the Git forge for issues and merge requests, the [Discord community](https://discord.gg/Ky4tUXkMZE), and [Getting Involved](/getting-involved/overview) if you want to contribute development, design, or documentation.
+Beyond that, the Welcome page and the **Community / Contribute** sections connect you with the PikaOS community:
+
+- The Git forge, where you can report issues and open merge requests
+- The [Discord community](https://discord.gg/Ky4tUXkMZE) for chatting with other users
+- [Getting Involved](/getting-involved/overview) if you want to contribute development, design, or documentation
 
 # Setup Tasks {#setup-tasks}
 

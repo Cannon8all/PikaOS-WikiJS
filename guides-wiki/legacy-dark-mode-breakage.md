@@ -19,4 +19,3 @@ This due to the Legacy (GTK3) Theme Scheme Auto Switcher extension, it allows th
 # Solution
 
 Simply disable Legacy (GTK3) Theme Scheme Auto Switcher from the extension manager
-<!-- wiki-sync -->

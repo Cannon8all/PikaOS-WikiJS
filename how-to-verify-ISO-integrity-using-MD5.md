@@ -43,4 +43,3 @@ sha256sum filename.iso
 - If they do not match, delete the file and download the ISO again.
 
 ⚠️ Warning: Never install an ISO where the checksums do not match. This indicates a corrupted download or a compromised file.
-<!-- wiki-sync -->

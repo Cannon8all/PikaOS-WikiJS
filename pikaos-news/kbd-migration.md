@@ -49,4 +49,3 @@ Debian’s console-data doesn’t just suck in theory, it actively breaks modern
 - Guides and scripts for Fedora and Arch that mess with keymaps will work under PikaOS.
 
 - Niri and Hyprland will pick up the keymap you choose in the installer.
-<!-- wiki-sync -->

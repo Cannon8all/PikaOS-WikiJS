@@ -33,4 +33,3 @@ Simply visit https://ko-fi.com/pikaos and donate what ever amount you desire.
 - Discord Role
 
 - Priority Package and Help requests
-<!-- wiki-sync -->

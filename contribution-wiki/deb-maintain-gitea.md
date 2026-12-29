@@ -494,4 +494,3 @@ Runs before install or upgrade
 ## Using other methods to generate debs such as cpack
 
 This will only be accepted if absolutely necessary, and the debs must have proper versioning meta data, and proper filenames when moved to ./output
-<!-- wiki-sync -->

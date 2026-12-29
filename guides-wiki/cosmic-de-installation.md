@@ -19,4 +19,3 @@ We do offer a desktop meta package that is regularly updated and may be installe
 Installation Command
 
 Open a terminal and run pikman install pika-cosmic-desktop
-<!-- wiki-sync -->

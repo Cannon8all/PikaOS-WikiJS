@@ -62,7 +62,17 @@ For the full background on TPM 2.0 requirements, enrolling keys manually, and tr
 
 Open Welcome, go to **Setup** and choose **Switch desktop**. You see what will be installed before you agree to it. The new desktop starts after a restart, and the old one stays installed in case you want it back.
 
-From the Setup page you can switch between GNOME, KDE Plasma, COSMIC, Zoolander, Hyprland, Niri, and MangOWM. Desktops that were not on the ISO are fetched and installed through this same flow. See [Which ISO to Download](/getting-started/which-iso) and the [Editions Guide](/getting-started/editions) for what each desktop brings.
+From the Setup page you can switch between:
+
+- GNOME
+- KDE Plasma
+- COSMIC
+- Zoolander
+- Hyprland
+- Niri
+- Mango
+
+Desktops that were not on the ISO are fetched and installed through this same flow. See [Which ISO to Download](/getting-started/which-iso) and the [Editions Guide](/getting-started/editions) for what each desktop brings.
 
 ## Switching Shells for Your Window Manager {#switching-shells-for-your-window-manager}
 

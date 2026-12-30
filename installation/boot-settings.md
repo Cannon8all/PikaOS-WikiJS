@@ -1,6 +1,8 @@
 **Boot from your PikaOS USB drive and load the installer.** This guide covers accessing the boot menu, the PikaOS boot menu, MSI-specific requirements, and troubleshooting boot issues. If you haven't created your install media yet, start with [Prepare USB](/installation/prepare-usb).
 
-# Before You Boot {#before-you-boot}
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Before You Boot {#before-you-boot}
 
 **Your firmware must be configured before the system can boot the installer.** If you haven't done this yet, work through the [BIOS Checklist](/getting-started/bios-checklist) first:
 
@@ -11,11 +13,15 @@
 
 > 💡 **Tip:** Boot menu and BIOS entry keys differ by manufacturer. See the key table in [Step 1](/installation/boot-settings#step-1-access-boot-menu-or-bios) below.
 
-# Booting from Your USB Drive {#booting-from-your-usb-drive}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Booting from Your USB Drive {#booting-from-your-usb-drive}
 
 Follow these steps to reach the boot menu or firmware setup from a powered-off machine.
 
-## Step 1: Access Boot Menu or BIOS {#step-1-access-boot-menu-or-bios}
+### Step 1: Access Boot Menu or BIOS {#step-1-access-boot-menu-or-bios}
 
 **During system startup (immediately after powering on):**
 
@@ -40,7 +46,7 @@ Follow these steps to reach the boot menu or firmware setup from a powered-off m
 
 > 💡 **Tip:** Watch for on-screen prompts during startup. Most systems display a brief message like "Press F12 for Boot Menu" when powering on.
 
-## Step 2: Select Boot Device {#step-2-select-boot-device}
+### Step 2: Select Boot Device {#step-2-select-boot-device}
 
 **From boot menu:**
 
@@ -52,7 +58,7 @@ Follow these steps to reach the boot menu or firmware setup from a powered-off m
 
 > 💡 **Tip:** If you see Windows Boot Manager instead of USB options, Secure Boot may still be enabled or boot order needs adjustment in BIOS settings.
 
-## Step 3: PikaOS Boot Menu {#step-3-pikaos-boot-menu}
+### Step 3: PikaOS Boot Menu {#step-3-pikaos-boot-menu}
 
 **After successful USB boot detection:**
 
@@ -65,15 +71,19 @@ You'll see the PikaOS boot menu with bird logo featuring:
 
 **Select "Install Distro to System"** and press Enter.
 
-## Step 4: Installer Loads {#step-4-installer-loads}
+### Step 4: Installer Loads {#step-4-installer-loads}
 
 The live environment takes a few minutes to load (5-15 minutes on slower hardware; don't interrupt the process). When the welcome screen appears, continue with the [Guided Installation](/installation/guided-installation) guide.
 
-# Important Information for MSI Systems {#important-information-for-msi-systems}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Important Information for MSI Systems {#important-information-for-msi-systems}
 
 **MSI motherboards and laptops require special configuration** to boot PikaOS installer properly:
 
-## MSI-Specific Boot Procedure {#msi-specific-boot-procedure}
+### MSI-Specific Boot Procedure {#msi-specific-boot-procedure}
 
 1. Navigate to **Advanced Mode** → **Boot settings**
 2. Enable **BOOTX64 Mode (MSI Compatibility Mode)**
@@ -82,11 +92,15 @@ The live environment takes a few minutes to load (5-15 minutes on slower hardwar
 
 > 💡 **Tip:** This setting is specifically required for MSI hardware to properly recognize UEFI boot loaders. Without it, you may see "No bootable device" errors even with correct BIOS configuration.
 
-# Troubleshooting Boot Issues {#troubleshooting-boot-issues}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Troubleshooting Boot Issues {#troubleshooting-boot-issues}
 
 If the USB drive does not boot, work through the fixes below in order.
 
-## Issue: No bootable device found or black screen on USB boot {#issue-no-bootable-device-found-or-black-screen-on-usb-boot}
+### Issue: No bootable device found or black screen on USB boot {#issue-no-bootable-device-found-or-black-screen-on-usb-boot}
 
 **Possible causes and solutions:**
 
@@ -99,7 +113,7 @@ If the USB drive does not boot, work through the fixes below in order.
 
 > 💡 **Tip:** For MSI systems specifically, ensure BOOTX64 Mode is enabled in BIOS Advanced options.
 
-## Issue: System boots to existing OS instead of USB {#issue-system-boots-to-existing-os-instead-of-usb}
+### Issue: System boots to existing OS instead of USB {#issue-system-boots-to-existing-os-instead-of-usb}
 
 **Causes and solutions:**
 
@@ -118,11 +132,15 @@ If the USB drive does not boot, work through the fixes below in order.
 4. Uncheck "Turn on fast startup"
 5. Save changes and perform complete shutdown
 
-# Advanced Boot Parameters {#advanced-boot-parameters}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Advanced Boot Parameters {#advanced-boot-parameters}
 
 **For experienced users who need custom boot configurations:**
 
-## How to Use Custom Parameters {#how-to-use-custom-parameters}
+### How to Use Custom Parameters {#how-to-use-custom-parameters}
 
 1. At PikaOS boot menu, press Tab or `e` to edit boot options
 2. Locate line starting with linux or kernel
@@ -130,3 +148,5 @@ If the USB drive does not boot, work through the fixes below in order.
 4. Press F10 or Ctrl+X to boot with modified parameters
 
 > 💡 **Tip:** Boot parameters are temporary and only affect the current boot session. They don't modify installed system configuration.
+
+</div>

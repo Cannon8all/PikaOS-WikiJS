@@ -198,11 +198,18 @@ If the checklist above does not match your machine, check these common fixes fir
 
 Vendor firmware varies; the notes below cover the main manufacturers.
 
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
 ### ASUS Systems {#asus-systems}
 
 - May require disabling "Fast Boot" in BIOS
 - Some models need "Secure Boot Control" explicitly set to "Other OS"
 - Use F8 or F11 for boot menu access
+
+
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
 
 ### Dell Systems {#dell-systems}
 
@@ -210,17 +217,30 @@ Vendor firmware varies; the notes below cover the main manufacturers.
 - Some business models have additional security settings that may block USB boot
 - Check "Boot Sequence" in BIOS for UEFI/Legacy options
 
+
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
 ### HP Systems {#hp-systems}
 
 - May require Esc key first, then F10 for BIOS
 - Some models have "Secure Boot" under Security tab
 - Try both F9 and F12 for boot menu access
 
+
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
 ### Lenovo Systems {#lenovo-systems}
 
 - Novo button (physical button on side) provides direct boot menu
 - F2 or Enter to enter BIOS settings
 - May need to enable "Boot from USB" in Startup tab
+
+
+</div>
 
 </div>
 

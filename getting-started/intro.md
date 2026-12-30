@@ -1,7 +1,5 @@
 # Welcome to PikaOS - Introduction Guide {#welcome-to-pikaos---introduction-guide}
 
----
-
 **PikaOS is a modern Linux distribution built on Debian Sid, optimized for gaming, content creation, and daily use.** Get the latest drivers, kernel updates, and tools right out of the box.
 
 # Fast, Up-to-Date, and Rolling Release {#fast-up-to-date-and-rolling-release}

@@ -1,7 +1,5 @@
 # PikaOS BIOS/UEFI Checklist Guide {#pikaos-biosuefi-checklist-guide}
 
----
-
 **Before installing PikaOS, verify your UEFI/BIOS settings to ensure a smooth installation experience.** This comprehensive checklist covers the essential firmware configurations required for proper booting and hardware compatibility.
 
 # Why Check BIOS Settings? {#why-check-bios-settings}
@@ -142,7 +140,7 @@ If the checklist above does not match your machine, check these common fixes fir
 
 ## Issue: USB Drive Not Detected? {#issue-usb-drive-not-detected}
 
-**Solution:** Ensure the ISO was written correctly using a supported tool — see [Prepare USB](/installation/prepare-usb). For boot-time problems such as "No bootable device" errors or black screens, see [Boot settings — Troubleshooting](/installation/boot-settings#troubleshooting-boot-issues).
+**Solution:** Ensure the ISO was written correctly using a supported tool, see [Prepare USB](/installation/prepare-usb). For boot-time problems such as "No bootable device" errors or black screens, see [Troubleshooting boot issues](/installation/boot-settings#troubleshooting-boot-issues).
 
 ## Issue: Installation Hangs After Boot Menu Selection? {#issue-installation-hangs-after-boot-menu-selection}
 

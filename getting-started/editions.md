@@ -1,10 +1,10 @@
 # PikaOS Desktop Editions Guide {#pikaos-desktop-editions-guide}
 
-**PikaOS offers multiple editions to suit different preferences and hardware configurations.** Every edition ships the same PikaOS base — the real choice is your desktop environment.
+**PikaOS offers multiple editions to suit different preferences and hardware configurations.** Every edition ships the same PikaOS base. The real choice is your desktop environment.
 
 Your desktop environment sets the graphical interface and workflow style: pick a familiar traditional desktop, or jump straight into a modern tiling window manager.
 
-The installer detects your GPU and picks the driver automatically — there is no separate NVIDIA ISO. Two desktops come on the ISO and the rest are added after installing. See [Which ISO to Download](/getting-started/which-iso).
+The installer detects your GPU and picks the driver automatically. There is no separate NVIDIA ISO. Two desktops come on the ISO and the rest are added after installing. See [Which ISO to Download](/getting-started/which-iso).
 
 # KDE Plasma - Familiar & Flexible {#kde-plasma---familiar--flexible}
 
@@ -28,7 +28,7 @@ The installer detects your GPU and picks the driver automatically — there is n
 - **Customization:** Minimal by default, extensible via extensions
 - **Experience:** Calm, distraction-free interface
 
-**Availability:** not offered by the installer — add it after installing via **Welcome** → **Setup** → **Switch desktop** (see [Which ISO to Download](/getting-started/which-iso#pick-a-desktop-environment)).
+**Availability:** not offered by the installer. Add it after installing via **Welcome** → **Setup** → **Switch desktop** (see [Which ISO to Download](/getting-started/which-iso#pick-a-desktop-environment)).
 
 > 💡 **Tip:** GNOME is perfect if you want the computer to stay out of your way and focus on your work.
 
@@ -41,7 +41,7 @@ The installer detects your GPU and picks the driver automatically — there is n
 - **Customization:** Growing ecosystem with focus on usability
 - **Experience:** Innovative desktop environment with forward-thinking design
 
-**Availability:** not offered by the installer — add it after installing via **Welcome** → **Setup** → **Switch desktop** (see [Which ISO to Download](/getting-started/which-iso#pick-a-desktop-environment)).
+**Availability:** not offered by the installer. Add it after installing via **Welcome** → **Setup** → **Switch desktop** (see [Which ISO to Download](/getting-started/which-iso#pick-a-desktop-environment)).
 
 > ⚠️ **Note:** COSMIC is in early development by System76. The PikaOS COSMIC edition may be experimental and subject to change.
 
@@ -56,7 +56,7 @@ The installer detects your GPU and picks the driver automatically — there is n
 
 **Availability:** included on both the Full and Minimal ISOs, and the default session. Switch to it anytime via **Welcome** → **Setup** → **Switch desktop**.
 
-> 💡 **Tip:** Zoolander is the only edition maintained by the PikaOS team itself — see the [official Zoolander documentation](https://docs.otter-shell.org/zoolander/overview) for the full feature list.
+> 💡 **Tip:** Zoolander is the only edition maintained by the PikaOS team itself. See the [official Zoolander documentation](https://docs.otter-shell.org/zoolander/overview) for the full feature list.
 
 # Niri - Scrollable Tiling {#niri---scrollable-tiling}
 
@@ -67,7 +67,7 @@ The installer detects your GPU and picks the driver automatically — there is n
 - **Customization:** Configurable via KDL (`Kdl DSL`) configuration language
 - **Experience:** Learn by using it, unconventional but powerful
 
-**Availability:** not offered by the installer — add it after installing via **Welcome** → **Setup** → **Switch desktop** (see [Which ISO to Download](/getting-started/which-iso#pick-a-desktop-environment)).
+**Availability:** not offered by the installer. Add it after installing via **Welcome** → **Setup** → **Switch desktop** (see [Which ISO to Download](/getting-started/which-iso#pick-a-desktop-environment)).
 
 > 💡 **Tip:** Niri is ideal if you want to experiment with a unique tiling approach and learn by using it.
 
@@ -80,7 +80,7 @@ The installer detects your GPU and picks the driver automatically — there is n
 - **Customization:** Pre-configured but fully customizable via Lua scripts
 - **Experience:** Modern, animated tiling window manager
 
-**Availability:** not offered by the installer — add it after installing via **Welcome** → **Setup** → **Switch desktop** (see [Which ISO to Download](/getting-started/which-iso#pick-a-desktop-environment)).
+**Availability:** not offered by the installer. Add it after installing via **Welcome** → **Setup** → **Switch desktop** (see [Which ISO to Download](/getting-started/which-iso#pick-a-desktop-environment)).
 
 > 💡 **Tip:** Hyprland is perfect if you want a modern tiling workflow with beautiful animations already dialed in.
 
@@ -93,9 +93,9 @@ The installer detects your GPU and picks the driver automatically — there is n
 - **Customization:** Configured with a dwl-style config file; runs alongside Otter Shell for bar, launcher and notifications
 - **Experience:** Lean and fast, with excellent Xwayland support for running X11 apps
 
-**Availability:** not offered by the installer — add it after installing via **Welcome** → **Setup** → **Switch desktop** (see [Which ISO to Download](/getting-started/which-iso#pick-a-desktop-environment)).
+**Availability:** not offered by the installer. Add it after installing via **Welcome** → **Setup** → **Switch desktop** (see [Which ISO to Download](/getting-started/which-iso#pick-a-desktop-environment)).
 
-> 💡 **Tip:** Mango is ideal if you want almost nothing between you and your windows — the lightest tiling edition PikaOS offers.
+> 💡 **Tip:** Mango is ideal if you want almost nothing between you and your windows, the lightest tiling edition PikaOS offers.
 
 # Converting Between Editions {#converting-between-editions}
 

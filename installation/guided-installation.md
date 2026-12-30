@@ -14,8 +14,14 @@ dateCreated: 2026-12-27T18:30:13.236Z
 
 > ⚠️ **BACKUP WARNING:** Before installing, it is your responsibility to back up all data. The installation erases all data on the selected drives and cannot be undone.
 
-<details open id="step-1-welcome">
-<summary><strong>Step 1: Welcome</strong></summary>
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+<div class="fault-head">
+
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">1</span>
+## Welcome {#step-1-welcome}
+
+</div>
 
 The installer opens on the Welcome screen: "Install PikaOS, or explore the live desktop first."
 
@@ -24,35 +30,59 @@ The installer opens on the Welcome screen: "Install PikaOS, or explore the live 
 
 ![The PikaOS Installer Welcome screen with the Try live session and Begin installation buttons](/installer-images/installer-welcome.png)
 
-</details>
+</div>
 
-<details open id="step-2-language">
-<summary><strong>Step 2: Language</strong></summary>
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+<div class="fault-head">
+
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">2</span>
+## Language {#step-2-language}
+
+</div>
 
 Pick your language and region. This sets the installer's interface language, the keyboard conventions used in later steps, and the system locale for your installed system.
 
-</details>
+</div>
 
-<details open id="step-3-keyboard">
-<summary><strong>Step 3: Keyboard</strong></summary>
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+<div class="fault-head">
+
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">3</span>
+## Keyboard {#step-3-keyboard}
+
+</div>
 
 Select your physical keyboard layout and variant (for example `English (US)`, or a layout such as `Belgian (comma)` or `German`). The installer usually detects the layout automatically. Verify it matches your physical keyboard, and test it in the provided test field if offered. Getting this right here matters: everything you type later, including passwords, uses this layout.
 
-</details>
+</div>
 
-<details open id="step-4-timezone">
-<summary><strong>Step 4: Timezone</strong></summary>
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+<div class="fault-head">
+
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">4</span>
+## Timezone {#step-4-timezone}
+
+</div>
 
 Search for a nearby city to set your local time. Searching by city is more reliable than picking a region, and the result gives you your UTC offset and whether daylight saving applies.
 
-</details>
+</div>
 
-<details open id="step-5-destination">
-<summary><strong>Step 5: Destination</strong></summary>
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+<div class="fault-head">
+
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">5</span>
+## Destination {#step-5-destination}
+
+</div>
 
 This is the most important page of the installer: it decides what gets written to which disk. Take your time here.
 
-## Partitioning Mode {#partitioning-mode}
+### Partitioning Mode {#partitioning-mode}
 
 Choose how the installer lays out the disk:
 
@@ -69,7 +99,7 @@ Pick the target disk in the **Choose an option** dropdown (hit **Refresh** if th
 
 > ⚠️ **Warning:** Double-check you've selected the correct drive! Installing to the wrong disk will erase all data on that device permanently.
 
-## Root Filesystem {#root-filesystem}
+### Root Filesystem {#root-filesystem}
 
 Pick the filesystem for the root partition. XFS is selected by default.
 
@@ -80,20 +110,20 @@ Pick the filesystem for the root partition. XFS is selected by default.
 | **BTRFS** | ❌ | Copy-on-write, built-in snapshots, compression | Users who want automatic backup and recovery features |
 
 
-## Home Directory {#home-directory}
+### Home Directory {#home-directory}
 
 Choose whether your home directory lives on the same filesystem as the system or on its own partition:
 
 - **Same filesystem** (default): root and `/home` share one partition; the simplest option and the right pick for most users
 - **Separate partition**: `/home` gets its own partition, keeping user data apart from the system files
 
-## Full-Disk Encryption (LUKS) {#full-disk-encryption-luks}
+### Full-Disk Encryption (LUKS) {#full-disk-encryption-luks}
 
 Tick **Encrypt root and /home with LUKS** if you want full-disk encryption for root and home.
 
 ![The Encrypt root and /home with LUKS checkbox with the encryption passphrase and confirm encryption passphrase fields](/installer-images/installer-luks.png)
 
-## Set Up Secure Boot {#set-up-secure-boot}
+### Set Up Secure Boot {#set-up-secure-boot}
 
 Tick **Set up Secure Boot** on the Destination page to enroll the PikaOS Secure Boot key during installation.
 
@@ -106,11 +136,11 @@ The full Secure Boot flow, including what happens on the MOK Manager screen afte
 ![The Set up Secure Boot checkbox with its password fields and the Start in anti-cheat mode by default option](/installer-images/installer-secure-boot.png)
 
 
-## Advanced Options / MSI BOOTX64 {#advanced-options}
+### Advanced Options / MSI BOOTX64 {#advanced-options}
 
 Click **"Advanced Options"** to fine-tune swap, the boot menu and boot compatibility before installation begins.
 
-### Swap {#swap}
+#### Swap {#swap}
 
 Choose how virtual memory (swap) is configured:
 
@@ -125,7 +155,7 @@ Zram (the default) keeps swap in compressed RAM: faster than disk-based swap, no
 
 > 💡 **Tip:** For most machines with 8GB RAM or more, leave **None / zram** as is.
 
-### rEFInd Boot Menu {#refind-boot-menu}
+#### rEFInd Boot Menu {#refind-boot-menu}
 
 PikaOS uses rEFInd as its bootloader. Set how the boot menu behaves:
 
@@ -137,17 +167,23 @@ PikaOS uses rEFInd as its bootloader. Set how the boot menu behaves:
 
 ![The rEFInd boot menu with Always show, Timed menu and Boot immediately, the Boot menu timeout (seconds) stepper and the BOOTX64 mode (MSI compatibility) checkbox](/installer-images/installer-refind-menu.png)
 
-### BOOTX64 Mode (MSI Compatibility) {#bootx64-mode-msi-compatibility}
+#### BOOTX64 Mode (MSI Compatibility) {#bootx64-mode-msi-compatibility}
 
 If you have an **MSI motherboard**, tick the **BOOTX64 mode (MSI compatibility)** checkbox in the advanced options (see the screenshot above) and continue with the installation as normal.
 
 
 > ⚠️ **IMPORTANT for MSI motherboards:** MSI's UEFI implementation needs this setting or the system may fail to boot after installation ("No bootable device", despite correct BIOS settings).
 
-</details>
+</div>
 
-<details open id="step-6-choose-your-desktop">
-<summary><strong>Step 6: Choose Your Desktop</strong></summary>
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+<div class="fault-head">
+
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">6</span>
+## Choose Your Desktop {#step-6-choose-your-desktop}
+
+</div>
 
 Pick the desktop environment you install first. The installer offers two:
 
@@ -160,10 +196,16 @@ Once PikaOS is installed you can add other desktop environments or window manage
 
 ![The Choose your desktop page with the Zoolander and KDE Plasma cards](/installer-images/installer-desktop.png)
 
-</details>
+</div>
 
-<details open id="step-7-choose-your-layout">
-<summary><strong>Step 7: Choose Your Layout</strong></summary>
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+<div class="fault-head">
+
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">7</span>
+## Choose Your Layout {#step-7-choose-your-layout}
+
+</div>
 
 Pick where your panels sit and how new windows are arranged. The installer lists the layouts under **Panels**: Otter (default), Classic, Eleven, GNOME 2, PineApple, Unity and Vertical. This is the same set as the [Otter Layouts](/customization/otter-layouts) page, so you choose a complete interface style (top bar, bottom taskbar, dock on one side, and so on) instead of configuring panels by hand.
 
@@ -177,10 +219,16 @@ Below the panels, the **Windows** section chooses how new windows are arranged: 
 
 ![The Windows section of the layout page: Dwindle, Master, Grid, Monocle, Spiral, Scrolling, Floating, Canvas, Side Shelves, Islands, Lanes, Accordion, Workbench, Pairs and Anchors](/installer-images/installer-layout-windows.png)
 
-</details>
+</div>
 
-<details open id="step-8-choose-your-software">
-<summary><strong>Step 8: Choose Your Software</strong></summary>
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+<div class="fault-head">
+
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">8</span>
+## Choose Your Software {#step-8-choose-your-software}
+
+</div>
 
 Pick the software you want installed alongside the system:
 
@@ -191,10 +239,16 @@ Pick the software you want installed alongside the system:
 
 ![The Choose your software page with the browser choice and the Gaming and Office toggles](/installer-images/installer-software.png)
 
-</details>
+</div>
 
-<details open id="step-9-review-your-installation">
-<summary><strong>Step 9: Review Your Installation</strong></summary>
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+<div class="fault-head">
+
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">9</span>
+## Review Your Installation {#step-9-review-your-installation}
+
+</div>
 
 The installer presents a summary of every choice:
 
@@ -213,7 +267,7 @@ The installer presents a summary of every choice:
 
 > ⚠️ **Warning:** When everything looks right, press the red **Erase and install** button. The installer then partitions the disk, copies files and shows progress (typically a few minutes); when it finishes, the system reboots into your new installation. **All data on this drive will be erased**
 
-</details>
+</div>
 
 # What's Next {#whats-next}
 

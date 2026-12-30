@@ -10,8 +10,6 @@ dateCreated: 2026-12-25T01:26:01.421Z
 
 # Prepare USB {#prepare-usb}
 
----
-
 **Create a bootable USB drive for PikaOS installation using your preferred tool.** This guide covers ISO verification, USB writing methods, and tool comparison for media preparation. For BIOS/UEFI configuration and booting the installer, see [Boot settings](/installation/boot-settings).
 
 # Why Verify the ISO? {#why-verify-the-iso}
@@ -107,7 +105,7 @@ dd: writing to '/dev/sdb': Broken pipe
 
 **Critical warnings for dd method:**
 
-- Double-check device name (`/dev/sdX`) — writing to wrong device can destroy data!
+- Double-check device name (`/dev/sdX`): writing to the wrong device can destroy data!
 - Never run as root without necessity
 - Have backups of important data on target system
 

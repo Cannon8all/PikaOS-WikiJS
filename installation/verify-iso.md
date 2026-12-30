@@ -1,7 +1,5 @@
 # Verify the PikaOS ISO {#verify-the-pikaos-iso}
 
----
-
 **Check that your downloaded ISO is complete and uncorrupted before writing it to USB.** This page covers getting the published checksum, generating the local one, and comparing the two. For why this matters, see [Why Verify the ISO?](/installation/prepare-usb#why-verify-the-iso).
 
 ## Step 1: Get the MD5 or SHA-256 hash {#step-1-get-the-published-md5-checksum}
@@ -12,7 +10,7 @@
 
 ![The MD5 and SHA-256 links on the download page](/changeisotomd5edit.png)
 
-*Expected result:* A single line with the hash string — 32 characters for MD5, 64 characters for SHA-256
+*Expected result:* A single line with the hash string: 32 characters for MD5, 64 characters for SHA-256
 
 ## Step 2: Generate the MD5 or SHA-256 from your ISO {#step-2-generate-local-md5-hash}
 
@@ -50,7 +48,7 @@ Compare the string of characters from your terminal with the text obtained in St
 
 | Result         | Action Required                                                |
 |:--------------:|:-------------------------------------------------------------- |
-| **Match**      | Download is successful and uncorrupted — proceed to USB creation |
+| **Match**      | Download is successful and uncorrupted. Proceed to USB creation |
 | **Mismatch**   | Delete the file and download the ISO again from the official source |
 
 > **Warning:** Never install an ISO where the checksums do not match. This indicates a corrupted download or a compromised file. Do not proceed until you have a verified download.

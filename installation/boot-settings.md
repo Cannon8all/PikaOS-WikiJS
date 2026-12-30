@@ -9,7 +9,7 @@
 - **SATA operation** set to AHCI
 - **Windows Fast Startup** disabled (dual-boot systems only)
 
-> 💡 **Tip:** Boot menu and BIOS entry keys differ by manufacturer — see the key table in [Step 1](/installation/boot-settings#step-1-access-boot-menu-or-bios) below.
+> 💡 **Tip:** Boot menu and BIOS entry keys differ by manufacturer. See the key table in [Step 1](/installation/boot-settings#step-1-access-boot-menu-or-bios) below.
 
 # Booting from Your USB Drive {#booting-from-your-usb-drive}
 
@@ -19,8 +19,8 @@ Follow these steps to reach the boot menu or firmware setup from a powered-off m
 
 **During system startup (immediately after powering on):**
 
-1. **Watch for manufacturer logo** — this is when to start pressing keys
-2. **Press boot menu key repeatedly** — don't wait, start early
+1. **Watch for manufacturer logo**: this is when to start pressing keys
+2. **Press boot menu key repeatedly**: don't wait, start early
 3. **If no response**, restart and try BIOS entry key instead
 4. **Navigate BIOS settings** if you need to modify boot configuration
 
@@ -31,7 +31,7 @@ Follow these steps to reach the boot menu or firmware setup from a powered-off m
 | Brand | Boot Menu Key | BIOS Entry Key | Notes |
 | :--- | :---: | :---: | :--- |
 | **ASUS** | F8, F11 | Del, F2 | May require holding Shift during boot |
-| **MSI** | F11 | Del, F2 | Enable BOOTX64 Mode for PikaOS — see [MSI Systems](/installation/boot-settings#important-information-for-msi-systems) |
+| **MSI** | F11 | Del, F2 | Enable BOOTX64 Mode for PikaOS. See [MSI Systems](/installation/boot-settings#important-information-for-msi-systems) |
 | **Gigabyte** | F12 | Del | Easy BIOS option available on newer models |
 | **Dell** | F12 | F2, F12 | Press F12 multiple times during startup |
 | **HP** | F9, Esc | Esc, then F10 | May require Fn key combination |
@@ -58,16 +58,16 @@ Follow these steps to reach the boot menu or firmware setup from a powered-off m
 
 You'll see the PikaOS boot menu with bird logo featuring:
 
-- **Install Distro to System** (default) — Full graphical installer
-- **Try PikaOS without installing** — Live session for testing
-- **Boot from hard drive** — Return to existing OS
-- **Advanced options** — Kernel parameters, recovery modes
+- **Install Distro to System** (default): Full graphical installer
+- **Try PikaOS without installing**: Live session for testing
+- **Boot from hard drive**: Return to existing OS
+- **Advanced options**: Kernel parameters, recovery modes
 
 **Select "Install Distro to System"** and press Enter.
 
 ## Step 4: Installer Loads {#step-4-installer-loads}
 
-The live environment takes a few minutes to load (5-15 minutes on slower hardware — don't interrupt the process). When the welcome screen appears, continue with the [Guided Installation](/installation/guided-installation) guide.
+The live environment takes a few minutes to load (5-15 minutes on slower hardware; don't interrupt the process). When the welcome screen appears, continue with the [Guided Installation](/installation/guided-installation) guide.
 
 # Important Information for MSI Systems {#important-information-for-msi-systems}
 

@@ -4,31 +4,33 @@
 
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
-## System Tools & Utilities {#system-tools--utilities}
+## System Tools & Performance {#system-tools--performance}
 
+### System Tools & Utilities {#system-tools--utilities}
 
 PikaOS ships extra system tools beyond stock Debian; these cover the main ones.
-</div>
 
-<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
 
-## NVIDIA Optimus Support {#nvidia-optimus-support}
-
+### NVIDIA Optimus Support {#nvidia-optimus-support}
 
 | Tool | Purpose | Usage Context |
 | :--- | :--- | :---: |
 | **`prime-run`** | CLI wrapper to enable Optimus for command-line applications | Run specific apps on dedicated GPU without full session switch |
 | **GPU Selector (KDE Plasma)** | GUI tool for selecting active GPU in multi-GPU systems | KDE Plasma desktop environments with hybrid graphics |
+
 </div>
 
-<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
 
-## CPU Scheduler & Performance {#cpu-scheduler--performance}
-
+### CPU Scheduler & Performance {#cpu-scheduler--performance}
 
 - **scx**: Scalable Linux CPU scheduler included by default
 - **`ananicy-cpp`**: Automatic process priority tuning for better responsiveness
 - **PikaOS Kernel Manager**: GUI interface to change SCX schedulers and kernel parameters
+
+</div>
+
 </div>
 
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">

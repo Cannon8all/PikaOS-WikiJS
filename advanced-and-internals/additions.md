@@ -1,3 +1,13 @@
+---
+title: Additions
+description: 
+published: true
+date: 2026-12-30T04:01:47.351Z
+tags: 
+editor: markdown
+dateCreated: 2026-12-12T17:49:51.299Z
+---
+
 # PikaOS Additions - System Enhancements & Packages {#pikaos-additions--system-enhancements--packages}
 
 
@@ -5,10 +15,6 @@
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
 ## System Tools & Performance {#system-tools--performance}
-
-### System Tools & Utilities {#system-tools--utilities}
-
-PikaOS ships extra system tools beyond stock Debian; these cover the main ones.
 
 <div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
 

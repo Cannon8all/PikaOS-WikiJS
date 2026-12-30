@@ -1,6 +1,8 @@
 A collection of fixes for the most frequently reported PikaOS issues: failed updates, broken display managers, keyboard problems, and being locked out of a graphical session.
 
-# Using PikaOS Paste for Logs {#using-pikaos-paste-for-logs}
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Using PikaOS Paste for Logs {#using-pikaos-paste-for-logs}
 
 When asking for help in the Discord, avoid pasting lengthy logs, terminal output, or command results directly into chat. This clutters the channel and makes issues harder to read and track.
 
@@ -27,6 +29,8 @@ When asking for help in the Discord, avoid pasting lengthy logs, terminal output
    Click **Create encrypted paste** and copy the generated link to post in your Discord channel, along with a short description of the problem.
 
 > 💡 **Tip:** This keeps channels readable and makes it easier for helpers to review full logs and diagnose issues faster.
+
+</div>
 
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 

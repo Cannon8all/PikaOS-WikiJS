@@ -2,7 +2,14 @@
 
 **Check that your downloaded ISO is complete and uncorrupted before writing it to USB.** This page covers getting the published checksum, generating the local one, and comparing the two. For why this matters, see [Why Verify the ISO?](/installation/prepare-usb#why-verify-the-iso).
 
-## Step 1: Get the MD5 or SHA-256 hash {#step-1-get-the-published-md5-checksum}
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+<div class="fault-head">
+
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">Step 1</span>
+## Get the MD5 or SHA-256 hash {#step-1-get-the-published-md5-checksum}
+
+</div>
 
 1. Go to the [official PikaOS download page](https://pika-os.com/#editions)
 2. Click the **MD5** or **SHA-256** link
@@ -12,7 +19,16 @@
 
 *Expected result:* A single line with the hash string: 32 characters for MD5, 64 characters for SHA-256
 
-## Step 2: Generate the MD5 or SHA-256 from your ISO {#step-2-generate-local-md5-hash}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+<div class="fault-head">
+
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">Step 2</span>
+## Generate the MD5 or SHA-256 from your ISO {#step-2-generate-local-md5-hash}
+
+</div>
 
 Open your terminal application and navigate to your download folder, or the folder that has the downloaded PikaOS ISO:
 
@@ -40,7 +56,16 @@ sha256sum filename.iso
 a1b2c3d4e5f6789012345678901234  filename.iso
 ```
 
-## Step 3: Compare the checksums {#step-3-compare-checksums}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+<div class="fault-head">
+
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">Step 3</span>
+## Compare the checksums {#step-3-compare-checksums}
+
+</div>
 
 Compare the string of characters from your terminal with the text obtained in Step 1.
 
@@ -52,3 +77,5 @@ Compare the string of characters from your terminal with the text obtained in St
 | **Mismatch**   | Delete the file and download the ISO again from the official source |
 
 > **Warning:** Never install an ISO where the checksums do not match. This indicates a corrupted download or a compromised file. Do not proceed until you have a verified download.
+
+</div>

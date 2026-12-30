@@ -2,7 +2,7 @@
 
 ---
 
-> ℹ️ **Overview:** `pika-paste` is a command-line pastebin utility that pipes text or images directly to [paste.pika-os.com](https://paste.pika-os.com). It provides a quick way to share logs, config files, command output, or screenshots—especially useful when asking for help in the PikaOS Discord or filing bug reports.
+> ℹ️ **Overview:** `pika-paste` is a command-line pastebin utility that pipes text or images directly to [paste.pika-os.com](https://paste.pika-os.com). It provides a quick way to share logs, config files, command output, or screenshots, especially useful when asking for help in the PikaOS Discord or filing bug reports.
 
 **Key Feature:** By default, text pastes are prefixed with pikafetch output (basic hardware/system info), giving context for support requests without needing to paste system details separately.
 
@@ -33,7 +33,7 @@ pika-paste [options]
 | `--ttl-seconds SECONDS` | Expiry time in seconds | 604,800 (7 days) |
 | `--kind text\|image` | Override detected paste type | Auto-detect |
 | `--mime TYPE` | Override detected MIME type | Auto-detect |
-| `-h, --help` | Show help message | — |
+| `-h, --help` | Show help message | None |
 
 # Examples {#examples}
 

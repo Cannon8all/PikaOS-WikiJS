@@ -34,11 +34,11 @@ Pikman follows a simple command structure: `pikman <command> [options] [argument
 | `install, i` | `i`   | Install one or more packages                                  |
 | `remove, r`  | `r`   | Remove an installed package                                   |
 | `search, s`  | `s`   | Search for a package                                          |
-| `show`       | —     | Show details for a package                                    |
-| `unexport`   | —     | Unexport/Remove a program's desktop entry                     |
-| `update`     | —     | Update the list of available packages                         |
-| `upgrade`    | —     | Upgrade the system by installing/upgrading available packages |
-| `upgrades`   | —     | List the available upgrades                                   |
+| `show`       | None     | Show details for a package                                    |
+| `unexport`   | None     | Unexport/Remove a program's desktop entry                     |
+| `update`     | None     | Update the list of available packages                         |
+| `upgrade`    | None     | Upgrade the system by installing/upgrading available packages |
+| `upgrades`   | None     | List the available upgrades                                   |
 | `help, h`    | `h`   | Shows a list of commands or help for one command              |
 
 ## Global Options {#global-options}
@@ -47,10 +47,10 @@ Use these flags to install packages from different distributions:
 
 | Option            | Alias   | Description                                      |
 |:----------------- |:-------:|:------------------------------------------------ |
-| `--aur`           | —       | Install Arch packages (including from the AUR) | 
+| `--aur`           | None       | Install Arch packages (including from the AUR) | 
 | `--fedora, --dnf` | `--dnf` | Install Fedora packages                          | 
 | `--debian, --apt` | `--apt` | Install Debian packages                          | 
-| `--ubuntu`        | —       | Install Ubuntu packages                          | 
+| `--ubuntu`        | None       | Install Ubuntu packages                          | 
 
 **Example:**
 
@@ -66,7 +66,7 @@ pikman --fedora install vim
 
 These are the commands you will reach for most often.
 
-## pikman install — Install Packages {#pikman-install--install-packages}
+## pikman install: Install Packages {#pikman-install--install-packages}
 
 Install one or more native PikaOS packages:
 
@@ -74,7 +74,7 @@ Install one or more native PikaOS packages:
 pikman install fish
 ```
 
-## pikman remove — Remove Packages {#pikman-remove--remove-packages}
+## pikman remove: Remove Packages {#pikman-remove--remove-packages}
 
 Remove an installed package:
 
@@ -84,7 +84,7 @@ pikman remove fish
 
 > ⚠️ **Warning:** Use `pikman purge` for a more thorough removal of an application and its dependencies.
 
-## pikman search — Find Packages {#pikman-search--find-packages}
+## pikman search: Find Packages {#pikman-search--find-packages}
 
 Search for available packages:
 
@@ -92,7 +92,7 @@ Search for available packages:
 pikman search fish
 ```
 
-## pikman show — Package Details {#pikman-show--package-details}
+## pikman show: Package Details {#pikman-show--package-details}
 
 Display detailed information about a package:
 
@@ -100,7 +100,7 @@ Display detailed information about a package:
 pikman show firefox
 ```
 
-## pikman upgrade — Upgrade System {#pikman-upgrade--upgrade-system}
+## pikman upgrade: Upgrade System {#pikman-upgrade--upgrade-system}
 
 Upgrade all installed packages to their latest versions:
 

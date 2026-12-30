@@ -1,4 +1,4 @@
-# Repositories — PikaOS Package Sources {#repositories--pikaos-package-sources}
+# Repositories: PikaOS Package Sources {#repositories--pikaos-package-sources}
 
 ---
 

@@ -1,4 +1,4 @@
-# PikaOS Device Manager — Hardware & Driver Management Tool {#pikaos-device-manager--hardware--driver-management-tool}
+# PikaOS Device Manager: Hardware & Driver Management Tool {#pikaos-device-manager--hardware--driver-management-tool}
 
 ---
 
@@ -15,9 +15,9 @@ The Device Manager simplifies installing and switching between major graphics dr
 | **Mesa** | Open-source graphics drivers | AMD/Intel GPUs, default choice |
 | **NVIDIA** | Proprietary NVIDIA drivers | RTX/GTX series, gaming, compute |
 
-> 💡 **Tip:** Switching between driver families is effortless through the graphical interface—no manual configuration required.
+> 💡 **Tip:** Switching between driver families is effortless through the graphical interface. No manual configuration required.
 
-![Advanced Device Profiles — selecting a specific NVIDIA driver version](/pikaos-device-manager.png)
+![Advanced Device Profiles: selecting a specific NVIDIA driver version](/pikaos-device-manager.png)
 
 # Control Device Drivers Easily {#control-device-drivers-easily}
 
@@ -50,8 +50,8 @@ The left-hand menu lists all detected hardware with associated drivers, providin
 
 **Management Actions Available:**
 
-1. **Pause** — Temporarily disable a device driver
-2. **Activate** — Re-enable a disabled device
-3. **Inspect** — View detailed hardware and driver information
+1. **Pause**: Temporarily disable a device driver
+2. **Activate**: Re-enable a disabled device
+3. **Inspect**: View detailed hardware and driver information
 
-> ℹ️ **Info:** System-wide driver management has never been easier—all controls are accessible through an intuitive graphical interface.
+> ℹ️ **Info:** System-wide driver management has never been easier. All controls are accessible through an intuitive graphical interface.

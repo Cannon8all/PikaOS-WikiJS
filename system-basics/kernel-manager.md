@@ -1,4 +1,4 @@
-# Kernel Manager — PikaOS System Utility {#kernel-manager--pikaos-system-utility}
+# Kernel Manager: PikaOS System Utility {#kernel-manager--pikaos-system-utility}
 
 ---
 
@@ -53,7 +53,7 @@ Status Indicator (✔)
 |:------------------ |:----------------:|:----------------------------- |
 | **✔ installed**    | Bold/highlighted | Currently running kernel      |
 | **✔** (standalone) | Available        | Ready to install              |
-| *No indicator*     | —                | Not available in repositories |
+| *No indicator*     | None             | Not available in repositories |
 
 ## Kernel Types {#kernel-types}
 

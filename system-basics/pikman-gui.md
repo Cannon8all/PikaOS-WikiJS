@@ -1,4 +1,4 @@
-# Pikman GUI — Package Manager Interface {#pikman-gui--package-manager-interface}
+# Pikman GUI: Package Manager Interface {#pikman-gui--package-manager-interface}
 
 ---
 

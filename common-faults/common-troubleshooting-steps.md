@@ -34,7 +34,11 @@ When asking for help in the Discord, avoid pasting lengthy logs, terminal output
 
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
-## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; vertical-align:middle; display:inline-block; text-align:center;">1</span> Access Terminal via TTY {#access-terminal-via-tty}
+<div class="fault-head">
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">1</span>
+## Access Terminal via TTY {#access-terminal-via-tty}
+</div>
+
 
 **Linux provides virtual terminals (TTYs) separate from your graphical login screen.**
 
@@ -50,7 +54,11 @@ You can now troubleshoot from the terminal.
 
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
-## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; vertical-align:middle; display:inline-block; text-align:center;">2</span> Troubleshooting Black Screen Boot {#troubleshooting-black-screen-boot}
+<div class="fault-head">
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">2</span>
+## Troubleshooting Black Screen Boot {#troubleshooting-black-screen-boot}
+</div>
+
 
 **Use this method when you can't get a graphical session and can't drop into a TTY.**
 
@@ -81,7 +89,11 @@ If neither option works, you can still reach your installed system by chrooting 
 
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
-## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; vertical-align:middle; display:inline-block; text-align:center;">3</span> Legacy NVIDIA Cards (10 Series and Earlier) {#legacy-nvidia-cards-10-series-and-earlier}
+<div class="fault-head">
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">3</span>
+## Legacy NVIDIA Cards (10 Series and Earlier) {#legacy-nvidia-cards-10-series-and-earlier}
+</div>
+
 
 **If you have bluescreen or greeter issues with older NVIDIA cards:**
 
@@ -106,7 +118,11 @@ After logging back in, you can remove the faulty or unsupported kernel using the
 
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
-## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; vertical-align:middle; display:inline-block; text-align:center;">4</span> Greeter (Login Manager) Issues {#greeter-login-manager-issues}
+<div class="fault-head">
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">4</span>
+## Greeter (Login Manager) Issues {#greeter-login-manager-issues}
+</div>
+
 
 **If your greeter fails to start or behaves incorrectly:**
 
@@ -122,7 +138,11 @@ Replace `otter-greeter` with the package name of whichever greeter/display manag
 
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
-## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; vertical-align:middle; display:inline-block; text-align:center;">5</span> Keyboard Layout Problems {#keyboard-layout-problems}
+<div class="fault-head">
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">5</span>
+## Keyboard Layout Problems {#keyboard-layout-problems}
+</div>
+
 
 **To reconfigure your keyboard layout system-wide:**
 
@@ -138,7 +158,11 @@ pikman upgrade
 
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
-## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; vertical-align:middle; display:inline-block; text-align:center;">6</span> Keyboard Input Failure at Login Screen {#keyboard-input-failure-at-login-screen}
+<div class="fault-head">
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">6</span>
+## Keyboard Input Failure at Login Screen {#keyboard-input-failure-at-login-screen}
+</div>
+
 
 **If your keyboard input isn't recognized specifically in `otter-greeter` (but works elsewhere):**
 
@@ -172,7 +196,11 @@ Replace gb with your required keyboard layout code (e.g., us, de, fr).
 
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
-## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; vertical-align:middle; display:inline-block; text-align:center;">7</span> AMD GPU KWin Crashes (RX 7000/9000 Series) {#amd-gpu-kwin-crashes-rx-70009000-series}
+<div class="fault-head">
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">7</span>
+## AMD GPU KWin Crashes (RX 7000/9000 Series) {#amd-gpu-kwin-crashes-rx-70009000-series}
+</div>
+
 
 On some newer AMD graphics cards (such as Radeon RX 9070), KWin (Wayland) can repeatedly crash or fail to initialize, often accompanied by `Unsupported screen format RA24` errors in logs.
 
@@ -184,7 +212,11 @@ A temporary workaround (forcing a software cursor) is available until an upstrea
 
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
-## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; vertical-align:middle; display:inline-block; text-align:center;">8</span> Bluescreen on Boot {#bluescreen-on-boot}
+<div class="fault-head">
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">8</span>
+## Bluescreen on Boot {#bluescreen-on-boot}
+</div>
+
 
 **If you get stuck at a bluescreen:**
 
@@ -197,7 +229,11 @@ If that fails, follow [Troubleshooting Black Screen Boot](#troubleshooting-black
 
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
-## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; vertical-align:middle; display:inline-block; text-align:center;">9</span> Reinstall rEFInd After a BIOS Update {#reinstall-refind-after-a-bios-update}
+<div class="fault-head">
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">9</span>
+## Reinstall rEFInd After a BIOS Update {#reinstall-refind-after-a-bios-update}
+</div>
+
 
 BIOS updates can sometimes clear the NVRAM entries, which removes rEFInd from the boot menu. To reinstall it, run:
 
@@ -211,7 +247,11 @@ sudo refind-install
 
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
-## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; vertical-align:middle; display:inline-block; text-align:center;">10</span> Restore supergfxctl to Default {#restore-supergfxctl-to-default}
+<div class="fault-head">
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">10</span>
+## Restore supergfxctl to Default {#restore-supergfxctl-to-default}
+</div>
+
 
 If `supergfxctl` was set to a mode your GPU does not support, the graphics stack may fail to start correctly. Restore it to the default hybrid mode:
 

@@ -30,7 +30,7 @@ When asking for help in the Discord, avoid pasting lengthy logs, terminal output
 
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
-## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:2px 8px; font-weight:800; font-size:13px;">1</span> Access Terminal via TTY {#access-terminal-via-tty}
+## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:2px 8px; font-weight:800; font-size:13px; vertical-align:middle;">1</span> Access Terminal via TTY {#access-terminal-via-tty}
 
 **Linux provides virtual terminals (TTYs) separate from your graphical login screen.**
 
@@ -46,7 +46,7 @@ You can now troubleshoot from the terminal.
 
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
-## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:2px 8px; font-weight:800; font-size:13px;">2</span> Troubleshooting Black Screen Boot {#troubleshooting-black-screen-boot}
+## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:2px 8px; font-weight:800; font-size:13px; vertical-align:middle;">2</span> Troubleshooting Black Screen Boot {#troubleshooting-black-screen-boot}
 
 **Use this method when you can't get a graphical session and can't drop into a TTY.**
 
@@ -77,7 +77,7 @@ If neither option works, you can still reach your installed system by chrooting 
 
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
-## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:2px 8px; font-weight:800; font-size:13px;">3</span> Legacy NVIDIA Cards (10 Series and Earlier) {#legacy-nvidia-cards-10-series-and-earlier}
+## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:2px 8px; font-weight:800; font-size:13px; vertical-align:middle;">3</span> Legacy NVIDIA Cards (10 Series and Earlier) {#legacy-nvidia-cards-10-series-and-earlier}
 
 **If you have bluescreen or greeter issues with older NVIDIA cards:**
 
@@ -102,7 +102,7 @@ After logging back in, you can remove the faulty or unsupported kernel using the
 
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
-## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:2px 8px; font-weight:800; font-size:13px;">4</span> Greeter (Login Manager) Issues {#greeter-login-manager-issues}
+## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:2px 8px; font-weight:800; font-size:13px; vertical-align:middle;">4</span> Greeter (Login Manager) Issues {#greeter-login-manager-issues}
 
 **If your greeter fails to start or behaves incorrectly:**
 
@@ -118,7 +118,7 @@ Replace `otter-greeter` with the package name of whichever greeter/display manag
 
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
-## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:2px 8px; font-weight:800; font-size:13px;">5</span> Keyboard Layout Problems {#keyboard-layout-problems}
+## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:2px 8px; font-weight:800; font-size:13px; vertical-align:middle;">5</span> Keyboard Layout Problems {#keyboard-layout-problems}
 
 **To reconfigure your keyboard layout system-wide:**
 
@@ -134,7 +134,7 @@ pikman upgrade
 
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
-## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:2px 8px; font-weight:800; font-size:13px;">6</span> Keyboard Input Failure at Login Screen {#keyboard-input-failure-at-login-screen}
+## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:2px 8px; font-weight:800; font-size:13px; vertical-align:middle;">6</span> Keyboard Input Failure at Login Screen {#keyboard-input-failure-at-login-screen}
 
 **If your keyboard input isn't recognized specifically in `otter-greeter` (but works elsewhere):**
 
@@ -168,7 +168,7 @@ Replace gb with your required keyboard layout code (e.g., us, de, fr).
 
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
-## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:2px 8px; font-weight:800; font-size:13px;">7</span> AMD GPU KWin Crashes (RX 7000/9000 Series) {#amd-gpu-kwin-crashes-rx-70009000-series}
+## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:2px 8px; font-weight:800; font-size:13px; vertical-align:middle;">7</span> AMD GPU KWin Crashes (RX 7000/9000 Series) {#amd-gpu-kwin-crashes-rx-70009000-series}
 
 On some newer AMD graphics cards (such as Radeon RX 9070), KWin (Wayland) can repeatedly crash or fail to initialize, often accompanied by `Unsupported screen format RA24` errors in logs.
 
@@ -180,7 +180,7 @@ A temporary workaround (forcing a software cursor) is available until an upstrea
 
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
-## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:2px 8px; font-weight:800; font-size:13px;">8</span> Bluescreen on Boot {#bluescreen-on-boot}
+## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:2px 8px; font-weight:800; font-size:13px; vertical-align:middle;">8</span> Bluescreen on Boot {#bluescreen-on-boot}
 
 **If you get stuck at a bluescreen:**
 
@@ -193,7 +193,7 @@ If that fails, follow [Troubleshooting Black Screen Boot](#troubleshooting-black
 
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
-## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:2px 8px; font-weight:800; font-size:13px;">9</span> Reinstall rEFInd After a BIOS Update {#reinstall-refind-after-a-bios-update}
+## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:2px 8px; font-weight:800; font-size:13px; vertical-align:middle;">9</span> Reinstall rEFInd After a BIOS Update {#reinstall-refind-after-a-bios-update}
 
 BIOS updates can sometimes clear the NVRAM entries, which removes rEFInd from the boot menu. To reinstall it, run:
 
@@ -207,7 +207,7 @@ sudo refind-install
 
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
-## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:2px 8px; font-weight:800; font-size:13px;">10</span> Restore supergfxctl to Default {#restore-supergfxctl-to-default}
+## <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:2px 8px; font-weight:800; font-size:13px; vertical-align:middle;">10</span> Restore supergfxctl to Default {#restore-supergfxctl-to-default}
 
 If `supergfxctl` was set to a mode your GPU does not support, the graphics stack may fail to start correctly. Restore it to the default hybrid mode:
 

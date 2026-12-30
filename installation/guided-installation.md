@@ -82,6 +82,8 @@ Search for a nearby city to set your local time. Searching by city is more relia
 
 This is the most important page of the installer: it decides what gets written to which disk. Take your time here.
 
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
 ### Partitioning Mode {#partitioning-mode}
 
 Choose how the installer lays out the disk:
@@ -99,6 +101,11 @@ Pick the target disk in the **Choose an option** dropdown (hit **Refresh** if th
 
 > ⚠️ **Warning:** Double-check you've selected the correct drive! Installing to the wrong disk will erase all data on that device permanently.
 
+
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
 ### Root Filesystem {#root-filesystem}
 
 Pick the filesystem for the root partition. XFS is selected by default.
@@ -110,6 +117,11 @@ Pick the filesystem for the root partition. XFS is selected by default.
 | **BTRFS** | ❌ | Copy-on-write, built-in snapshots, compression | Users who want automatic backup and recovery features |
 
 
+
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
 ### Home Directory {#home-directory}
 
 Choose whether your home directory lives on the same filesystem as the system or on its own partition:
@@ -117,11 +129,21 @@ Choose whether your home directory lives on the same filesystem as the system or
 - **Same filesystem** (default): root and `/home` share one partition; the simplest option and the right pick for most users
 - **Separate partition**: `/home` gets its own partition, keeping user data apart from the system files
 
+
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
 ### Full-Disk Encryption (LUKS) {#full-disk-encryption-luks}
 
 Tick **Encrypt root and /home with LUKS** if you want full-disk encryption for root and home.
 
 ![The Encrypt root and /home with LUKS checkbox with the encryption passphrase and confirm encryption passphrase fields](/installer-images/installer-luks.png)
+
+
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
 
 ### Set Up Secure Boot {#set-up-secure-boot}
 
@@ -135,6 +157,11 @@ The full Secure Boot flow, including what happens on the MOK Manager screen afte
 
 ![The Set up Secure Boot checkbox with its password fields and the Start in anti-cheat mode by default option](/installer-images/installer-secure-boot.png)
 
+
+
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
 
 ### Advanced Options / MSI BOOTX64 {#advanced-options}
 
@@ -173,6 +200,9 @@ If you have an **MSI motherboard**, tick the **BOOTX64 mode (MSI compatibility)*
 
 
 > ⚠️ **IMPORTANT for MSI motherboards:** MSI's UEFI implementation needs this setting or the system may fail to boot after installation ("No bootable device", despite correct BIOS settings).
+
+
+</div>
 
 </div>
 

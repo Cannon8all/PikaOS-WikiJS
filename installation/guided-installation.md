@@ -18,7 +18,7 @@ dateCreated: 2026-12-27T18:30:13.236Z
 
 <div class="fault-head">
 
-<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">1</span>
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">Step 1</span>
 ## Welcome {#step-1-welcome}
 
 </div>
@@ -36,7 +36,7 @@ The installer opens on the Welcome screen: "Install PikaOS, or explore the live 
 
 <div class="fault-head">
 
-<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">2</span>
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">Step 2</span>
 ## Language {#step-2-language}
 
 </div>
@@ -49,7 +49,7 @@ Pick your language and region. This sets the installer's interface language, the
 
 <div class="fault-head">
 
-<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">3</span>
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">Step 3</span>
 ## Keyboard {#step-3-keyboard}
 
 </div>
@@ -62,7 +62,7 @@ Select your physical keyboard layout and variant (for example `English (US)`, or
 
 <div class="fault-head">
 
-<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">4</span>
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">Step 4</span>
 ## Timezone {#step-4-timezone}
 
 </div>
@@ -75,7 +75,7 @@ Search for a nearby city to set your local time. Searching by city is more relia
 
 <div class="fault-head">
 
-<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">5</span>
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">Step 5</span>
 ## Destination {#step-5-destination}
 
 </div>
@@ -210,7 +210,7 @@ If you have an **MSI motherboard**, tick the **BOOTX64 mode (MSI compatibility)*
 
 <div class="fault-head">
 
-<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">6</span>
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">Step 6</span>
 ## Choose Your Desktop {#step-6-choose-your-desktop}
 
 </div>
@@ -232,7 +232,7 @@ Once PikaOS is installed you can add other desktop environments or window manage
 
 <div class="fault-head">
 
-<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">7</span>
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">Step 7</span>
 ## Choose Your Layout {#step-7-choose-your-layout}
 
 </div>
@@ -255,7 +255,7 @@ Below the panels, the **Windows** section chooses how new windows are arranged: 
 
 <div class="fault-head">
 
-<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">8</span>
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">Step 8</span>
 ## Choose Your Software {#step-8-choose-your-software}
 
 </div>
@@ -275,7 +275,7 @@ Pick the software you want installed alongside the system:
 
 <div class="fault-head">
 
-<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">9</span>
+<span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">Step 9</span>
 ## Review Your Installation {#step-9-review-your-installation}
 
 </div>

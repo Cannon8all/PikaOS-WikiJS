@@ -52,7 +52,7 @@ sha256sum filename.iso
 
 *Expected output:* one line with the hash and the filename, for example:
 
-```text
+```
 a1b2c3d4e5f6789012345678901234  filename.iso
 ```
 

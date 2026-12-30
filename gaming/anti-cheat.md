@@ -41,7 +41,7 @@ PikaOS already takes care of the signed kernel, measured boot and the BPF module
 
 **Boot with anti-cheat lockdown** is the standard rEFInd entry plus:
 
-```text
+```
 lockdown=integrity module.sig_enforce=1 sysctl.kernel.kexec_load_disabled=1 iommu.passthrough=0 intel_iommu=on
 ```
 
@@ -111,7 +111,7 @@ pika-secureboot status
 
 All set up and booted in anti-cheat mode, it looks like this:
 
-```text
+```
 enabled=yes
 secure_boot=enabled
 key=enrolled

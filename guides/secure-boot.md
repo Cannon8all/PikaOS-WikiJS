@@ -152,7 +152,7 @@ pika-secureboot status
 
 A set-up system looks like this:
 
-```text
+```
 enabled=yes
 secure_boot=enabled
 key=enrolled

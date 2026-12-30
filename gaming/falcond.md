@@ -189,7 +189,7 @@ cat /var/lib/falcond/status
 
 **Example output:**
 
-```text
+```
 FEATURES:
   Performance Mode: Available
 

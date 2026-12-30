@@ -31,7 +31,7 @@ Each installed kernel is shown as an entry; this explains what its parts mean.
 
 Each kernel version shows:
 
-```text
+```
 Version Label (e.g., PikaOS Linux Kernel 6.15.0)
 Version & Build Identifier (e.g., 6.15.0-10|pika8)
 Package Name (e.g., linux-image-6.15.0-pikaos)

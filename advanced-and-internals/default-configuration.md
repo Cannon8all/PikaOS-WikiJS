@@ -8,7 +8,7 @@
 - i915 module with `options i915 enable_guc=3`
 - amdgpu module with ci and si support
 
-```text
+```
 options amdgpu si_support=1
 options amdgpu cik_support=1
 options radeon si_support=0
@@ -20,7 +20,7 @@ blacklist radeon
 
 - nvidia module with
 
-```text
+```
 options nvidia-drm modeset=1 fbdev=1
 options nvidia NVreg_UsePageAttributeTable=1
 options nvidia NVreg_RegistryDwords="OverrideMaxPerf=0x1"

@@ -1,4 +1,6 @@
-# Modifications {#modifications}
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Modifications {#modifications}
 
 - Debian console-data replaced with KBD (allows systemd-locale1 to be enabled)
 - systemd configured with KBD support, libxkbcommon, and locale1 fixed.
@@ -14,3 +16,5 @@
 - grub replaced with refind.
 - `software-properties-gtk3` replaced with the APT Settings Page in Pikman Update Manager.
 - and many many more...
+
+</div>

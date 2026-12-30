@@ -1,4 +1,6 @@
-# Configuration Changes {#configuration-changes}
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Configuration Changes {#configuration-changes}
 
 - fish configured to source /etc/profile
 - All desktop environments configured with mouse acceleration off by default.
@@ -29,3 +31,5 @@ options nvidia NVreg_RegistryDwords=EnableBrightnessControl=1
 options nvidia NVreg_EnableS0ixPowerManagement=1
 options nvidia NVreg_EnableGpuFirmware=0
 ```
+
+</div>

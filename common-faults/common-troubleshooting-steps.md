@@ -35,8 +35,10 @@ When asking for help in the Discord, avoid pasting lengthy logs, terminal output
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
 <div class="fault-head">
+
 <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">1</span>
 ## Access Terminal via TTY {#access-terminal-via-tty}
+
 </div>
 
 
@@ -55,8 +57,10 @@ You can now troubleshoot from the terminal.
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
 <div class="fault-head">
+
 <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">2</span>
 ## Troubleshooting Black Screen Boot {#troubleshooting-black-screen-boot}
+
 </div>
 
 
@@ -90,8 +94,10 @@ If neither option works, you can still reach your installed system by chrooting 
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
 <div class="fault-head">
+
 <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">3</span>
 ## Legacy NVIDIA Cards (10 Series and Earlier) {#legacy-nvidia-cards-10-series-and-earlier}
+
 </div>
 
 
@@ -119,8 +125,10 @@ After logging back in, you can remove the faulty or unsupported kernel using the
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
 <div class="fault-head">
+
 <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">4</span>
 ## Greeter (Login Manager) Issues {#greeter-login-manager-issues}
+
 </div>
 
 
@@ -139,8 +147,10 @@ Replace `otter-greeter` with the package name of whichever greeter/display manag
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
 <div class="fault-head">
+
 <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">5</span>
 ## Keyboard Layout Problems {#keyboard-layout-problems}
+
 </div>
 
 
@@ -159,8 +169,10 @@ pikman upgrade
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
 <div class="fault-head">
+
 <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">6</span>
 ## Keyboard Input Failure at Login Screen {#keyboard-input-failure-at-login-screen}
+
 </div>
 
 
@@ -197,8 +209,10 @@ Replace gb with your required keyboard layout code (e.g., us, de, fr).
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
 <div class="fault-head">
+
 <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">7</span>
 ## AMD GPU KWin Crashes (RX 7000/9000 Series) {#amd-gpu-kwin-crashes-rx-70009000-series}
+
 </div>
 
 
@@ -213,8 +227,10 @@ A temporary workaround (forcing a software cursor) is available until an upstrea
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
 <div class="fault-head">
+
 <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">8</span>
 ## Bluescreen on Boot {#bluescreen-on-boot}
+
 </div>
 
 
@@ -230,8 +246,10 @@ If that fails, follow [Troubleshooting Black Screen Boot](#troubleshooting-black
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
 <div class="fault-head">
+
 <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">9</span>
 ## Reinstall rEFInd After a BIOS Update {#reinstall-refind-after-a-bios-update}
+
 </div>
 
 
@@ -248,8 +266,10 @@ sudo refind-install
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
 <div class="fault-head">
+
 <span style="background:#ffde34; color:#16181d; border-radius:6px; padding:3px 8px; font-weight:800; font-size:13px; line-height:1; text-align:center;">10</span>
 ## Restore supergfxctl to Default {#restore-supergfxctl-to-default}
+
 </div>
 
 

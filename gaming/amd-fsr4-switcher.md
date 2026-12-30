@@ -2,7 +2,9 @@
 
 > ⚠️ **Note:** FSR 4 support depends on your Proton version and game compatibility. Not all games support FSR 4, and the feature requires a compatible AMD GPU. Check [ProtonDB](https://www.protondb.com) for individual game compatibility.
 
-# Setup Steps {#setup-steps}
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Setup Steps {#setup-steps}
 
 1. Close Steam completely
 2. Open ProtonPlus and install either:
@@ -24,7 +26,11 @@ fsr4_on %command%
 
 ![FSR version displayed in Monster Hunter Wilds](/fsr4.png)
 
-# Compatibility {#compatibility}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Compatibility {#compatibility}
 
 > 💡 **Important:** FSR 4 overrides require the game to already support FSR 3.1.
 
@@ -32,3 +38,5 @@ If your game doesn't natively support FSR 3.1, you can use [OptiScaler](https://
 
 1. Install OptiScaler into your game directory from: [OptiScaler](https://github.com/optiscaler/OptiScaler)
 2. Use the same fsr4_on launch command as described above
+
+</div>

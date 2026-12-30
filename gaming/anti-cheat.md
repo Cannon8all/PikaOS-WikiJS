@@ -8,7 +8,9 @@ Unlike the usual image of anti-cheat on Linux, EAC v2 doesn't load a kernel modu
 
 What it does check is how your PC booted, and it only lets a protected game start if the boot passes.
 
-# What EAC Checks {#what-eac-checks}
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## What EAC Checks {#what-eac-checks}
 
 - A kernel and kernel modules signed with a key Epic accepts. The PikaOS Secure Boot key is on Epic's list.
 - A TPM 2.0. On AMD it's usually called fTPM, on Intel PTT. Turn it on in your firmware if it's off.
@@ -21,13 +23,21 @@ What it does check is how your PC booted, and it only lets a protected game star
 
 PikaOS already takes care of the signed kernel, measured boot and the BPF module, and your firmware gives you the TPM 2.0 and Secure Boot. The rest are boot options that get in the way of some everyday things, so they live in their own rEFInd entry instead of being on all the time.
 
-# Getting Set Up {#getting-set-up}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Getting Set Up {#getting-set-up}
 
 1. Set up Secure Boot if you haven't already: the installer checkbox, the Welcome app, or the terminal. The [Secure Boot guide](/guides/secure-boot) walks through all three and the key enrollment.
 2. Turn on the TPM (fTPM/PTT) in your firmware if it isn't on yet.
 3. Boot into **Boot with anti-cheat lockdown** (see below) and launch your game.
 
-# The Anti-Cheat Lockdown Boot Entry {#the-anti-cheat-lockdown-boot-entry}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## The Anti-Cheat Lockdown Boot Entry {#the-anti-cheat-lockdown-boot-entry}
 
 **Boot with anti-cheat lockdown** is the standard rEFInd entry plus:
 
@@ -37,19 +47,31 @@ lockdown=integrity module.sig_enforce=1 sysctl.kernel.kexec_load_disabled=1 iomm
 
 It's rebuilt from your standard options whenever `pika-secureboot` runs, which includes updates, so your own tweaks carry over.
 
-# Picking It at Boot {#picking-it-at-boot}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Picking It at Boot {#picking-it-at-boot}
 
 In rEFInd, select **PikaOS** and press **F2** (or **Insert** or **Tab**), then pick **Boot with anti-cheat lockdown**. The standard options are always one press away there too.
 
 ![rEFInd boot options with Boot with anti-cheat lockdown selected](/secure-boot/refind-boot-options.png)
 
-# Making It the Default {#making-it-the-default}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Making It the Default {#making-it-the-default}
 
 - Welcome: tick **Start in anti-cheat mode by default** on the Secure Boot tile.
 - Installer: tick **Start in anti-cheat mode by default** on the Destination page.
 - Terminal: `sudo pika-secureboot lockdown-default on` (and `off` to undo).
 
-# What Anti-Cheat Mode Blocks {#what-anti-cheat-mode-blocks}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## What Anti-Cheat Mode Blocks {#what-anti-cheat-mode-blocks}
 
 In anti-cheat mode these won't work. Boot the standard options when you need them.
 
@@ -59,7 +81,11 @@ In anti-cheat mode these won't work. Boot the standard options when you need the
 - Tools that poke hardware directly, like some undervolting, RGB or fan control tools.
 - Custom ACPI tables.
 
-# NVIDIA and DKMS {#nvidia-and-dkms}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## NVIDIA and DKMS {#nvidia-and-dkms}
 
 The NVIDIA modules that come prebuilt for the PikaOS kernel are signed with the PikaOS key, so they work with Secure Boot and in anti-cheat mode. That's what PikaOS installs by default. Avoid the `nvidia-kernel-dkms` packages if you play anti-cheat games.
 
@@ -73,7 +99,11 @@ Then restart and enroll the key again.
 
 > 💡 **Gamers:** EAC only allows well-known keys as MOKs. Your DKMS key was made on your own PC, so enrolling it will block protected games. Stick with the prebuilt modules if you play those.
 
-# Checking Everything {#checking-everything}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Checking Everything {#checking-everything}
 
 ```bash
 pika-secureboot status
@@ -105,7 +135,11 @@ Community checkers like the [EAC v2 Linux checker](https://github.com/javier3822
 
 They read your system the way EAC might, but they're unofficial and don't all know about the PikaOS key yet, so they may flag the kernel, modules and MOK as "unrecognized" even though Epic accepts them. Everything else should pass in anti-cheat mode.
 
-# Good to Know {#good-to-know}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Good to Know {#good-to-know}
 
 Steam Deck and Steam Machine don't currently support the Secure Boot features EAC v2 relies on, so Fortnite won't run on them yet.
 
@@ -113,16 +147,32 @@ Tournament play has special integrity requirements that aren't supported yet.
 
 You don't have to do anything when updates come in. New kernels and modules get copied to your EFI partition automatically, and the lockdown entry is rebuilt from your standard options.
 
-# Troubleshooting {#troubleshooting}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Troubleshooting {#troubleshooting}
 
 If a game refuses to launch, check the fixes below.
 
-## A Game Says My System Isn't Allowed {#a-game-says-my-system-isnt-allowed}
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### A Game Says My System Isn't Allowed {#a-game-says-my-system-isnt-allowed}
 
 - Make sure you booted **Boot with anti-cheat lockdown**. `pika-secureboot status` should say `lockdown_active=yes`.
 - Make sure Secure Boot and the TPM are on in your firmware.
 - Don't enroll your own keys (like the DKMS key) as MOKs.
 
-## A Module Won't Load in Anti-Cheat Mode {#a-module-wont-load-in-anti-cheat-mode}
+
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### A Module Won't Load in Anti-Cheat Mode {#a-module-wont-load-in-anti-cheat-mode}
 
 It isn't signed by PikaOS, so lockdown refuses it. Boot the standard options when you need it, or use the prebuilt PikaOS version if there is one.
+
+</div>
+
+
+</div>

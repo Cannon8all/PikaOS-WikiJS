@@ -6,7 +6,9 @@ Falcon is a lightweight command-line utility designed to optimize game performan
 
 It works by managing CPU core affinity and system power profiles when launching applications.
 
-# Features {#features}
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Features {#features}
 
 - Automatically detects and assigns optimal CPU cores
 - Manages power profiles for better performance
@@ -14,7 +16,11 @@ It works by managing CPU core affinity and system power profiles when launching 
 - Configurable core selection strategies
 - Custom core assignment options
 
-# Usage {#usage}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Usage {#usage}
 
 When used in Steam game cmd line options:
 
@@ -44,11 +50,17 @@ If you want to use it in Heroic launcher, check the configuration below.
 
 ![Falcon setup in the Heroic launcher](/heroic.png)
 
-# Configuration {#configuration}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Configuration {#configuration}
 
 The configuration file is stored at ` ~/.config/falcon/config.json`
 
-## Configuration options {#configuration-options}
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Configuration options {#configuration-options}
 
 ```jsonc
 {
@@ -62,19 +74,33 @@ The configuration file is stored at ` ~/.config/falcon/config.json`
 }
 ```
 
-## Core Selection Strategies {#core-selection-strategies}
+
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Core Selection Strategies {#core-selection-strategies}
 
 **HighestFreq:** Selects cores with the highest frequency capability (default)
 
 **Sequential:** Selects cores in sequential order
 
-# AMD-Specific Features {#amd-specific-features}
+</div>
+
+
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## AMD-Specific Features {#amd-specific-features}
 
 On AMD systems, Falcon automatically detects what cores the system prefers, this could be ones with higher frequency or ones with extra cache.
 
 For non-AMD systems or when force_lscpu is true, it falls back to lscpu for core frequency detection and uses that to rank the cores instead.
 
-## Thread Count Defaults {#thread-count-defaults}
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Thread Count Defaults {#thread-count-defaults}
 
 When override_thread_count is false, Falcon uses these defaults for AMD CPUs:
 
@@ -85,13 +111,24 @@ When override_thread_count is false, Falcon uses these defaults for AMD CPUs:
 
 For Intel CPUs if the CPU has P and E cores then Falcon will put the process on the P cores.
 
-# Requirements {#requirements}
+</div>
+
+
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Requirements {#requirements}
 
 - A Linux system
 - powerprofilesctl for power profile management
 - taskset for CPU affinity management
 
-# How It Works {#how-it-works}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## How It Works {#how-it-works}
 
 1. Loads configuration from ` ~/.config/falcon/config.json`
 2. Detects available CPU cores and their frequencies/preference
@@ -99,6 +136,12 @@ For Intel CPUs if the CPU has P and E cores then Falcon will put the process on 
 4. Sets power profile to performance mode (if enabled)
 5. Launches the specified command with CPU affinity set to selected cores
 
-# Source {#source}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Source {#source}
 
 Falcon is written in the [Zig](https://ziglang.org/) programming language and the source can be found on our [git here](https://git.pika-os.com/general-packages/falcon/src/branch/main/falcon).
+
+</div>

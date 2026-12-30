@@ -6,7 +6,16 @@ Your desktop environment sets the graphical interface and workflow style: pick a
 
 The installer detects your GPU and picks the driver automatically. There is no separate NVIDIA ISO. Two desktops come on the ISO and the rest are added after installing. See [Which ISO to Download](/getting-started/which-iso).
 
-# KDE Plasma - Familiar & Flexible {#kde-plasma---familiar--flexible}
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+<div class="fault-head" style="justify-content:space-between;">
+
+## KDE Plasma - Familiar & Flexible {#kde-plasma---familiar--flexible}
+
+<span style="background:#3a4049; color:#e8eaed; border-radius:6px; padding:2px 8px; font-size:12px;">On the ISO</span>
+
+</div>
+
 
 **Best for:** Windows users transitioning to Linux who want customization without complexity.
 
@@ -19,7 +28,18 @@ The installer detects your GPU and picks the driver automatically. There is no s
 
 > 💡 **Tip:** KDE Plasma is ideal if you want a familiar Windows-like experience with endless customization options.
 
-# GNOME - Focused & Calm {#gnome---focused--calm}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+<div class="fault-head" style="justify-content:space-between;">
+
+## GNOME - Focused & Calm {#gnome---focused--calm}
+
+<span style="background:#3a4049; color:#9aa4b0; border-radius:6px; padding:2px 8px; font-size:12px;">Add after installing</span>
+
+</div>
+
 
 **Best for:** Users who prefer simplicity and minimal configuration. Ideal for first-time Linux users.
 
@@ -32,7 +52,18 @@ The installer detects your GPU and picks the driver automatically. There is no s
 
 > 💡 **Tip:** GNOME is perfect if you want the computer to stay out of your way and focus on your work.
 
-# COSMIC - Modern Rust Desktop {#cosmic---modern-rust-desktop}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+<div class="fault-head" style="justify-content:space-between;">
+
+## COSMIC - Modern Rust Desktop {#cosmic---modern-rust-desktop}
+
+<span style="background:#3a4049; color:#9aa4b0; border-radius:6px; padding:2px 8px; font-size:12px;">Add after installing</span>
+
+</div>
+
 
 **Best for:** Users who want innovation and a unique desktop experience built from the ground up.
 
@@ -45,7 +76,18 @@ The installer detects your GPU and picks the driver automatically. There is no s
 
 > ⚠️ **Note:** COSMIC is in early development by System76. The PikaOS COSMIC edition may be experimental and subject to change.
 
-# Zoolander - PikaOS Native Compositor {#zoolander---pikaos-native-compositor}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+<div class="fault-head" style="justify-content:space-between;">
+
+## Zoolander - PikaOS Native Compositor {#zoolander---pikaos-native-compositor}
+
+<span style="background:#3a4049; color:#e8eaed; border-radius:6px; padding:2px 8px; font-size:12px;">On the ISO</span>
+
+</div>
+
 
 **Best for:** Users who want the window manager developed in-house for PikaOS, configured entirely in Lua.
 
@@ -58,7 +100,18 @@ The installer detects your GPU and picks the driver automatically. There is no s
 
 > 💡 **Tip:** Zoolander is the only edition maintained by the PikaOS team itself. See the [official Zoolander documentation](https://docs.otter-shell.org/zoolander/overview) for the full feature list.
 
-# Niri - Scrollable Tiling {#niri---scrollable-tiling}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+<div class="fault-head" style="justify-content:space-between;">
+
+## Niri - Scrollable Tiling {#niri---scrollable-tiling}
+
+<span style="background:#3a4049; color:#9aa4b0; border-radius:6px; padding:2px 8px; font-size:12px;">Add after installing</span>
+
+</div>
+
 
 **Best for:** Users who prefer unconventional workflows and smooth animations.
 
@@ -71,7 +124,18 @@ The installer detects your GPU and picks the driver automatically. There is no s
 
 > 💡 **Tip:** Niri is ideal if you want to experiment with a unique tiling approach and learn by using it.
 
-# Hyprland - Polished Tiling {#hyprland---polished-tiling}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+<div class="fault-head" style="justify-content:space-between;">
+
+## Hyprland - Polished Tiling {#hyprland---polished-tiling}
+
+<span style="background:#3a4049; color:#9aa4b0; border-radius:6px; padding:2px 8px; font-size:12px;">Add after installing</span>
+
+</div>
+
 
 **Best for:** Keyboard-first users who want modern aesthetics without manual configuration.
 
@@ -84,7 +148,18 @@ The installer detects your GPU and picks the driver automatically. There is no s
 
 > 💡 **Tip:** Hyprland is perfect if you want a modern tiling workflow with beautiful animations already dialed in.
 
-# Mango - Lightweight Tiling {#mango---lightweight-tiling}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+<div class="fault-head" style="justify-content:space-between;">
+
+## Mango - Lightweight Tiling {#mango---lightweight-tiling}
+
+<span style="background:#3a4049; color:#9aa4b0; border-radius:6px; padding:2px 8px; font-size:12px;">Add after installing</span>
+
+</div>
+
 
 **Best for:** People who want a lean tiling desktop with little else on the screen.
 
@@ -96,6 +171,8 @@ The installer detects your GPU and picks the driver automatically. There is no s
 **Availability:** not offered by the installer. Add it after installing via **Welcome** → **Setup** → **Switch desktop** (see [Which ISO to Download](/getting-started/which-iso#pick-a-desktop-environment)).
 
 > 💡 **Tip:** Mango is ideal if you want almost nothing between you and your windows, the lightest tiling edition PikaOS offers.
+
+</div>
 
 # Converting Between Editions {#converting-between-editions}
 

@@ -4,6 +4,55 @@ Every ISO ships the same PikaOS: a Debian Sid base, a custom performance kernel,
 
 Both ISOs install the same PikaOS. Pick the size that fits your situation.
 
+<div style="display:flex; flex-wrap:wrap; gap:12px;">
+
+<div style="flex:1 1 260px; background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px;">
+
+<div style="font-weight:700; font-size:16px; color:#e8eaed;">Full ISO</div>
+
+- Size: 6.7 GB
+- Installer: graphical
+- Live desktop to try first: yes
+- Apps on the disc: browsers, office suite, gaming apps, NVIDIA drivers
+- Internet needed: no
+- Desktops offered: Zoolander with Otter Shell, KDE Plasma
+- Best for: trying PikaOS first or installing offline
+
+[Download →](https://pika-os.com/#editions)
+
+</div>
+
+<div style="flex:1 1 260px; background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px;">
+
+<div style="font-weight:700; font-size:16px; color:#e8eaed;">Minimal ISO</div>
+
+- Size: 1 GB
+- Installer: text
+- Live desktop to try first: no
+- Apps on the disc: none; downloaded during install
+- Internet needed: yes for a desktop, no for the base system
+- Desktops offered: Zoolander with Otter Shell, KDE Plasma, or a base system only
+- Best for: a small download with only the parts you choose
+
+[Download →](https://pika-os.com/#editions)
+
+</div>
+
+</div>
+
+> **Note:** Both ISOs work with NVIDIA cards. The installer detects the card and picks the driver: newer cards get the current open driver, older cards that need the 580 driver get it together with the LTS kernel. The live desktop on the Full ISO does the same. There is no separate Standard or NVIDIA ISO to choose.
+
+# Before you install {#before-you-install}
+
+Both installers show a review screen before they format a drive or install anything.
+
+- **Install alongside:** Put PikaOS next to Windows or another Linux. The installer finds free space, or shrinks an NTFS, ext4 or Btrfs partition to make some, and tells you why when it can't. The other system's boot loader stays as it is. You need a UEFI PC and a GPT drive.
+- **First Setup:** After a graphical install, First Setup opens on the first start. It creates your account, then offers drivers and extra apps. Welcome takes over from there.
+
+# Pick a desktop environment {#pick-a-desktop-environment}
+
+Two desktops come with the installer, and you can add others later. They all run on the same PikaOS base.
+
 **Desktop environments**
 
 <div style="display:flex; flex-wrap:wrap; gap:12px;">

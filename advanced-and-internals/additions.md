@@ -43,14 +43,9 @@ dateCreated: 2026-12-12T17:49:51.299Z
 
 ## Packages & Repositories {#packages--repositories}
 
-<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
-
 ### Gaming & Multimedia Packages {#gaming--multimedia-packages}
 
-
 Meta-packages pull in gaming and multimedia stacks in one command.
-
-</div>
 
 <div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
 

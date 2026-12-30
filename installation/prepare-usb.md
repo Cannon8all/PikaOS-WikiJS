@@ -12,7 +12,9 @@ dateCreated: 2026-12-25T01:26:01.421Z
 
 **Create a bootable USB drive for PikaOS installation using your preferred tool.** This guide covers ISO verification, USB writing methods, and tool comparison for media preparation. For BIOS/UEFI configuration and booting the installer, see [Boot settings](/installation/boot-settings).
 
-# Why Verify the ISO? {#why-verify-the-iso}
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Why Verify the ISO? {#why-verify-the-iso}
 
 **ISO integrity verification is critical** before creating install media:
 
@@ -24,7 +26,11 @@ dateCreated: 2026-12-25T01:26:01.421Z
 
 For the full walkthrough, see [Verify the PikaOS ISO](/installation/verify-iso).
 
-# Pre-flight Checklist {#pre-flight-checklist}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Pre-flight Checklist {#pre-flight-checklist}
 
 **Before creating install media, ensure you have:**
 
@@ -37,11 +43,15 @@ For the full walkthrough, see [Verify the PikaOS ISO](/installation/verify-iso).
 
 > ⚠️ **Warning:** All data on the USB drive will be permanently erased during creation. Back up any important files first.
 
-# Writing the ISO to USB Drive {#writing-the-iso-to-usb-drive}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Writing the ISO to USB Drive {#writing-the-iso-to-usb-drive}
 
 Two methods write the image to a USB drive; the GUI one is recommended on Linux.
 
-## Method 1: GNOME Disks (GUI - Recommended for Linux) {#method-1-gnome-disks-gui---recommended-for-linux}
+### Method 1: GNOME Disks (GUI - Recommended for Linux) {#method-1-gnome-disks-gui---recommended-for-linux}
 
 **Best for:** Beginners and GNOME desktop users
 
@@ -58,7 +68,7 @@ Two methods write the image to a USB drive; the GUI one is recommended on Linux.
 
 > 💡 **Tip:** GNOME Disks automatically verifies the write after completion, providing extra assurance.
 
-## Method 2: Balena Etcher (Cross-Platform) {#method-2-balena-etcher-cross-platform}
+### Method 2: Balena Etcher (Cross-Platform) {#method-2-balena-etcher-cross-platform}
 
 **Best for:** Users on Windows, macOS, or Linux who prefer GUI tools
 
@@ -74,7 +84,7 @@ Two methods write the image to a USB drive; the GUI one is recommended on Linux.
 
 > 💡 **Tip:** Balena Etcher automatically validates the write process, reducing user error.
 
-## Method 3: dd Command (Terminal - Advanced) {#method-3-dd-command-terminal---advanced}
+### Method 3: dd Command (Terminal - Advanced) {#method-3-dd-command-terminal---advanced}
 
 **Best for:** Experienced users who prefer command-line tools or scripting automation
 
@@ -109,7 +119,7 @@ dd: writing to '/dev/sdb': Broken pipe
 - Never run as root without necessity
 - Have backups of important data on target system
 
-## Method 4: Ventoy (Multi-Boot USB) {#method-4-ventoy-multi-boot-usb}
+### Method 4: Ventoy (Multi-Boot USB) {#method-4-ventoy-multi-boot-usb}
 
 **Best for:** Users wanting multiple ISOs on one portable drive
 
@@ -124,7 +134,11 @@ dd: writing to '/dev/sdb': Broken pipe
 
 > 💡 **Tip:** Ventoy is excellent for tech enthusiasts who maintain a multi-boot recovery drive with various Linux distributions.
 
-# Tool Comparison Table {#tool-comparison-table}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Tool Comparison Table {#tool-comparison-table}
 
 | Tool              | Platform            | Best For                | Difficulty | Auto-Verify |
 |:----------------- |:-------------------:|:----------------------- |:----------:|:-----------:|
@@ -135,7 +149,11 @@ dd: writing to '/dev/sdb': Broken pipe
 
 > 💡 **Tip:** For first-time users, GNOME Disks or Balena Etcher provide the best balance of ease and reliability.
 
-# After Writing: Verify Bootability {#after-writing-verify-bootability}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## After Writing: Verify Bootability {#after-writing-verify-bootability}
 
 **Before installing, test that your USB boots correctly:**
 
@@ -151,7 +169,11 @@ dd: writing to '/dev/sdb': Broken pipe
 - Check BIOS/UEFI settings (Secure Boot disabled, UEFI mode)
 - Try a different USB port or drive
 
-# Quick Reference: Recommended Workflow {#quick-reference-recommended-workflow}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Quick Reference: Recommended Workflow {#quick-reference-recommended-workflow}
 
 1. **Download ISO** from official PikaOS site
 2. **Verify MD5 checksum** before proceeding
@@ -162,3 +184,5 @@ dd: writing to '/dev/sdb': Broken pipe
 7. **Begin installation** once boot menu appears
 
 > 💡 **Tip:** Once your bootable USB is ready, continue with [Boot settings](/installation/boot-settings) for the complete boot procedure.
+
+</div>

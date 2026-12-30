@@ -1,6 +1,16 @@
+---
+title: Overview
+description: 
+published: true
+date: 2026-12-30T02:52:05.581Z
+tags: 
+editor: markdown
+dateCreated: 2026-12-12T20:10:43.300Z
+---
+
 # PikaOS Installation Overview {#pikaos-installation-overview}
 
-**This page is the map for the whole install.** Follow the phases in order. The actual instructions live on the linked pages, so nothing here repeats them.
+**This page is the map for the whole install.** Follow the phases in order.
 
 <div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 

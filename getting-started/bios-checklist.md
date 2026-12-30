@@ -23,6 +23,8 @@ Proper BIOS configuration is critical for successful Linux installation:
 
 Confirm these firmware settings before installing, so the installer boots and runs cleanly.
 
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
 ### Required Settings Overview {#required-settings-overview}
 
 | Setting | Recommended Value | Why This Matters |
@@ -38,6 +40,11 @@ Confirm these firmware settings before installing, so the installer boots and ru
 
 Work through the steps in order; each one verifies a single setting.
 
+
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
 #### Step 1: Enter BIOS/UEFI Settings {#step-1-enter-biosuefi-settings}
 
 **Access Methods:**
@@ -46,6 +53,11 @@ Work through the steps in order; each one verifies a single setting.
 - Common keys: F2, Del, F10, Esc, or F12 (varies by manufacturer)
 
 *Expected result:* You'll see the BIOS/UEFI interface with various tabs.
+
+
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
 
 #### Step 2: Disable Secure Boot {#step-2-disable-secure-boot}
 
@@ -63,6 +75,11 @@ Work through the steps in order; each one verifies a single setting.
 
 > 💡 **Tip:** If you can't find Secure Boot settings, check under "Security," "Boot," or "Authentication" tabs.
 
+
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
 #### Step 3: Disable CSM/Legacy Support {#step-3-disable-csmlegacy-support}
 
 **Location varies by manufacturer:**
@@ -79,6 +96,11 @@ Work through the steps in order; each one verifies a single setting.
 
 > 💡 **Tip:** CSM may be labeled as "Legacy Support," "Boot Mode Compatibility," or similar.
 
+
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
 #### Step 4: Verify SATA Operation Mode {#step-4-verify-sata-operation-mode}
 
 **Location varies by manufacturer:**
@@ -94,6 +116,11 @@ Work through the steps in order; each one verifies a single setting.
 
 > ⚠️ **Warning:** Changing from RAID to AHCI may prevent Windows from booting on dual-boot systems. Ensure you have recovery media ready.
 
+
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
 #### Step 5: Set Boot Priority {#step-5-set-boot-priority}
 
 **Access Boot Menu:**
@@ -104,6 +131,9 @@ Work through the steps in order; each one verifies a single setting.
 *Expected result:* System boots to PikaOS installer instead of existing OS.
 
 > 💡 **Tip:** If you're unsure which key to press, watch for on-screen prompts during boot (e.g., "Press F12 for Boot Menu").
+
+
+</div>
 
 </div>
 

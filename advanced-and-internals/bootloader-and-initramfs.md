@@ -8,28 +8,29 @@ editor: markdown
 dateCreated: 2026-12-12T17:49:49.783Z
 ---
 
-# Bootloader & Initramfs - System Internals {#bootloader--initramfs---system-internals}
+# Bootloader And Initramfs {#bootloader--initramfs---system-internals}
 
-How PikaOS boots differs from Debian in a few deliberate ways.
+How PikaOS boots differs from Debian in a few deliberate ways. Three components changed: rEFInd replaces GRUB, booster replaces mkinitramfs, and a Microsoft-signed shim plus the PikaOS MOK key complete the Secure Boot chain.
 
-
-# Key Changes from Debian {#key-changes-from-debian}
+## Key Changes from Debian {#key-changes-from-debian}
 
 Three components differ from stock Debian:
 
-# 1 Bootloader: rEFInd Instead of GRUB {#1-bootloader-refind-instead-of-grub}
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## 1 Bootloader: rEFInd Instead of GRUB {#1-bootloader-refind-instead-of-grub}
 
 **Debian:** uses GRUB (Grand Unified Bootloader)
 **PikaOS:** uses rEFInd (EFI-based boot manager)
 
-## Why the Change? {#why-the-change}
+### Why the Change? {#why-the-change}
 
 - **Simplicity:** rEFInd is easier to configure and less prone to menu corruption
 - **Automatic detection:** Finds all installed kernels and initrds automatically
 - **Better graphics:** Modern EFI stub support with clean graphics output
 - **Secure Boot ready:** Works seamlessly with shim bootloader for Secure Boot support
 
-## How It Works {#how-it-works}
+### How It Works {#how-it-works}
 
 When you boot, rEFInd scans your system for:
 
@@ -39,12 +40,16 @@ When you boot, rEFInd scans your system for:
 
 It presents all options in a menu with icons and descriptions.
 
-# 2 Initramfs Generation: booster Instead of mkinitramfs {#2-initramfs-generation-booster-instead-of-mkinitramfs}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## 2 Initramfs Generation: booster Instead of mkinitramfs {#2-initramfs-generation-booster-instead-of-mkinitramfs}
 
 **Debian:** uses mkinitramfs to create initramfs images
 **PikaOS:** uses booster (a faster, more flexible alternative)
 
-## What is initramfs? {#what-is-initramfs}
+### What is initramfs? {#what-is-initramfs}
 
 The initial RAM filesystem (initramfs) is a temporary root filesystem loaded into memory before the real root filesystem is mounted. It contains:
 
@@ -52,18 +57,22 @@ The initial RAM filesystem (initramfs) is a temporary root filesystem loaded int
 - scripts to mount your root partition
 - tools needed to transition from ramfs to the real root
 
-## Why Change mkinitramfs to booster? {#why-change-mkinitramfs-to-booster}
+### Why Change mkinitramfs to booster? {#why-change-mkinitramfs-to-booster}
 
 - **Faster generation:** booster uses Go, which compiles init images much faster
 - **Better integration:** Works seamlessly with rEFInd and Secure Boot
 - **Modular design:** Easier to customize for different use cases
 - **Active maintenance:** PikaOS maintains booster patches for optimal performance
 
-# 3 Secure Boot Integration via Shim {#3-secure-boot-integration-via-shim}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## 3 Secure Boot Integration via Shim {#3-secure-boot-integration-via-shim}
 
 PikaOS uses a chain of trust approach for Secure Boot:
 
-## The Chain {#the-chain}
+### The Chain {#the-chain}
 
 1. **Shim bootloader** (Microsoft signed)
    - Loads when your PC boots with Secure Boot enabled
@@ -79,7 +88,7 @@ PikaOS uses a chain of trust approach for Secure Boot:
    - Enrolled once via the bluescreen MOK management prompt
    - After enrollment, updates handle signing automatically
 
-## How It Works {#how-it-works-1}
+### How It Works {#how-it-works-1}
 
 ```
 Boot sequence with Secure Boot:
@@ -89,11 +98,13 @@ Boot sequence with Secure Boot:
                     (Microsoft signed)                (PikaOS signed)
 ```
 
-# Technical Details {#technical-details}
+</div>
+
+## Technical Details {#technical-details}
 
 The details below matter when editing boot entries or partitions.
 
-## EFI System Partition Structure {#efi-system-partition-structure}
+### EFI System Partition Structure {#efi-system-partition-structure}
 
 The `/boot/efi` partition typically contains:
 
@@ -114,7 +125,7 @@ When Secure Boot is enabled:
 - Shim verifies and loads the PikaOS-signed rEFInd
 - rEFInd presents boot menu
 
-## Booster Initramfs Contents {#booster-initramfs-contents}
+### Booster Initramfs Contents {#booster-initramfs-contents}
 
 The booster-generated initramfs includes:
 
@@ -124,11 +135,13 @@ The booster-generated initramfs includes:
 - PikaOS-specific initialization scripts
 - Secure Boot verification if enabled
 
-# Troubleshooting {#troubleshooting}
+## Troubleshooting {#troubleshooting}
 
 If the system misbehaves at boot, these fixes cover the known cases.
 
-## rEFInd not appearing with Secure Boot {#refind-not-appearing-with-secure-boot}
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### rEFInd not appearing with Secure Boot {#refind-not-appearing-with-secure-boot}
 
 If you see "No bootable option found" with Secure Boot enabled:
 
@@ -136,7 +149,11 @@ If you see "No bootable option found" with Secure Boot enabled:
 2. If not, re-run `sudo pika-secureboot enable` and complete the enrollment
 3. Reboot and verify shim loads correctly
 
-## Wrong kernel selected at boot {#wrong-kernel-selected-at-boot}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Wrong kernel selected at boot {#wrong-kernel-selected-at-boot}
 
 rEFInd should auto-detect kernels. If it's picking the wrong one:
 
@@ -144,10 +161,16 @@ rEFInd should auto-detect kernels. If it's picking the wrong one:
 2. Verify kernel versions with `uname -r`
 3. Consider regenerating initramfs if modules don't match
 
-## Initramfs mounting issues {#initramfs-mounting-issues}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Initramfs mounting issues {#initramfs-mounting-issues}
 
 If your root partition won't mount after reboot:
 
 1. Check boot logs with `journalctl -xb -p 3`
 2. Verify filesystem type matches what's expected
 3. Rebuild initramfs: `sudo booster-kernup --all`
+
+</div>

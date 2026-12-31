@@ -1,10 +1,17 @@
+---
+title: Pikman GUI: Package Manager Interface
+published: true
+---
+
 # Pikman GUI: Package Manager Interface {#pikman-gui--package-manager-interface}
 
 ---
 
 > 💡 **Overview:** The Pikman GUI provides a visual interface for managing packages from multiple sources including native APT repositories, Flatpak remotes, and cross-distribution containers. It shows available updates, manages third-party repositories, and simplifies package operations through an intuitive graphical interface.
 
-# Main Updates Page {#main-updates-page}
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Main Updates Page {#main-updates-page}
 
 The main page displays:
 
@@ -14,11 +21,17 @@ The main page displays:
 
 ![The main updates page of the Pikman Update Manager](/pikman-update-manager-main-updates-page.png)
 
-# Native Updates (APT) {#native-updates-apt}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Native Updates (APT) {#native-updates-apt}
 
 Pikman keeps your base system current with plain APT updates.
 
-## Overview {#overview}
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Overview {#overview}
 
 This section shows a list of packages with upgrades available. Each row provides:
 
@@ -32,7 +45,11 @@ At the end of each row is a checkbox that marks the package for upgrade. Package
 
 ![The native updates list](/pikman-native-update-page.png)
 
-## Description Tab {#description-tab}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Description Tab {#description-tab}
 
 Click on any row to expand it and reveal:
 
@@ -41,7 +58,11 @@ Click on any row to expand it and reveal:
 
 ![The expanded package description](/pikman-native-update-page-description.png)
 
-## Additional Info Tab {#additional-info-tab}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Additional Info Tab {#additional-info-tab}
 
 View additional metadata:
 
@@ -53,13 +74,21 @@ View additional metadata:
 
 ![The additional info tab](/pikman-native-update-page-commit.png)
 
-## Download URIs Tab {#download-uris-tab}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Download URIs Tab {#download-uris-tab}
 
 Shows the exact repository sources where packages are hosted.
 
 ![The download URIs tab](/pikman-native-update-page-info.png)
 
-## Transaction Window {#transaction-window}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Transaction Window {#transaction-window}
 
 The **Commit** page displays:
 
@@ -69,11 +98,19 @@ The **Commit** page displays:
 
 ![The transaction window before committing](/pikman-native-update-page-url.png)
 
-# Flatpak Updates {#flatpak-updates}
+</div>
+
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Flatpak Updates {#flatpak-updates}
 
 Flatpak apps update separately from the base system.
 
-## Overview {#overview-1}
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Overview {#overview-1}
 
 Similar to the native APT section, but includes additional fields:
 
@@ -86,11 +123,19 @@ Similar to the native APT section, but includes additional fields:
 
 ![The Flatpak updates page](/pikman-flatpak-update-page.png)
 
-# Repository Management {#repository-management}
+</div>
+
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Repository Management {#repository-management}
 
 Manage the software sources Pikman and the system use here.
 
-## APT Settings {#apt-settings}
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### APT Settings {#apt-settings}
 
 The **APT Settings** page lets you set a mirror URL for the PikaOS repositories, manage 3rd-party APT sources (add, edit, delete), and toggle automatic update checking:
 
@@ -100,11 +145,15 @@ The **Edit Selected Repository** page lets you change the same values as the Add
 
 ![The edit repository page](/pikman-apt-settings-edit.png)
 
-## Flatpak Remotes {#flatpak-remotes}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Flatpak Remotes {#flatpak-remotes}
 
 ![The Flatpak settings page listing installed remotes](/pikman-flatpak-settings.png)
 
-### Add Remote by URL {#add-remote-by-url}
+#### Add Remote by URL {#add-remote-by-url}
 
 Add a new Flatpak remote repository:
 
@@ -114,7 +163,7 @@ Add a new Flatpak remote repository:
 
 ![Adding a remote by URL](/pikman-flatpak-settings-add-url0.png)
 
-### Add Remote by File {#add-remote-by-file}
+#### Add Remote by File {#add-remote-by-file}
 
 Provide a path to an existing Flatpak configuration file:
 
@@ -123,7 +172,7 @@ Provide a path to an existing Flatpak configuration file:
 
 ![Adding a remote by flatpakref file](/pikman-flatpak-settings-add-flatref.png)
 
-### Installation Target Options {#installation-target-options}
+#### Installation Target Options {#installation-target-options}
 
 Same as "Add remote by URL":
 
@@ -132,18 +181,30 @@ Same as "Add remote by URL":
 | **User** | User-specific installation (portable across reinstalls) |
 | **System** | System-wide installation (shared among all users) |
 
-# Best Practices {#best-practices}
+</div>
+
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Best Practices {#best-practices}
 
 - Keep automatic update checking enabled for security patches
 - Only add trusted third-party repositories
 - Regularly review and remove unused remotes
 - Document custom mirrors for system restoration
 
-# Troubleshooting {#troubleshooting}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Troubleshooting {#troubleshooting}
 
 If updates misbehave, these fixes cover the common cases.
 
-## No updates available {#no-updates-available}
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### No updates available {#no-updates-available}
 
 **Possible causes:**
 
@@ -153,7 +214,11 @@ If updates misbehave, these fixes cover the common cases.
 
 **Solution:** Click the refresh/sync button in the top toolbar.
 
-## Update commit fails {#update-commit-fails}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Update commit fails {#update-commit-fails}
 
 **Common errors and fixes:**
 
@@ -163,7 +228,13 @@ If updates misbehave, these fixes cover the common cases.
 | **Download failed** | Network interruption or server issue | Retry the operation; check network connection |
 | **Disk space insufficient** | Not enough free storage | Clean up disk space or expand partition |
 
-# Next Steps {#next-steps}
+</div>
+
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Next Steps {#next-steps}
 
 After updating your packages:
 
@@ -173,3 +244,5 @@ After updating your packages:
 4. **Consider Secure Boot:** Enable for enhanced security (optional)
 
 See the [Complete System Basics Collection](/system-basics/pikman-cli) for everything you need to manage your PikaOS system.
+
+</div>

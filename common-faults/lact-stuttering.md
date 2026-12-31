@@ -1,23 +1,40 @@
+---
+title: LACT - Fix Performance and Stuttering Issues
+published: true
+---
+
 # LACT - Fix Performance and Stuttering Issues {#lact---fix-performance-and-stuttering-issues}
 
 LACT exposes GPU performance profiles that fix stuttering on AMD cards.
 
-# Problem {#problem}
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Problem {#problem}
 
 Experiencing **stuttering** or **performance drops** in games on hybrid laptops with dedicated GPUs.
 
-# Root Cause {#root-cause}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Root Cause {#root-cause}
 
 Your GPU may not be using the correct power profiles, causing it to remain in a low-power state even during demanding tasks like gaming.
 
 > 💡 **What is LACT?**  
 > Linux Advanced Control Tool (LACT) provides a GUI for controlling AMD and NVIDIA GPUs on Linux. It allows you to adjust power profiles, fan curves, and performance settings.
 
-# Solution: Configure GPU Performance Profile {#solution-configure-gpu-performance-profile}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Solution: Configure GPU Performance Profile {#solution-configure-gpu-performance-profile}
 
 Install LACT and set a stable performance profile:
 
-## Step 1: Install LACT {#step-1-install-lact}
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Step 1: Install LACT {#step-1-install-lact}
 
 Open a terminal and run:
 
@@ -25,7 +42,11 @@ Open a terminal and run:
 pikman update && pikman install lact
 ```
 
-## Step 2: Launch LACT {#step-2-launch-lact}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Step 2: Launch LACT {#step-2-launch-lact}
 
 You can start LACT from your app launcher, or run it via terminal:
 
@@ -35,7 +56,11 @@ lact
 
 **Official Package Info:** [LACT on GitHub](https://github.com/ilya-zlobintsev/LACT)
 
-## Step 3: Configure Performance Settings {#step-3-configure-performance-settings}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Step 3: Configure Performance Settings {#step-3-configure-performance-settings}
 
 1. **Select Your Dedicated GPU**  
 
@@ -69,7 +94,11 @@ lact
 
 ![Power Profile Mode set to 3D_FULL_SCREEN, then press Apply](/screenshots/lact_pika_settings_3.png)
 
-## Step 4: Reboot (Recommended) {#step-4-reboot-recommended}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Step 4: Reboot (Recommended) {#step-4-reboot-recommended}
 
 As a precaution, reboot your system after making these changes:
 
@@ -78,3 +107,7 @@ sudo reboot
 ```
 
 > 💡 **Tip:** After rebooting, verify that the settings persist by checking them again in LACT before launching games.
+
+</div>
+
+</div>

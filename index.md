@@ -19,23 +19,15 @@ PikaOS ships just two ISO versions: the **Full ISO** and the **Minimal ISO**. Th
 <div style="display:flex; flex-wrap:wrap; gap:12px;">
 
 <a href="https://pika-os.com/#editions" style="flex:1 1 240px; display:block; background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; text-decoration:none; color:#e8eaed;">
-
-## Full ISO
-
-Browsers, office suite, gaming apps, and NVIDIA drivers included
-
+<div style="font-weight:700; font-size:17px; margin:0 0 6px;">Full ISO</div>
+<div style="font-size:13px; color:#9aa4b0;">Browsers, office suite, gaming apps, and NVIDIA drivers included</div>
 <div style="font-size:12px; color:#ffde34; margin-top:8px; font-weight:700;">Download →</div>
-
 </a>
 
 <a href="https://pika-os.com/#editions" style="flex:1 1 240px; display:block; background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; text-decoration:none; color:#e8eaed;">
-
-## Minimal ISO
-
-Bare base system; desktops and apps are downloaded during install
-
+<div style="font-weight:700; font-size:17px; margin:0 0 6px;">Minimal ISO</div>
+<div style="font-size:13px; color:#9aa4b0;">Bare base system; desktops and apps are downloaded during install</div>
 <div style="font-size:12px; color:#ffde34; margin-top:8px; font-weight:700;">Download →</div>
-
 </a>
 
 </div>

@@ -100,9 +100,13 @@ Boot sequence with Secure Boot:
 
 </div>
 
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
 ## Technical Details {#technical-details}
 
 The details below matter when editing boot entries or partitions.
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
 
 ### EFI System Partition Structure {#efi-system-partition-structure}
 
@@ -125,6 +129,10 @@ When Secure Boot is enabled:
 - Shim verifies and loads the PikaOS-signed rEFInd
 - rEFInd presents boot menu
 
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
 ### Booster Initramfs Contents {#booster-initramfs-contents}
 
 The booster-generated initramfs includes:
@@ -134,6 +142,10 @@ The booster-generated initramfs includes:
 - Root filesystem mounting logic
 - PikaOS-specific initialization scripts
 - Secure Boot verification if enabled
+
+</div>
+
+</div>
 
 ## Troubleshooting {#troubleshooting}
 

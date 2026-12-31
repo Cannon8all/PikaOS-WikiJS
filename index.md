@@ -12,44 +12,60 @@ dateCreated: 2026-12-12T18:59:01.200Z
 
 **PikaOS is a rolling-release Linux distribution built on Debian Sid, optimized for gaming, content creation, and daily use.** It ships an x86-64-v3/O3/LTO-optimized package repository, a custom performance kernel with CachyOS patches and switchable SCX schedulers, and a self-maintained graphics stack (latest Mesa, NVIDIA, ROCm, CUDA, OneAPI) so Windows games run out of the box.
 
-
 ## Get PikaOS
 
 PikaOS ships just two ISO versions: the **Full ISO** and the **Minimal ISO**. There is no separate Standard or NVIDIA ISO, and the desktop environment is chosen by the installer.
 
 <div style="display:flex; flex-wrap:wrap; gap:12px;">
-<a href="https://pika-os.com/#editions" style="flex:1 1 240px; display:block; padding:16px; border:1px solid #3a4049; border-radius:10px; background:#262a31; text-decoration:none; color:#e8eaed;">
-<div style="font-weight:700; margin:6px 0 4px;">Full ISO</div>
-<div style="font-size:13px; color:#9aa4b0;">Browsers, office suite, gaming apps, and NVIDIA drivers included</div>
-<div style="font-size:12px; color:#ffde34; margin-top:8px;">Download →</div>
-</a>
-<a href="https://pika-os.com/#editions" style="flex:1 1 240px; display:block; padding:16px; border:1px solid #3a4049; border-radius:10px; background:#262a31; text-decoration:none; color:#e8eaed;">
-<div style="font-weight:700; margin:6px 0 4px;">Minimal ISO</div>
-<div style="font-size:13px; color:#9aa4b0;">Bare base system; desktops and apps are downloaded during install</div>
-<div style="font-size:12px; color:#ffde34; margin-top:8px;">Download →</div>
-</a>
+
+<div style="flex:1 1 240px; background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px;">
+
+## Full ISO
+
+Browsers, office suite, gaming apps, and NVIDIA drivers included
+
+[Download →](https://pika-os.com/#editions)
+
 </div>
+
+<div style="flex:1 1 240px; background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px;">
+
+## Minimal ISO
+
+Bare base system; desktops and apps are downloaded during install
+
+[Download →](https://pika-os.com/#editions)
+
+</div>
+
+</div>
+
+**Start here if you are installing:** the Installation group below is the reading order, and the BIOS Checklist comes first on day zero.
 
 The iso detects your GPU and picks the driver, and older NVIDIA cards get the 580 driver with the LTS kernel. See [Which ISO to Download](/getting-started/which-iso) and the [Editions Guide](/getting-started/editions) to choose.
 
 ---
 
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
 ## Documentation
 
-<details open>
-<summary><strong>Getting Started</strong> (4 pages)</summary>
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Getting Started
 
 - [Introduction](/getting-started/intro): What PikaOS is, core specifications, and quick-start checklist
 - [Editions Guide](/getting-started/editions): Choose Zoolander, GNOME, KDE, Hyprland, Niri, or COSMIC
 - [Which ISO to Download](/getting-started/which-iso): Full vs minimal ISO, and which desktops the installer offers
 - [BIOS Checklist](/getting-started/bios-checklist): Prepare firmware before install: Secure Boot, CSM, SATA mode
 
-</details>
+</div>
 
-<details open>
-<summary><strong>Installation</strong> (6 pages)</summary>
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
 
-Read in order: overview → prepare USB → install → post-install.
+### Installation
+
+<span style="background:#3a4049; color:#e8eaed; border-radius:6px; padding:3px 8px; font-weight:700; font-size:12px; display:inline-block; margin:6px 0;">Read in order</span> overview → prepare USB → install → post-install.
 
 - [Installation Overview](/installation/overview): What you need before installing, phase-by-phase summary
 - [Prepare USB](/installation/prepare-usb): Verify checksum, write ISO to USB
@@ -58,10 +74,11 @@ Read in order: overview → prepare USB → install → post-install.
 - [Guided Installation](/installation/guided-installation): Step-by-step automated partitioning and install
 - [Post-Install Setup](/installation/post-install): First steps after installation: updates, repositories, wizard
 
-</details>
+</div>
 
-<details open>
-<summary><strong>System Basics</strong> (7 pages)</summary>
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### System Basics
 
 - [Pikman CLI](/system-basics/pikman-cli): Command-line package management (APT + Flatpak)
 - [Pikman GUI](/system-basics/pikman-gui): Graphical software and update manager
@@ -71,19 +88,21 @@ Read in order: overview → prepare USB → install → post-install.
 - [PikaPaste](/system-basics/pika-paste): Securely share logs and command output
 - [Device Manager](/system-basics/pikaos-device-manager): Hardware detection and one-click driver management
 
-</details>
+</div>
 
-<details open>
-<summary><strong>Hardware & Drivers</strong> (3 pages)</summary>
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Hardware & Drivers
 
 - [NVIDIA Drivers](/hardware-and-drivers/nvidia-drivers): Install and configure NVIDIA graphics
 - [Intel/AMD Drivers](/hardware-and-drivers/intel-amd-drivers): Open-source driver setup and profiles
 - [NVIDIA 580 Legacy Setup](/hardware-and-drivers/nvidia-580-legacy-setup): Legacy GPU support (GTX 580 and similar)
 
-</details>
+</div>
 
-<details open>
-<summary><strong>Gaming</strong> (6 pages)</summary>
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Gaming
 
 - [Gaming on PikaOS](/gaming/gaming-on-pikaos): Complete gaming overview: Proton versions, launch commands, Gamescope
 - [Anti-Cheat (EAC v2): Fortnite and Other EAC Games](/gaming/anti-cheat): Play Fortnite and other EAC games
@@ -92,18 +111,20 @@ Read in order: overview → prepare USB → install → post-install.
 - [NVIDIA DLSS Switcher](/gaming/nvidia-dlss-switcher): Update and toggle DLSS versions per game
 - [AMD FSR4 Switcher](/gaming/amd-fsr4-switcher): Enable FSR4 upscaling on AMD GPUs
 
-</details>
+</div>
 
-<details open>
-<summary><strong>Customization</strong> (2 pages)</summary>
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Customization
 
 - [GNOME Layouts](/customization/gnome-layouts): Switch between Windows, macOS, Unity, and GNOME layouts
 - [Otter Layouts](/customization/otter-layouts): Switch between Otter, Classic, Eleven, GNOME 2, PineApple, Unity, and Vertical layouts
 
-</details>
+</div>
 
-<details open>
-<summary><strong>Guides</strong> (16 pages)</summary>
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Guides
 
 - [Secure Boot](/guides/secure-boot): Enable Secure Boot with MOK enrollment
 - [Automount Disks](/guides/automount-disks): Configure persistent automatic disk mounting
@@ -122,12 +143,13 @@ Read in order: overview → prepare USB → install → post-install.
 - [Snapper + Btrfs](/guides/snapper-btrfs): Automatic snapshots and boot-entry rollback
 - [3rd-Party Debian Repositories](/guides/3rd-party-debian-repos): Safely add external repositories with valid codenames
 
-</details>
+</div>
 
-<details open>
-<summary><strong>Troubleshooting</strong> (8 pages)</summary>
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
 
-Start with the common steps page — it covers terminal access, boot failures and bluescreens, greeter issues, keyboard problems, legacy NVIDIA cards, and supergfxctl/rEFInd recovery.
+### Troubleshooting
+
+<span style="background:#3a4049; color:#e8eaed; border-radius:6px; padding:3px 8px; font-weight:700; font-size:12px; display:inline-block; margin:6px 0;">Entry point</span> Start with the common steps page: it covers terminal access, boot failures and bluescreens, greeter issues, keyboard problems, legacy NVIDIA cards, and supergfxctl/rEFInd recovery.
 
 - [Common Troubleshooting Steps](/common-faults/common-troubleshooting-steps): Fixes for failed updates, broken display managers, keyboard problems, and graphical lockouts
 - [Blender Title Bars](/common-faults/blender-title-bars): Wayland title bar fix for GNOME
@@ -138,27 +160,31 @@ Start with the common steps page — it covers terminal access, boot failures an
 - [NVIDIA GTK/GSK Crash](/common-faults/nvidia-gtk-gsk-crash): Application crash fix
 - [Suspend/Wake Fix](/common-faults/suspend-wake-fix): Resume-from-sleep issues
 
-</details>
+</div>
 
-<details open>
-<summary><strong>Advanced & Internals</strong> (4 pages)</summary>
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Advanced & Internals
 
 - [What PikaOS Changes from Debian](/advanced-and-internals/what-pikaos-changes-from-debian): System modifications overview
 - [Default Configuration](/advanced-and-internals/default-configuration): Default system settings reference
 - [Bootloader & Initramfs](/advanced-and-internals/bootloader-and-initramfs): Technical bootloader and initramfs details
 - [Additions to Debian](/advanced-and-internals/additions): Additional packages, tools, and repositories
 
-</details>
+</div>
 
-<details open>
-<summary><strong>Contributing & Community</strong> (4 pages)</summary>
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Contributing & Community
 
 - [Getting Involved](/getting-involved/overview): All ways to participate: development, design, docs, community
 - [Documentation Guidelines](/getting-involved/documentation-guidelines): Writing standards for wiki contributors
 - [Translate with Weblate](/getting-involved/translate-weblate): Localize PikaOS
 - [Feedback & Support](/getting-involved/feedback): Report issues and suggest improvements
 
-</details>
+</div>
+
+</div>
 
 ---
 

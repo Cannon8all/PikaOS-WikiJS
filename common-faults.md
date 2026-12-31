@@ -1,4 +1,13 @@
+---
+title: Common Faults
+published: true
+---
+
+# Common Faults
+
 Browse the pages in this section.
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
 
 - [Common Troubleshooting Steps](/common-faults/common-troubleshooting-steps)
 - [Blender Missing Title Bars - GNOME](/common-faults/blender-title-bars)
@@ -8,3 +17,5 @@ Browse the pages in this section.
 - [LACT - Fix Performance and Stuttering Issues](/common-faults/lact-stuttering)
 - [NVIDIA GTK GSK Renderer Crash Fix](/common-faults/nvidia-gtk-gsk-crash)
 - [Suspend/Wake Up Fix Guide](/common-faults/suspend-wake-fix)
+
+</div>

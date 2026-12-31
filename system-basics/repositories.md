@@ -1,10 +1,17 @@
+---
+title: Repositories: PikaOS Package Sources
+published: true
+---
+
 # Repositories: PikaOS Package Sources {#repositories--pikaos-package-sources}
 
 ---
 
 > ℹ️ **Overview:** PikaOS uses a multi-layered repository system optimized for performance and compatibility. Each repository serves a specific purpose, from base packages to specialized graphics/compute stacks and third-party integrations.
 
-# Base Repository (Nest) {#base-repository-nest}
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Base Repository (Nest) {#base-repository-nest}
 
 The **Base Repository** is a custom compilation of Debian Sid packages with the following optimizations:
 
@@ -15,7 +22,9 @@ The **Base Repository** is a custom compilation of Debian Sid packages with the 
 | O3 (Optimization Level 3) | Maximum compilation optimization |
 | **ABI Compatibility** | Packages compiled against each other to prevent conflicts |
 
-## Included Repositories {#included-repositories}
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Included Repositories {#included-repositories}
 
 | Repository | Contents | Purpose |
 | :--- | :---: | :--- |
@@ -26,13 +35,21 @@ The **Base Repository** is a custom compilation of Debian Sid packages with the 
 | **Debian Experimental** | Selected desktop environments | Cutting-edge DE packages |
 | **DEB Multimedia** | Multimedia frameworks | Updated audio/video codecs |
 
+</div>
+
 > 💡 **Tip:** The DEB Multimedia repository provides up-to-date multimedia packages with full feature support, including FFmpeg with AMF and NVENC encoding, plus the latest GStreamer plugins.
 
-# GFX/Compute Repository (Raven/Pigeon) {#gfxcompute-repository-ravenpigeon}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## GFX/Compute Repository (Raven/Pigeon) {#gfxcompute-repository-ravenpigeon}
 
 The **GFX/Compute Repository** contains specialized stacks for graphics and compute workloads:
 
-## AMD GPU Stack {#amd-gpu-stack}
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### AMD GPU Stack {#amd-gpu-stack}
 
 | Component | Description |
 | :--- | :--- |
@@ -40,13 +57,21 @@ The **GFX/Compute Repository** contains specialized stacks for graphics and comp
 | AMF (1.5 branch) | AMF encoding for RDNA3 and newer GPUs |
 | `AMF Legacy` (1.4 branch) | AMF encoding for RDNA2 and older GPUs |
 
-## Intel GPU Stack {#intel-gpu-stack}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Intel GPU Stack {#intel-gpu-stack}
 
 | Component | Description |
 | :--- | :--- |
 | **Modified Intel Level Zero** | Enables OneAPI and other Intel compute frameworks on modern Debian bases |
 
-## Compute Frameworks {#compute-frameworks}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Compute Frameworks {#compute-frameworks}
 
 | Framework | Purpose | Includes |
 | :--- | :---: | :--- |
@@ -54,11 +79,19 @@ The **GFX/Compute Repository** contains specialized stacks for graphics and comp
 | OneAPI | Intel GPU compute framework | Full stack with versioning, dev packages |
 | CUDA | NVIDIA GPU compute platform | Full stack with versioning, dev packages |
 
-# 3rd-Party Sync Repository (Parrot) {#3rd-party-sync-repository-parrot}
+</div>
+
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## 3rd-Party Sync Repository (Parrot) {#3rd-party-sync-repository-parrot}
 
 The **3rd-Party Sync Repository** integrates popular applications from their official sources:
 
-## Gaming & Communication {#gaming--communication}
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Gaming & Communication {#gaming--communication}
 
 | Application | Source | Notes |
 | :--- | :---: | :--- |
@@ -66,7 +99,11 @@ The **3rd-Party Sync Repository** integrates popular applications from their off
 | **Discord** | [palfrey/discord-apt](https://github.com/palfrey/discord-apt) | Stable and Canary builds |
 | **xivlauncher** | [Maia Everett PPA](https://launchpad.net/~linneris/+archive/ubuntu/xivlauncher-core-stable) | Final Fantasy XIV launcher |
 
-## Productivity & Privacy {#productivity--privacy}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Productivity & Privacy {#productivity--privacy}
 
 | Application | Source | Notes |
 | :--- | :---: | :--- |
@@ -76,20 +113,32 @@ The **3rd-Party Sync Repository** integrates popular applications from their off
 | **Mullvad** | Official Mullvad repository | VPN client |
 | **ProtonVPN** | Official Proton repository | VPN client |
 
-## Window Managers & Tools {#window-managers--tools}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Window Managers & Tools {#window-managers--tools}
 
 | Application | Source | Notes |
 | :--- | :---: | :--- |
 | **WM Packages (OBS)** | [AvengeMedia OBS](https://download.opensuse.org/repositories/home:/AvengeMedia/Debian_13/) | Various window manager tools and utilities |
 
-# Custom Repository (Cockatiel) {#custom-repository-cockatiel}
+</div>
+
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Custom Repository (Cockatiel) {#custom-repository-cockatiel}
 
 The **Custom Repository** contains:
 
 - **PikaOS-maintained packages** from <https://git.pika-os.com/>
 - **Latest versions** of critical applications not yet in upstream Debian
 
-## Included Applications {#included-applications}
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Included Applications {#included-applications}
 
 | Category | Packages |
 | :--- | :--- |
@@ -100,4 +149,8 @@ The **Custom Repository** contains:
 | **Gaming Tools** | Gamescope |
 | **Kernel** | Custom PikaOS kernels |
 
+</div>
+
 > 💡 **Tip:** This repository ensures you always have access to the latest versions of essential tools and cutting-edge features.
+
+</div>

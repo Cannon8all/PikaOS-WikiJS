@@ -1,5 +1,5 @@
 ---
-title: PikaOS Device Manager: Hardware & Driver Management Tool
+title: "PikaOS Device Manager: Hardware & Driver Management Tool"
 published: true
 ---
 

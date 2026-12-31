@@ -1,5 +1,5 @@
 ---
-title: KWin Bug: Unsupported Screen Format RA24 (AMD GPUs)
+title: "KWin Bug: Unsupported Screen Format RA24 (AMD GPUs)"
 published: true
 ---
 

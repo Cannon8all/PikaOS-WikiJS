@@ -1,5 +1,5 @@
 ---
-title: Kernel Manager: PikaOS System Utility
+title: "Kernel Manager: PikaOS System Utility"
 published: true
 ---
 

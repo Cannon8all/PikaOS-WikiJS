@@ -1,5 +1,5 @@
 ---
-title: Repositories: PikaOS Package Sources
+title: "Repositories: PikaOS Package Sources"
 published: true
 ---
 

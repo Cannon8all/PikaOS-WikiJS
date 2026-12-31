@@ -1,5 +1,5 @@
 ---
-title: Pikman GUI: Package Manager Interface
+title: "Pikman GUI: Package Manager Interface"
 published: true
 ---
 

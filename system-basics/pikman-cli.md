@@ -1,3 +1,8 @@
+---
+title: Pikman CLI - PikaOS Package Manager
+published: true
+---
+
 # Pikman CLI - PikaOS Package Manager {#pikman-cli---pikaos-package-manager}
 
 ---
@@ -23,11 +28,15 @@ pikman remove firefox
 pikman upgrade
 ```
 
-# Usage {#usage}
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Usage {#usage}
 
 Pikman follows a simple command structure: `pikman <command> [options] [arguments]`
 
-## Basic Commands {#basic-commands}
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Basic Commands {#basic-commands}
 
 | Command      | Alias | Description                                                   |
 |:------------ |:-----:|:------------------------------------------------------------- |
@@ -41,7 +50,11 @@ Pikman follows a simple command structure: `pikman <command> [options] [argument
 | `upgrades`   | None     | List the available upgrades                                   |
 | `help, h`    | `h`   | Shows a list of commands or help for one command              |
 
-## Global Options {#global-options}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Global Options {#global-options}
 
 Use these flags to install packages from different distributions:
 
@@ -62,11 +75,19 @@ pikman --aur install youtube-music
 pikman --fedora install vim
 ```
 
-# Available Commands {#available-commands}
+</div>
+
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Available Commands {#available-commands}
 
 These are the commands you will reach for most often.
 
-## pikman install: Install Packages {#pikman-install--install-packages}
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### pikman install: Install Packages {#pikman-install--install-packages}
 
 Install one or more native PikaOS packages:
 
@@ -74,7 +95,11 @@ Install one or more native PikaOS packages:
 pikman install fish
 ```
 
-## pikman remove: Remove Packages {#pikman-remove--remove-packages}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### pikman remove: Remove Packages {#pikman-remove--remove-packages}
 
 Remove an installed package:
 
@@ -84,7 +109,11 @@ pikman remove fish
 
 > ⚠️ **Warning:** Use `pikman purge` for a more thorough removal of an application and its dependencies.
 
-## pikman search: Find Packages {#pikman-search--find-packages}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### pikman search: Find Packages {#pikman-search--find-packages}
 
 Search for available packages:
 
@@ -92,7 +121,11 @@ Search for available packages:
 pikman search fish
 ```
 
-## pikman show: Package Details {#pikman-show--package-details}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### pikman show: Package Details {#pikman-show--package-details}
 
 Display detailed information about a package:
 
@@ -100,7 +133,11 @@ Display detailed information about a package:
 pikman show firefox
 ```
 
-## pikman upgrade: Upgrade System {#pikman-upgrade--upgrade-system}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### pikman upgrade: Upgrade System {#pikman-upgrade--upgrade-system}
 
 Upgrade all installed packages to their latest versions:
 
@@ -108,7 +145,11 @@ Upgrade all installed packages to their latest versions:
 pikman upgrade
 ```
 
-## System Updates {#system-updates}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### System Updates {#system-updates}
 
 For system-wide updates, use:
 
@@ -118,7 +159,13 @@ pikman update
 
 > 💡 **Best Practice:** Schedule regular updates to keep your system secure and up-to-date with the latest packages.
 
-# Native Application Management {#native-application-management}
+</div>
+
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Native Application Management {#native-application-management}
 
 Pikman can be used to search for, install, and remove native applications found in its optimized repository.
 
@@ -148,11 +195,17 @@ To remove a package, use the `remove` command:
 pikman remove fish
 ```
 
-# Container Management {#container-management}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Container Management {#container-management}
 
 Pikman allows you to install packages from other distributions using Global Options flags through an implementation of APX. This creates isolated containers for cross-distribution compatibility.
 
-## Creating Your First Container Package {#creating-your-first-container-package}
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Creating Your First Container Package {#creating-your-first-container-package}
 
 Initialize the container you wish to install a package from:
 
@@ -164,7 +217,11 @@ Pikman will initialize a new container by downloading the appropriate files and 
 
 > 💡 **Tip:** Replace `--aur` with your preferred distribution flag (`--fedora`, `--debian`, etc.).
 
-## Installing Your First Container Package {#installing-your-first-container-package}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Installing Your First Container Package {#installing-your-first-container-package}
 
 Ensure you use the exact package name that your container's distribution uses:
 
@@ -174,7 +231,11 @@ pikman --aur install youtube-music
 
 > ⚠️ **Warning:** If the installation fails, verify the exact package name in your target distribution. An incorrect name will cause the installation to fail.
 
-## Exporting to Application Launcher {#exporting-to-application-launcher}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Exporting to Application Launcher {#exporting-to-application-launcher}
 
 Make container packages visible in your GUI application launcher:
 
@@ -182,7 +243,11 @@ Make container packages visible in your GUI application launcher:
 pikman --aur export youtube-music
 ```
 
-## Removing from Application Launcher {#removing-from-application-launcher}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Removing from Application Launcher {#removing-from-application-launcher}
 
 Remove a package from the launcher without uninstalling it:
 
@@ -191,3 +256,7 @@ pikman --aur unexport youtube-music
 ```
 
 > ℹ️ **Info:** Unexporting only removes the launcher entry, not the installed application. Use `remove` to uninstall from your system.
+
+</div>
+
+</div>

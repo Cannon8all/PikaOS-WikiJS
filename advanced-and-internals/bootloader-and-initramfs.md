@@ -1,10 +1,17 @@
+---
+title: Bootloader And Initramfs
+description: 
+published: true
+date: 2026-12-31T03:16:49.052Z
+tags: 
+editor: markdown
+dateCreated: 2026-12-12T17:49:49.783Z
+---
+
 # Bootloader & Initramfs - System Internals {#bootloader--initramfs---system-internals}
 
 How PikaOS boots differs from Debian in a few deliberate ways.
 
-# Overview {#overview}
-
-PikaOS uses a modern bootloader and initramfs setup that differs significantly from stock Debian. This document explains what changed, why it was done, and how it works internally.
 
 # Key Changes from Debian {#key-changes-from-debian}
 

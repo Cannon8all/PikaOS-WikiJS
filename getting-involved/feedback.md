@@ -1,10 +1,17 @@
+---
+title: Feedback & Suggestions
+published: true
+---
+
 # Feedback & Suggestions {#feedback--suggestions}
 
 ---
 
 Share your feedback, follow the project roadmap, and see what features have shipped! Your input helps shape PikaOS's development priorities.
 
-# Where to Submit Feedback {#where-to-submit-feedback}
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Where to Submit Feedback {#where-to-submit-feedback}
 
 All feedback and feature requests are handled through our structured project board:
 
@@ -14,7 +21,11 @@ All feedback and feature requests are handled through our structured project boa
 
 *Expected result:* You'll be redirected to authenticate with Discord, then see the project dashboard.
 
-# Project Boards {#project-boards}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Project Boards {#project-boards}
 
 Our projects are organized by component:
 
@@ -24,7 +35,11 @@ Our projects are organized by component:
 | **Pika**        | Core PikaOS system       | Package manager, Welcome app, settings   |
 | **Pika Sites**  | Web properties           | Documentation, website, download mirrors |
 
-# Issue Types {#issue-types}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Issue Types {#issue-types}
 
 When creating a new feedback item, select the appropriate type:
 
@@ -40,7 +55,11 @@ When creating a new feedback item, select the appropriate type:
 
   - *Example:* "Speed up boot time by optimizing startup services"
 
-# Status Workflow {#status-workflow}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Status Workflow {#status-workflow}
 
 Track the lifecycle of any feedback item:
 
@@ -53,11 +72,17 @@ Track the lifecycle of any feedback item:
 | **Completed**   | Feature/fix implemented     | Ready for next release             |
 | **Closed**      | Resolved or declined        | No further action needed           |
 
-# How to Submit Effective Feedback {#how-to-submit-effective-feedback}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## How to Submit Effective Feedback {#how-to-submit-effective-feedback}
 
 Good feedback is specific; these pointers make reports actionable.
 
-## For Bug Reports {#for-bug-reports}
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### For Bug Reports {#for-bug-reports}
 
 Include these details:
 
@@ -83,7 +108,11 @@ Include these details:
 **Environment:** PikaOS 2024.1, NVIDIA GPU system
 ```
 
-## For Feature Requests {#for-feature-requests}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### For Feature Requests {#for-feature-requests}
 
 Include these details:
 
@@ -106,23 +135,39 @@ Include these details:
 **Alternative:** Could use existing tools like Timeshift with GUI wrapper
 ```
 
-# Follow Project Progress {#follow-project-progress}
+</div>
+
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Follow Project Progress {#follow-project-progress}
 
 Follow along to see where the project is heading.
 
-## Roadmap View {#roadmap-view}
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Roadmap View {#roadmap-view}
 
 See upcoming features and their planned release: [PikaOS Roadmap](https://projects.pika-os.com/roadmap)
 
 *Expected result:* Timeline view showing features organized by quarter or milestone.
 
-## Changelog {#changelog}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Changelog {#changelog}
 
 Track what's new in each release: [Changelog](https://projects.pika-os.com/changelog)
 
 *Tip:* Check the changelog before submitting feedback to avoid duplicate requests!
 
-## Search & Filter {#search--filter}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Search & Filter {#search--filter}
 
 Make the most of the project board:
 
@@ -132,23 +177,39 @@ Make the most of the project board:
 
 *Pro tip:* Use filters to see only "Planned" items for your area of interest.
 
-# Community Engagement {#community-engagement}
+</div>
+
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Community Engagement {#community-engagement}
 
 Community votes help prioritize what gets built next.
 
-## Voting on Features {#voting-on-features}
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Voting on Features {#voting-on-features}
 
 - Upvote features you'd like to see implemented
 - Higher vote counts increase priority
 - Check existing votes before submitting similar requests
 
-## Discussion Threads {#discussion-threads}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Discussion Threads {#discussion-threads}
 
 - Comment on issues to share experiences
 - Provide additional details or workarounds
 - Stay updated on implementation progress
 
-## Response Time Expectations {#response-time-expectations}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Response Time Expectations {#response-time-expectations}
 
 | Item Type                   | Typical Response Time |
 |:--------------------------- |:--------------------- |
@@ -159,24 +220,40 @@ Community votes help prioritize what gets built next.
 
 > 💡 **Tip:** Provide complete information in your initial submission to avoid back-and-forth questions.
 
-# What Happens After Submission? {#what-happens-after-submission}
+</div>
+
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## What Happens After Submission? {#what-happens-after-submission}
 
 After you submit, here is what happens to your report.
 
-## Review Process {#review-process}
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Review Process {#review-process}
 
 1. **Triage**: Maintainers review and categorize the feedback
 2. **Labeling**: Add tags for priority, component, and status
 3. **Discussion**: Community may weigh in with additional insights
 4. **Decision**: Approved items move to "Planned" or "In Progress"
 
-## If Your Request is Declined {#if-your-request-is-declined}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### If Your Request is Declined {#if-your-request-is-declined}
 
 - Maintainers will provide reasoning
 - Alternative solutions may be suggested
 - You can discuss the decision respectfully
 
-## Track Your Feedback {#track-your-feedback}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Track Your Feedback {#track-your-feedback}
 
 - **Your Dashboard**: View all submissions you've created
 - **Notifications:** Get updates when status changes
@@ -184,7 +261,13 @@ After you submit, here is what happens to your report.
 
 *Tip:* Bookmark your personal dashboard for quick access to your contributions!
 
-# Quick Links {#quick-links}
+</div>
+
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Quick Links {#quick-links}
 
 | Resource          | Purpose               | Link                                                    |
 |:----------------- |:--------------------- |:------------------------------------------------------- |
@@ -192,3 +275,5 @@ After you submit, here is what happens to your report.
 | **Roadmap**       | See upcoming features | [View Roadmap](https://projects.pika-os.com/roadmap)    |
 | **Changelog**     | Track releases        | [Release Notes](https://projects.pika-os.com/changelog) |
 | **Documentation** | Wiki guides           | [Wiki Home](/README)                               |
+
+</div>

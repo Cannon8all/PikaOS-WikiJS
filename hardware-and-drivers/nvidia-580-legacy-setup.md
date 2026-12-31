@@ -1,14 +1,23 @@
+---
+title: NVIDIA 580 Legacy Driver Setup — Older GPU Support
+published: true
+---
+
 # NVIDIA 580 Legacy Driver Setup — Older GPU Support {#nvidia-580-legacy-driver-setup--older-gpu-support}
 
 ---
 
 > ℹ️ **Overview:** To maintain full hardware acceleration and system stability on older graphics cards, PikaOS provides a specialized NVIDIA 580 legacy package. Installing this driver automatically pulls in the legacy kernel to ensure future kernel compatibility.
 
-# Supported Hardware {#supported-hardware}
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Supported Hardware {#supported-hardware}
 
 This driver package is officially required for the following legacy NVIDIA GPU series and architectures (including desktop and mobile variants) supported by the **580 driver branch**:
 
-## Pascal Architecture {#pascal-architecture}
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Pascal Architecture {#pascal-architecture}
 
 | Product Line | Models |
 | :--- | :--- |
@@ -18,7 +27,11 @@ This driver package is officially required for the following legacy NVIDIA GPU s
 | **TITAN Series (Pascal)** | TITAN X / Xp |
 | **NVIDIA RTX/Quadro (Pascal)** | Quadro P6000, P5000, P4000, P3200, P3000, P2200, P2000, P1000, P620, P600, P520, P500 |
 
-## Maxwell Architecture {#maxwell-architecture}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Maxwell Architecture {#maxwell-architecture}
 
 | Product Line | Models |
 | :--- | :--- |
@@ -30,15 +43,25 @@ This driver package is officially required for the following legacy NVIDIA GPU s
 | **TITAN Series (Volta)** | GeForce GTX TITAN X |
 | **NVIDIA RTX/Quadro (Maxwell)** | Quadro M6000, M5000, M4000, M2000, M1200, M620, M520, Quadro K620 (Maxwell variant) |
 
-## Volta Architecture {#volta-architecture}
+</div>
+
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Volta Architecture {#volta-architecture}
 
 | Product Line | Models |
 | :--- | :--- |
 | **TITAN Series (Volta)** | TITAN V |
 
+</div>
+
 > ⚠️ **Important:** The NVIDIA legacy drivers are autodetected and installed during the PikaOS installation process
 
-# Required Packages {#required-packages}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Required Packages {#required-packages}
 
 The setup is bundled into a single installation step:
 
@@ -47,11 +70,17 @@ The setup is bundled into a single installation step:
 | **`pika-nvidia-driver`** | The NVIDIA 580 legacy graphics driver |
 | **`kernel-pika-legacy`** | Customized kernel patch (automatically installed as dependency) |
 
-# Verification {#verification}
+</div>
+
+<div style="background:#262a31; border:1px solid #3a4049; border-radius:10px; padding:14px 18px 16px; margin:14px 0;">
+
+## Verification {#verification}
 
 After rebooting, verify that the correct driver is active:
 
-## Check NVIDIA Driver Status {#check-nvidia-driver-status}
+<div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
+
+### Check NVIDIA Driver Status {#check-nvidia-driver-status}
 
 Run the following command in terminal:
 
@@ -60,3 +89,7 @@ nvidia-smi
 ```
 
 > ℹ️ **Expected Output:** The output should display driver version `580.xx`. If you see a different version or an error message, the installation may not have completed successfully.
+
+</div>
+
+</div>

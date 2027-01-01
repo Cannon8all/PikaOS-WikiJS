@@ -54,7 +54,7 @@ Proton is Valve's compatibility layer for Windows games. The versions in the tab
 | :--- | :--- |
 | **Proton-Cachy** | CachyOS build of Proton with the distro's performance patches, updated frequently |
 | **Proton-GE** | Community build with extra fixes; pick it when a title needs it |
-| **Proton-Wineland** | Proton build for the Wayland-native route; try it first on Wayland |
+| **Proton-Wineland** | Proton build for the Wayland-native route; no launch command needed, it starts the game in Wayland by itself |
 
 > 💡 **Tip:** Enable your chosen build in Steam settings under Compatibility before launching a game.
 

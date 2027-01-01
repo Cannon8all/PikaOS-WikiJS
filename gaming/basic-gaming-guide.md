@@ -1,8 +1,3 @@
----
-title: "Gaming: Wayland or xwayland?"
-published: true
----
-
 # Gaming: Wayland or xwayland?
 
 A beginner-friendly walk through how PikaOS shows games on screen: Wayland, Xwayland, and what to set in Steam for Proton and native games.

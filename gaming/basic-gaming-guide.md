@@ -23,7 +23,7 @@ Wayland is the modern display protocol that the PikaOS desktops and window manag
 
 ### Xwayland {#xwayland}
 
-Xwayland is the compatibility layer that runs old X11 games on top of Wayland. X11 games are very common: most Windows games played through Proton, many launchers, and older Linux titles. It works a lot of the time, but the extra translation layer adds overhead and, with it, worse input lag, so it is no longer usually the best option. Keep it as the fallback for games that genuinely do not run natively on Wayland.
+Xwayland is the compatibility layer that runs X11 applications on top of Wayland. Most Windows games played through Proton, many launchers, and older Linux titles reach the screen through it. It works a lot of the time, but the extra translation layer adds overhead and, with it, worse input lag, so it is no longer usually the best option. Keep it as the fallback for games that genuinely do not run natively on Wayland.
 
 </div>
 
@@ -31,9 +31,9 @@ Xwayland is the compatibility layer that runs old X11 games on top of Wayland. X
 
 ### When It Matters {#when-it-matters}
 
-Start every game on Wayland and only reach for the X11 side when something breaks: a game that refuses to launch, shows a blank window, or misbehaves in fullscreen usually wants the Xwayland route, and the launch options in the next card are the standard fixes for those cases.
+Start every game on Wayland and only reach for Xwayland when something breaks: a game that refuses to launch, shows a blank window, or misbehaves in fullscreen usually wants that route, and the launch options in the next card are the standard fixes for those cases.
 
-> 💡 **Tip:** If a game works on X11 but not on Wayland, or the other way round, that is a clue about which layer it needs, and the launch options below address exactly that.
+> 💡 **Tip:** If a game only behaves correctly through Xwayland, or only on Wayland, that is a clue about which layer it needs, and the launch options below address exactly that.
 
 </div>
 
@@ -43,7 +43,7 @@ Start every game on Wayland and only reach for the X11 side when something break
 
 ## Starting Games in Steam on Wayland {#starting-games-in-steam-on-wayland}
 
-Steam on PikaOS runs under Wayland. Games pick the best layer for them, but since Wayland is the lower-overhead path, try it first and treat the X11 options below as fallbacks. These are the only settings worth touching.
+Steam on PikaOS runs under Wayland. Games pick the best layer for them, but since Wayland is the lower-overhead path, try it first and treat the compatibility options below as fallbacks. These are the only settings worth touching.
 
 <div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
 
@@ -54,7 +54,7 @@ Proton runs Windows games through Valve's compatibility tool. Most Windows title
 **Wayland launch options:**
 
 - Leave empty to start: most Proton titles launch fine as they are
-- `MANGOHUD=1 %command%` for an on-screen performance overlay in front of the launch command
+- `PROTON_ENABLE_WAYLAND=1 %command%` to run the game on Proton's native Wayland backend instead of Xwayland (experimental)
 
 | Recommended build | Notes |
 | :--- | :--- |
@@ -82,7 +82,7 @@ Native Linux games pick their display driver themselves. Most are already fine o
 | :--- | :--- |
 | Vulkan or native Wayland game | Renders straight on Wayland |
 | SDL2 game with Wayland support | Uses Wayland, or the forced driver above |
-| X11-only game | Runs through Xwayland automatically |
+| Game without native Wayland support | Runs through Xwayland automatically |
 
 > ⚠️ **Warning:** Only force `SDL_VIDEODRIVER=wayland` on games that really support it. On games that do not, the launch will fail straight away.
 

@@ -49,7 +49,7 @@ On PikaOS, Steam and its games go through Xwayland by default. Since Wayland is 
 
 ### Proton Games {#proton-games}
 
-Proton runs Windows games through Valve's compatibility tool. Most Windows titles arrive through the Xwayland route by default: it works a lot of the time, but at the overhead and input lag cost described above. To run games on native Wayland instead, the Proton versions in the table below are needed and more suited to the job than a plain launch: Proton-Wineland targets the Wayland-native route, while Proton-Cachy and Proton-GE ship the patches and fixes that make native Wayland work for many titles.
+Proton runs Windows games through Valve's compatibility tool. Most titles arrive through Xwayland by default, at the overhead and input lag cost described above. The Proton versions below are what make native Wayland viable: Wineland for the direct route, Cachy and GE for the patches and fixes.
 
 **Wayland launch options:**
 

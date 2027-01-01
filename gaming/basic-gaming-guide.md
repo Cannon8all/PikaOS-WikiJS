@@ -57,7 +57,7 @@ Proton runs Windows games through Valve's compatibility tool. Most Windows title
 
 | Recommended build | Notes |
 | :--- | :--- |
-| **Proton-Cachy** | CachyOS build of Proton |
+| **Proton-Cachy** | CachyOS build of Proton with the distro's performance patches, updated frequently |
 | **Proton-GE** | Community build with extra fixes; pick it when a title needs it |
 | **Proton-Wineland** | Proton build for the Wayland-native route; try it first on Wayland |
 

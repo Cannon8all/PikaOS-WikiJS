@@ -53,10 +53,11 @@ Proton runs Windows games through Valve's compatibility tool. Most Windows title
 
 **Wayland launch options:**
 
-- `PROTON_ENABLE_WAYLAND=1 %command%` to run the game on Proton's native Wayland backend instead of Xwayland (experimental)
+- `PROTON_ENABLE_WAYLAND=1 %command%` to run the game on Proton's native Wayland backend
 
 | Recommended build | Notes |
 | :--- | :--- |
+| **Proton-Cachy** | CachyOS build of Proton |
 | **Proton-GE** | Community build with extra fixes; pick it when a title needs it |
 | **Proton-Wineland** | Proton build for the Wayland-native route; try it first on Wayland |
 
@@ -72,7 +73,6 @@ Native Linux games pick their display driver themselves. Most are already fine o
 
 **Wayland launch options:**
 
-- Leave empty to start: most native games are already Wayland-ready
 - `SDL_VIDEODRIVER=wayland %command%` to force the native Wayland driver on SDL2 games that support it
 
 | Game type | Wayland behaviour |

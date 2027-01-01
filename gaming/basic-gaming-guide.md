@@ -43,7 +43,7 @@ Start every game on Wayland and only reach for Xwayland when something breaks: a
 
 ## Starting Games in Steam on Wayland {#starting-games-in-steam-on-wayland}
 
-Steam on PikaOS runs under Wayland. Games pick the best layer for them, but since Wayland is the lower-overhead path, try it first and treat the compatibility options below as fallbacks. These are the only settings worth touching.
+On PikaOS, Steam and its games go through Xwayland by default. Since Wayland is the lower-overhead path, the launch options below opt individual games into native Wayland, and trying it first is worth it. These are the only settings worth touching.
 
 <div style="background:#21252c; border:1px solid #3a4049; border-radius:8px; padding:10px 14px; margin:12px 0;">
 
@@ -69,7 +69,7 @@ Proton runs Windows games through Valve's compatibility tool. Most Windows title
 
 ### Native Games {#native-games}
 
-Native Linux games pick their display driver themselves. Most are already fine on Wayland, and the rest fall back to Xwayland automatically.
+Native Linux games pick their display driver themselves, but under Steam they also start through Xwayland by default. The launch options below are how you put them on native Wayland.
 
 **Wayland launch options:**
 

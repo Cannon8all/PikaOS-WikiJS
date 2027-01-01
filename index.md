@@ -96,7 +96,7 @@ The iso detects your GPU and picks the driver, and older NVIDIA cards get the 58
 
 ### Gaming
 
-- [Basic Gaming Guide](/gaming/basic-gaming-guide): Wayland vs Xwayland and what to set for Proton and native games in Steam
+- [Games: wayland or xwayland?](/gaming/basic-gaming-guide): Wayland vs Xwayland and what to set for Proton and native games in Steam
 - [Gaming on PikaOS](/gaming/gaming-on-pikaos): Complete gaming overview: Proton versions, launch commands, Gamescope
 - [Anti-Cheat (EAC v2): Fortnite and Other EAC Games](/gaming/anti-cheat): Play Fortnite and other EAC games
 - [falcond](/gaming/falcond): Automatic game optimization daemon with per-game profiles
